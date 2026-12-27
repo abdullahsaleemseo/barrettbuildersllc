@@ -1,7 +1,7 @@
 title: Roofing Contractors in Connecticut | Roof Repair & Replacement
-desc: Need a roofer in Connecticut? Call {phone}, open 24/7, to get connected with an independent roofing contractor for roof repair or roof replacement. Free for homeowners.
+desc: Need a roofer in Connecticut? Call {phone}, open 24/7, for roof repair or roof replacement. Get connected with an independent local contractor, free.
 h1: Roofing contractors in Connecticut
-lead: One call connects you with an independent roofing contractor for a roof repair, a full replacement or an emergency. Free for homeowners, anywhere in Connecticut.
+lead: Roof repair, roof replacement and emergency help anywhere in Connecticut. One call, day or night, connects you with an independent local roofer.
 img: hero
 
 ## How do you find a roofing contractor in Connecticut? {split colonials}
