@@ -2,7 +2,7 @@ title: Terms of Service
 desc: The terms for using this free Connecticut roofing website and for requesting a connection with an independent roofing provider.
 name: Terms of service
 
-These terms apply when you use this website or send a request through it. By doing either, you accept them. If you do not agree, please do not use the website.
+These terms apply when you use this website, call the number on it or send a request through it. By doing either, you accept them. If you do not agree, please do not use the website.
 
 ## The service
 {Name} is a free service for homeowners. It helps you connect with independent roofing providers who work in Connecticut, and it publishes general information about roof repair, replacement and installation. {Name} is not a roofing contractor and is not a party to any agreement you make with a provider.

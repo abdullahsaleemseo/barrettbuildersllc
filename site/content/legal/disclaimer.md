@@ -3,7 +3,7 @@ desc: This website is a free service that connects Connecticut homeowners with i
 name: Disclaimer
 
 ## What the service is
-{Name} is a free service that helps homeowners in Connecticut connect with independent roofing providers. Sending a request costs nothing. The roofing job itself, including the visit, the price and the work, is arranged between you and the provider you choose.
+{Name} is a free service that helps homeowners in Connecticut connect with independent roofing providers. Calling or sending a request does not cost anything beyond what your phone company charges. The roofing job itself, including the visit, the price and the work, is arranged between you and the provider you choose.
 
 ## No warranty or guarantee
 The providers are independent businesses. Because of that, {name} does not warrant or guarantee their work, their prices, how soon they can come or the results of a job. Any promise about those things comes from the provider, so get it from them directly and in writing.

@@ -16,6 +16,10 @@ Rebuild with `python3 build.py`. Do not edit `public/` by hand.
 
 The site is a free service that connects homeowners with independent roofers. Copy must not say that we do roofing work.
 
+## Phone number
+
+The site is built around phone calls. `phone` in `config.json` feeds every call button, the header, the footer and the mobile call bar. The current number is a demo from the reserved 555-01xx range and does not ring. The build refuses `live: true` until it is replaced.
+
 ## Going live
 
 1. Fill in `brand_name`, `phone`, `email`, `address`, `license`, `base_url` and `form_endpoint` in `config.json`.

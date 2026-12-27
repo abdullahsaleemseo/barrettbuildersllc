@@ -53,3 +53,4 @@ Home · About · Roofing · Other Services · Contact
 - Homepage and service pages target Connecticut; only the location pages target towns
 - Keep the whole site noindex
 - The site is positioned as a free service connecting homeowners with independent roofers, not as a roofing contractor
+- Phone calls are the main call to action. The number shown is a demo (555-01xx) until the owner gives a new one

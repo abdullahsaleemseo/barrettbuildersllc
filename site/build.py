@@ -5,6 +5,9 @@ import json,re,sys,html,shutil,pathlib
 from diagrams import D
 R=pathlib.Path(__file__).parent; C=json.load(open(R/'config.json'))
 PRE='--preview' in sys.argv
+TEL='tel:+1'+re.sub(r'\D','',C['phone'])[-10:] if C['phone'] else ''
+DEMO=bool(re.search(r'555\D*01\d\d$',C['phone']))   # 555-01xx is reserved for fiction and never rings
+if C['live'] and DEMO: sys.exit('config.json still has the demo phone number. Set the real one before live:true.')
 OUT=pathlib.Path(sys.argv[sys.argv.index('--out')+1]) if '--out' in sys.argv else R/'public'
 e=lambda s:html.escape(s,quote=True)
 ALT={'hero':'Roofer in a harness walking a shingle roof','repair':'Roofer standing on a shingle roof beside a ladder','colonials':'Row of Colonial style homes with shingle roofs','capebrown':'Older house with a worn brown shingle roof in fall','house2':'White house with gray shingle roof and several gables','street':'Homes with gray shingle roofs and front gables','autumn':'White gabled house among fall trees','metal':'White house with a red metal roof and dormers','plans':'Hand drawing building plans on paper','wood':'Carpenter measuring lumber on site','flat':'Low-slope roof edge on a brick building','woods':'House with dormers surrounded by tall trees','porch':'House with a covered front porch and gable dormers'}
@@ -29,6 +32,11 @@ WHO=C['brand_name'] or 'This website'   # no brand on the site until config.json
 LG={k:load(R/f'content/legal/{k}.md') for k in LEGAL}
 NAME=C['brand_name'] or C['placeholder_name']
 LOGO='<svg viewBox="0 0 46 34" aria-hidden="true"><path d="M23 0L46 19l-3 4L23 7 3 23l-3-4Z" fill="#d3212b"/><path d="M8 23L23 11l15 12v11H27V24h-8v10H8Z" fill="currentColor"/></svg>'
+PH='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>'
+def callb(pg,text='Call '+C['phone'],cls='btn call',alt='Request an estimate'):
+    # every main button on the site: a phone call when there is a number, the contact page when there is not
+    return f'<a class="{cls}" href="{TEL}">{PH}<span>{e(text)}</span></a>' if TEL else f'<a class="btn" href="{pg.url("contact")}">{e(alt)}</a>'
+def online(pg): return f'<a class="btn ghost" href="{pg.url("contact")}">Request online</a>' if TEL else ''
 class Page:
     def __init__(s,path): s.up='../'*path.count('/')
     def url(s,key):
@@ -38,7 +46,7 @@ class Page:
     def inl(s,t):
         t=e(t).replace('&quot;','"').replace('&#x27;',"'")
         t=re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',t)
-        return re.sub(r'\[(.+?)\]\(([^)]+)\)(\{btn\})?',lambda m:f'<a{" class=btn" if m[3] else ""} href="{s.url(m[2])}">{m[1]}</a>',t)
+        return re.sub(r'\[(.+?)\]\(([^)]+)\)(\{btn\})?',lambda m:callb(s,alt=m[1]) if m[3] and m[2]=='contact' else f'<a{" class=btn" if m[3] else ""} href="{s.url(m[2])}">{m[1]}</a>',t)
     def md(s,t):
         o=''
         for b in re.split(r'\n\s*\n',t.strip()):
@@ -92,22 +100,31 @@ def sections(pg,body,key):
     return out,faqs
 def crumbs(pg,trail): return '<nav class="crumb" aria-label="Breadcrumb">'+' / '.join(f'<a href="{pg.url(k)}">{n}</a>' if k else n for k,n in trail)+'</nav>'
 def hero(pg,h1,lead,img,trail=None):
-    return f'<div class="hero">{pg.img(img,eager=True,sizes="100vw")}<div class="in">{crumbs(pg,trail) if trail else ""}<h1>{e(h1)}</h1><p class="lead">{e(lead)}</p><div class="acts"><a class="btn" href="{pg.url("contact")}">Request an estimate</a></div></div></div>'
-def cta(pg,t='Get connected with a local roofer',p='Describe the problem and add your town. The service is free, and there is no obligation to hire anyone.'):
-    return f'<section class="cta"><div class="in"><div><h2>{t}</h2><p>{p}</p></div><a class="btn" href="{pg.url("contact")}">Request an estimate</a></div></section>'
+    return f'<div class="hero">{pg.img(img,eager=True,sizes="100vw")}<div class="in">{crumbs(pg,trail) if trail else ""}<h1>{e(h1)}</h1><p class="lead">{e(lead)}</p><div class="acts">{callb(pg)}{online(pg)}</div>{NOTE}</div></div>'
+NOTE='<p class="note">Free service for homeowners. No obligation to hire.</p>'
+def strip(pg,body):
+    # one call prompt in the middle of a long page
+    c=body.split('</section>'); 
+    if not TEL or len(c)<10: return body
+    i=len(c)//2
+    c[i]=f'<section class="strip"><div class="in"><p><strong>Rather talk it through?</strong> Call and say what the roof is doing. You will be connected with an independent roofer.</p>{callb(pg)}</div></section>'+c[i]
+    return '</section>'.join(c)
+def cta(pg,t='Get connected with a local roofer',p='Call with your town and what the roof is doing. The service is free, and there is no obligation to hire anyone.'):
+    return f'<section class="cta"><div class="in"><div><h2>{t}</h2><p>{p}</p></div>{callb(pg)}</div></section>'
 def shell(pg,key,title,desc,main,ld):
     cur=lambda k:' aria-current="page"' if k==key else ''
     items=''.join(f'<li><a href="{pg.url(p)}"{cur(p)}>{S[p]["name"]}</a><ul>'+''.join(f'<li><a href="{pg.url(k)}"{cur(k)}>{S[k]["name"]}</a></li>' for k in KIDS[p])+'</ul></li>' for p in PIL)
     links=f'<li><a href="{pg.url("home")}"{cur("home")}>Home</a></li>{items}<li><a href="{pg.url("locations")}"{cur("locations")}>Locations</a></li>'
     logo=f'<a class="logo" href="{pg.url("home")}">{LOGO}<span>{e(NAME).replace(" ","<br>",1) if not C["brand_name"] else e(NAME)}</span></a>'
-    call=f'<a class="btn" href="tel:{re.sub(r"[^0-9+]","",C["phone"])}">{e(C["phone"])}</a>' if C['phone'] else f'<a class="btn" href="{pg.url("contact")}">Get an estimate</a>'
+    call=callb(pg,C['phone'],alt='Get an estimate')
+    bar=f'<div class="bar">{callb(pg)}</div>' if TEL else ''
     robots='' if C['live'] else '<meta name="robots" content="noindex, nofollow">'
     canon=f'<link rel="canonical" href="{C["base_url"].rstrip("/")}/{PATH.get(key,"")}">' if C['base_url'] and key in PATH else ''
-    who=''.join(f'<p>{e(C[k])}</p>' for k in('address','phone','email') if C[k])
+    who=''.join(f'<p>{e(C[k])}</p>' for k in('address','email') if C[k])+(callb(pg) if TEL else '')
     foot=f'<footer><div class="in"><div class="c"><div>{logo}<p>Roof repair, roof replacement and roof installation for homes in Connecticut.</p>{who}</div>'+''.join(f'<div><h2>{S[p]["name"]}</h2><ul>'+''.join(f'<li><a href="{pg.url(k)}">{S[k]["name"]}</a></li>' for k in [p]+KIDS[p])+'</ul></div>' for p in PIL)+f'</div><p class="fine"><a href="{pg.url("locations")}">All Connecticut locations</a> &nbsp; <a href="{pg.url("contact")}">Contact</a>'+''.join(f' &nbsp; <a href="{pg.url(k)}">{LG[k]["name"]}</a>' for k in LEGAL)+f'{" &nbsp; Registration "+e(C["license"]) if C["license"] else ""}</p><p class="disc"><strong>Disclaimer:</strong> {e(WHO)} is a free service that helps homeowners connect with independent roofing providers. We don\'t warrant or guarantee any work performed. Before work begins, please confirm that the provider you hire holds any license, registration and insurance the job requires.</p></div></footer>'
     lds=''.join(f'<script type="application/ld+json">{json.dumps(x,ensure_ascii=False).replace("</","<\\/")}</script>' for x in ld)
     search=f'<meta name="claude:search" content="{e(desc)}">' if PRE else ''
-    return f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><title>{e(title)}</title>{search}<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{e(desc)}">{robots}{canon}<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website"><link rel="icon" href="{pg.up}img/icon.svg" type="image/svg+xml"><link rel="preload" href="{pg.up}fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{pg.up}style.css">{lds}</head><body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="in">{logo}<ul class="nav">{links}</ul>{call}<details class="mob"><summary>Menu</summary><nav aria-label="Mobile"><ul>{links}<li><a href="{pg.url("contact")}">Contact</a></li></ul></nav></details></div></header><main id="main">{main}</main>{foot}</body></html>\n'
+    return f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><title>{e(title)}</title>{search}<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{e(desc)}">{robots}{canon}<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website"><link rel="icon" href="{pg.up}img/icon.svg" type="image/svg+xml"><link rel="preload" href="{pg.up}fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{pg.up}style.css">{lds}</head><body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="in">{logo}<ul class="nav">{links}</ul>{call}<details class="mob"><summary>Menu</summary><nav aria-label="Mobile"><ul>{links}<li><a href="{pg.url("contact")}">Contact</a></li></ul></nav></details></div></header><main id="main">{main}</main>{foot}{bar}</body></html>\n'
 def ld_faq(q): return {'@context':'https://schema.org','@type':'FAQPage','mainEntity':[{'@type':'Question','name':a,'acceptedAnswer':{'@type':'Answer','text':plain(b)}} for a,b in q]}
 def ld_svc(n,d,area): return {'@context':'https://schema.org','@type':'Service','name':n,'serviceType':n,'description':d,'areaServed':area}
 CT={'@type':'State','name':'Connecticut'}
@@ -151,14 +168,14 @@ def main():
     (OUT/'img/icon.svg').write_text(LOGO.replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" ').replace('currentColor','#15171a'))
     h=load(R/'content/home.md'); pg=Page(''); body,q=sections(pg,h['body'],'home')
     opts=[('It is leaking','roof-leak-repair'),('Shingles are missing','shingle-roof-repair'),('Storm damage','storm-damage-roof-repair'),('Ice dams','ice-dam-roof-repair'),('It is just old','roof-replacement'),('I need a price','roof-replacement-cost'),('Flat roof trouble','flat-roof-repair'),('Building or adding on','roof-installation')]
-    hr=f'<div class="hero home">{pg.img(h["img"],eager=True,sizes="100vw")}<div class="in"><div><h1>{h["h1"]}</h1><p class="lead">{e(h["lead"])}</p><div class="acts"><a class="btn" href="{pg.url("contact")}">Request an estimate</a><a class="btn ghost" href="{pg.url("roof-replacement-cost")}">See roof costs</a></div></div><div class="pick"><h2>What is going on with your roof?</h2><div>'+''.join(f'<a href="{pg.url(k)}">{n}</a>' for n,k in opts)+'</div></div></div></div>'
+    hr=f'<div class="hero home">{pg.img(h["img"],eager=True,sizes="100vw")}<div class="in"><div><h1>{h["h1"]}</h1><p class="lead">{e(h["lead"])}</p><div class="acts">{callb(pg)}<a class="btn ghost" href="{pg.url("roof-replacement-cost")}">See roof costs</a></div>{NOTE}</div><div class="pick"><h2>What is going on with your roof?</h2><div>'+''.join(f'<a href="{pg.url(k)}">{n}</a>' for n,k in opts)+'</div></div></div></div>'
     write('home',h['title'],h['desc'],hr+body+cta(pg),[ld_svc('Roofing services',h['desc'],CT),ld_faq(q)])
     for k,m in S.items():
         pg=Page(PATH[k]); body,q=sections(pg,m['body'],k); par=m.get('parent')
         tr=[('home','Home')]+([(par,S[par]['name'])] if par else [])+[(None,m['name'])]
         rel=''
         if par: rel=f'<section><div class="in"><div class="head"><h2>Related {S[par]["name"].lower()} services</h2></div>{kids(pg,[par]+[x for x in KIDS[par] if x!=k][:5])}</div></section>'
-        write(k,m['title'],m['desc'],hero(pg,m['h1'],m['lead'],m['img'],tr)+toc(m['body'])+body+rel+cta(pg),[ld_svc(m['name'],m['desc'],CT),ld_faq(q)])
+        write(k,m['title'],m['desc'],hero(pg,m['h1'],m['lead'],m['img'],tr)+toc(m['body'])+strip(pg,body)+rel+cta(pg),[ld_svc(m['name'],m['desc'],CT),ld_faq(q)])
     for t,d in T.items():
         pg=Page(PATH[t]); q=[tuple(x) for x in d['q']]
         q.append((f'Do I need a permit to replace a roof in {t}?',f'A full replacement normally needs a building permit, and {t} sets its own fee. The local building department can tell you what applies to your job, including whether a small repair needs one.'))
@@ -172,8 +189,12 @@ def main():
     opt=''.join(f'<option>{x}</option>' for x in['Roof repair','Roof replacement','Roof installation','Not sure yet'])
     form=f'<form id="est" method="post" action="{e(ep)}"><label>Name<input id="n" name="name" autocomplete="name" required></label><label>Phone<input id="p" name="phone" type="tel" autocomplete="tel" required></label><label>Email<input id="m" name="email" type="email" autocomplete="email"></label><label>Town<input id="t" name="town" autocomplete="address-level2" required></label><label class="f">What do you need?<select id="s" name="service">{opt}</select></label><label class="f">What is happening with the roof?<textarea id="d" name="details" rows="6"></textarea></label><p class="f consent">By sending this form, you agree that your details may be shared with an independent roofing provider, who may contact you about your request. See the <a href="{pg.url("privacy-policy")}">privacy policy</a>.</p><div class="f"><button class="btn">Send request</button></div></form>'
     if not ep: form+='<script>document.getElementById("est").addEventListener("submit",function(e){e.preventDefault();var p=this.querySelector(".msg")||document.createElement("p");p.className="msg";p.setAttribute("role","status");p.textContent="This is a preview. The form is not connected yet, so nothing was sent.";this.append(p)})</script>'
-    con=hero(pg,'Request a roofing estimate','Say what the roof is doing and where the house is. Your request goes to an independent roofing provider, and the service is free.','plans',[('home','Home'),(None,'Contact')]).replace(f'<div class="acts"><a class="btn" href="{pg.url("contact")}">Request an estimate</a></div>','')+f'<section><div class="in two"><div><h2>Helpful to include</h2><ul style="margin-top:18px"><li>Roughly how old the roof is</li><li>Shingle, metal, slate or flat</li><li>Where the leak shows, and in what weather</li><li>One or two stories</li><li>Any date you are working toward, such as a house sale</li></ul><p>If anyone is hurt or a wire is down, call 911 or your utility first.</p></div><div class="t">{form}</div></div></section>'
-    write('contact','Request a Roofing Estimate in Connecticut','Request an estimate for roof repair, roof replacement or roof installation in Connecticut.',con,[])
+    tips='<ul style="margin-top:18px"><li>Your town, and roughly how old the roof is</li><li>Shingle, metal, slate or flat</li><li>Where the leak shows, and in what weather</li><li>One or two stories</li><li>Any date you are working toward, such as a house sale</li></ul>'
+    con=hero(pg,'Call to get connected with a roofer' if TEL else 'Request a roofing estimate','Say what the roof is doing and where the house is. You are put in touch with an independent roofing provider, and the service is free.','plans',[('home','Home'),(None,'Contact')])
+    con=con.replace(online(pg),'<a class="btn ghost" href="#est">Use the form</a>') if TEL else re.sub(r'<div class="acts">.*?</div>','',con)
+    if TEL: con+=f'<section><div class="in split"><div class="callbox"><h2>Call about your roof</h2><a class="num" href="{TEL}">{e(C["phone"])}</a><p style="margin:0">If anyone is hurt or a wire is down, call 911 or your electric utility first.</p></div><div><h2>Helpful to have ready</h2>{tips}</div></div></section>'
+    con+=f'<section class="{"gray" if TEL else ""}"><div class="in two"><div><h2>{"Prefer to write?" if TEL else "Helpful to include"}</h2>{"<p style=margin-top:16px>Send the details here instead of calling.</p>" if TEL else tips}</div><div class="t">{form}</div></div></section>'
+    write('contact','Call for Roofing Help in Connecticut' if TEL else 'Request a Roofing Estimate in Connecticut','Call or send a request to get connected with an independent roofer for roof repair, replacement or installation in Connecticut.',con,[])
     for k,m in LG.items():
         pg=Page(PATH[k]); b=m['body'].replace('{Name}',WHO).replace('{name}',C['brand_name'] or 'this website')
         intro,*secs=re.split(r'^## ',b,flags=re.M)

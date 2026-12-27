@@ -5,7 +5,9 @@ name: Privacy policy
 {Name} is a free service that helps homeowners connect with independent roofing providers in Connecticut. This policy explains in plain words what information may be collected when you use this website or send a request through it, how it is used and who sees it.
 
 ## What may be collected
-**What you share.** When you send a request, you may give your name, phone number, email address, town, and details about your roof and the problem.
+**What you share.** When you call or send a request, you may give your name, phone number, email address, town, and details about your roof and the problem.
+
+**Call details.** When you call the number on this website, the phone companies that carry the call may record the number you call from, the date and time, and how long the call lasts.
 
 **Basic technical information.** Like most websites, the company that hosts this one may keep standard server logs. These can include your IP address, the type of browser you use, the pages requested and the time of the visit.
 
@@ -20,7 +22,7 @@ The details in your request are shared with the provider handling it, so they ca
 Companies that host the website or deliver its messages may also process information so the service can run. Your information is not sold for unrelated marketing. It may be disclosed if the law requires it.
 
 ## Calls, texts and emails
-If you send a request with your phone number or email address, you are asking to be contacted about that request. You can ask the provider to stop contacting you at any time.
+Calls to the number on this website may be forwarded to an independent roofing provider. If you send a request with your phone number or email address, you are asking to be contacted about that request. You can ask the provider to stop contacting you at any time.
 
 ## Cookies and analytics
 This website does not currently set cookies of its own, and it does not run analytics or advertising trackers. If that changes, this page will be updated to say what is used and how to turn it off.

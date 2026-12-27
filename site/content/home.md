@@ -15,10 +15,10 @@ A good roofer checks the roof from above, the attic from below, and the places w
 This site covers roofs and nothing else. Pick the job you need, read what it should include, and ask to be connected with a roofer who does it.
 
 ## How this free service works {steps gray}
-### Say what is wrong
-Fill in the short form with your town and what the roof is doing. There is no charge.
+### Call and say what is wrong
+Give your town and describe what the roof is doing. The service is free for homeowners. If you would rather write, use the [request form](contact).
 ### Get connected
-Your request goes to an independent roofing provider, who can contact you about it. Providers may not be available in every town at every time.
+You are put in touch with an independent roofing provider, who takes it from there. Providers may not be available in every town at every time.
 ### You decide
 Compare the written price, check the provider's registration and insurance, and hire them only if you are happy. The agreement is between you and them.
 
