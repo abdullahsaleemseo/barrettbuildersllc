@@ -30,7 +30,8 @@
     "How long does a new roof take on a Hartford three-family?",
     "A few dry days is common, and more if boards or brickwork need repair. Ask for start and finish dates in the contract, and give tenants written notice."
    ]
-  ]
+  ],
+  "age": "With so many homes from before 1950, expect board decking and brick chimneys. Have the price per foot for new boards, and new chimney flashing, written into the estimate."
  },
  "West Hartford": {
   "lead": "About half of West Hartford homes were built before 1950, and hundreds still have slate. Here is what a new roof involves by house style, and what to price before you decide.",
@@ -63,7 +64,8 @@
     "How long does a roof replacement take in West Hartford?",
     "A plain asphalt roof on a Colonial or Cape is often one to three days of dry weather. Steep Tudor roofs, slate removal and copper work take longer."
    ]
-  ]
+  ],
+  "age": "Few homes here are newer than 1980, so most have been reroofed at least once. Ask how many layers are up there before you compare prices."
  },
  "New Britain": {
   "lead": "Close houses, overhead wires and tenants make a new roof in New Britain a planning job. Here is what to settle before the old shingles come off.",
@@ -96,7 +98,8 @@
     "Can tenants stay during a roof replacement?",
     "Usually, yes. Expect noise, dust in the attic and blocked parking for a few days. Entrances should be covered, and everyone should have the dates in writing."
    ]
-  ]
+  ],
+  "age": "Half the city was built before 1950 and most of the rest by 1980. Old boards and reused flashing are the two costs that show up late, so get both priced early."
  },
  "Manchester": {
   "lead": "Manchester is a town of Capes and Colonials, and they are not priced alike. See what a new roof should include for your style of house, then call.",
@@ -129,6 +132,177 @@
     "Will a new roof stop ice dams on my Cape?",
     "Not by itself. Ice barrier limits the damage, but the heat escaping through the knee walls has to be stopped too. The best time to do both is while the roof is open."
    ]
-  ]
+  ],
+  "age": "The town has a real mix of ages. A 1920s house near the center and a 1990s Colonial in Buckland need different estimates, even at the same size."
+ },
+ "Bristol": {
+  "lead": "Ranch, Cape or three-family, the roof on a Bristol home sets the price. Call with your address and the age of the roof to get it measured.",
+  "title": "New roofs for Bristol homes",
+  "intro": "These are the house types that come up most, and what each one adds to the job.",
+  "items": [
+   [
+    "Ranches",
+    "Around 3,850 in the records. One of the simpler roofs to strip and cover. Wide eaves need ice barrier well up the slope."
+   ],
+   [
+    "Capes",
+    "Close to 3,800. Dormers and knee walls add labor, so a Cape can cost more than a ranch with the same floor area."
+   ],
+   [
+    "Multi-family homes",
+    "Price the main roof and the flat rear porches together. One contractor should own the joint between shingles and membrane."
+   ],
+   [
+    "Older homes on Federal Hill",
+    "Turrets, dormers and several rooflines mean more cutting and flashing. Ask to see flashing listed by location on the estimate."
+   ]
+  ],
+  "q": [
+   [
+    "Can a flat porch roof be replaced at the same time?",
+    "Yes, and it is usually better that way. The porch takes a membrane and not shingles, and the two roofs can be joined properly while both are open."
+   ],
+   [
+    "Is a ranch cheaper to reroof than a Cape in Bristol?",
+    "Often, for the same roof area, because there are fewer dormers to flash. A ranch can have more roof than you expect, though, so compare measured roof area."
+   ]
+  ],
+  "age": "The middle year for a Bristol home is 1960. Many of these roofs have been done two or three times, and some still carry an extra layer that has to come off."
+ },
+ "East Hartford": {
+  "lead": "Most East Hartford homes are small Capes and ranches from before 1980. The shingles are the easy part. Good decking and working vents are what make the new roof last.",
+  "title": "Where the money should go",
+  "intro": "On a smaller house, a few details matter more than the brand of shingle.",
+  "items": [
+   [
+    "Decking that holds a nail",
+    "Boards and thin plywood from the 1940s and 1950s can be fine or finished. Ask for a price per sheet before the roof is opened."
+   ],
+   [
+    "Real attic ventilation",
+    "A ridge vent only works with open soffits. If yours are painted shut or blocked with insulation, have that fixed as part of the job."
+   ],
+   [
+    "Bath fan vents",
+    "Some fans still blow into the attic. A new roof is the right time to run them outside through a proper roof cap."
+   ],
+   [
+    "Fixed costs",
+    "Permit, dumpster and setup cost nearly the same on a small roof as a large one. That is why the price per square can look high."
+   ]
+  ],
+  "q": [
+   [
+    "Do 1950s homes in East Hartford need new decking?",
+    "Not always. Solid boards from that time are often in good shape. The question is whether the gaps are narrow enough and the wood still grips a nail, which is checked once the roof is off."
+   ],
+   [
+    "Are small Capes cheaper to roof?",
+    "The total is usually lower, but not by as much as people expect. Setup, permit and disposal cost about the same as on a bigger house."
+   ]
+  ],
+  "age": "Only about one home in twenty was built after 1980. Assume the decking is original until someone has checked it from the attic."
+ },
+ "Southington": {
+  "lead": "Many Southington homes from the early 2000s are on their first roof, and it is getting old. Here is what a better second roof looks like and what it costs.",
+  "title": "Making the second roof better than the first",
+  "intro": "Builder roofs were often quick and basic. These are the upgrades worth asking about.",
+  "items": [
+   [
+    "Lined valleys",
+    "A leak in the valley is common on newer Colonials. Membrane under the valley adds little to the price and protects the weakest line on the roof."
+   ],
+   [
+    "Architectural shingles",
+    "Heavier than the basic three-tab type and better in wind. On most estimates the difference in price is small next to the labor."
+   ],
+   [
+    "Measured ventilation",
+    "Ask for the intake and exhaust figures. More ridge vent does not help if the soffits cannot feed it."
+   ],
+   [
+    "Older homes in Plantsville and Milldale",
+    "Porch roofs and additions meet the house at a wall. New step flashing there should be written into the job."
+   ]
+  ],
+  "q": [
+   [
+    "My Southington house was built in 2004. Does it need a new roof?",
+    "It is in the window where an inspection makes sense. If the shingles still bend and the bald spots are few, a repair may buy several years. If they crack when lifted, start getting prices."
+   ],
+   [
+    "Should I replace the roof before selling?",
+    "Get both prices first. A worn roof often comes up in the buyer's inspection, but a documented repair is sometimes enough. Your agent can tell you what buyers nearby expect."
+   ]
+  ],
+  "age": "Half the homes date from 1950 to 1979, and 15 percent were built since 2000. The older group needs a look at plywood thickness. The newer group usually needs better details."
+ },
+ "Glastonbury": {
+  "lead": "Big Colonials with valleys, dormers and tall front walls make up a large share of Glastonbury. A new roof on one is mostly a labor job, so the details on the estimate matter.",
+  "title": "What drives the price in Glastonbury",
+  "intro": "Two houses of the same size can be thousands apart. These are the usual reasons.",
+  "items": [
+   [
+    "Valleys and dormers",
+    "Every valley and side wall adds cutting, membrane and metal. Count them before you compare your price with a neighbor's."
+   ],
+   [
+    "Height",
+    "Two-story foyers and walkout basements call for staging or longer setups. It should be a line on the estimate and not a surprise."
+   ],
+   [
+    "Upper roofs that drain onto lower ones",
+    "The lower roof wears out under the drip line. Have the downspout extended to the lower gutter when the new roof goes on."
+   ],
+   [
+    "Very old homes",
+    "Along Main Street and in South Glastonbury, framing can be uneven and boards wide. Plan for some new sheathing, and choose a plain, dark shingle."
+   ]
+  ],
+  "q": [
+   [
+    "Can new shingles look right on a very old Glastonbury house?",
+    "Yes. A plain architectural shingle in a dark, quiet color suits most early homes. Uneven framing will still show a little, and forcing it perfectly flat is usually not worth the cost."
+   ],
+   [
+    "Can I replace only the lower roof?",
+    "Sometimes. If the upper roof is sound and only the lower one is worn, it can be done alone. The step flashing where the two meet should be renewed."
+   ]
+  ],
+  "age": "More than a quarter of homes were built in the 1980s and 1990s. If yours is one of them and still has its first roof, it is time to get prices."
+ },
+ "Simsbury": {
+  "lead": "Shade, trees and snow are hard on a Simsbury roof. If yours is past 20 years, call to have it measured and find out if one slope or the whole roof needs to go.",
+  "title": "What to include with a new roof in Simsbury",
+  "intro": "Colonials lead by a wide margin here, and these four items are often missing from the first estimate.",
+  "items": [
+   [
+    "Skylights",
+    "If they are as old as the roof, replace them together. The roof is already open around them, and a later swap means cutting into new shingles."
+   ],
+   [
+    "Chimney flashing",
+    "New shingles against old metal is a poor match. Ask for step flashing and counterflashing at each chimney."
+   ],
+   [
+    "Ice barrier",
+    "Early wet snow and shaded eaves make ice dams more likely. Have the barrier run past the inside wall line, and further on a low slope."
+   ],
+   [
+    "Overhanging limbs",
+    "Cut them back before the new roof goes on. Leaves keep the shingles damp, and branches rub the granules off."
+   ]
+  ],
+  "q": [
+   [
+    "Can I replace just the back slope?",
+    "Yes, if the front still has years left. The two slopes of a Colonial age differently. The new and old shingles should meet at the ridge, and the colors may not match exactly."
+   ],
+   [
+    "Which roof suits a shaded Simsbury lot?",
+    "Architectural asphalt is the usual choice. Shingles made to resist algae help with dark streaks, and good attic airflow matters as much as the shingle."
+   ]
+  ],
+  "age": "Six in ten homes were built between 1950 and 1979. That puts many of them on a second or third roof, so ask about old layers and the state of the plywood."
  }
 }

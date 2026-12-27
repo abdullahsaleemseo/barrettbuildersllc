@@ -19,7 +19,7 @@ Each page has one main search topic, so pages do not compete with each other:
 - Home: roofing contractors in Connecticut
 - `roof-repair`, `roof-replacement`: the two services, state level
 - `roof-leak-repair`, `emergency-roof-repair`, `roof-replacement-cost`: supporting pages
-- 4 city pages under `roof-replacement/`: roof replacement only. Copy is in `content/data/town_replacement.json`
+- 9 city pages under `roof-replacement/`: roof replacement only. Copy is in `content/data/town_replacement.json`
 - 29 town pages under `locations/`: roof repair only. Unique copy per town is in `content/data/town_focus.md` and `town_copy.json`
 
 Older pages (roof installation, metal, slate, flashing and others) were removed. They are in git history before this change if they are needed again.
@@ -40,3 +40,7 @@ The site is built around phone calls. `phone` in `config.json` feeds every call 
 4. Rebuild and upload.
 
 While `live` is `false` every page is noindex. `robots.txt` still allows crawling on purpose, because a blocked crawler cannot see noindex.
+
+## Search intent
+
+Service and town pages answer commercial searches: services, prices, how it works and a call come first. Do not add long how-to or history sections to them. Longer guide sections were removed and are in git history.

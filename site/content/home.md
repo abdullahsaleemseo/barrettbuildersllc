@@ -4,15 +4,15 @@ h1: Roofing contractors in Connecticut
 lead: Roof repair, roof replacement and emergency help anywhere in Connecticut. Call day or night and tell us what your roof is doing.
 img: hero
 
-## How do you find a roofing contractor in Connecticut? {split colonials}
-**Short answer:** call {phone}, give your town and say what the roof is doing. A local roofer looks at the shingles, flashing and attic, and gives you a written price. Then you decide.
+## Roof repair, roof replacement or an emergency? {services}
+Nearly every call about a roof is one of these three. Pick yours to see what the job should include and what it costs in Connecticut.
+
+## Need a roofing contractor in Connecticut? {split colonials}
+Call {phone}, give your town and say what the roof is doing. A local roofer looks at the shingles, flashing and attic, and gives you a written price. Then you decide.
 
 Before you hire anyone, look up their home improvement contractor registration on the state eLicense website, ask for proof of insurance, and get the price in a written contract. Those three checks take ten minutes and rule out most of the trouble people have with roofers.
 
 [Call a roofer](contact){btn}
-
-## Roof repair, roof replacement or an emergency? {services}
-Nearly every call about a roof is one of these three. Pick yours to see what the job should include and what it costs in Connecticut.
 
 ## What happens when you call {steps gray}
 ### Say what is wrong
@@ -45,21 +45,6 @@ Nobody should buy a new roof because of one leak. Nobody should pay for a fifth 
 | Layers | One layer | Two layers already in place |
 
 Still not sure? Read about [roof repair](roof-repair) first. It is the cheaper answer more often than people think.
-
-## What Connecticut weather does to a roof {cards gray}
-A roof here goes through more in one year than a roof in a mild state goes through in three. These are the patterns behind most of the damage roofers find here.
-### Ice dams at the eaves
-Heat escaping into the attic melts snow from below. The water runs down, reaches the cold overhang and freezes. The next melt has nowhere to go, so it backs up under the shingles. [Roof repair after ice dams](roof-repair)
-### Nor'easters and wind
-Wind does not need to tear a shingle off to ruin it. Once the seal strip lets go, the shingle lifts in every storm until it creases and snaps. [Emergency roof repair](emergency-roof-repair)
-### Freeze and thaw
-Water gets into a hairline gap in flashing or mortar, freezes, expands and opens the gap wider. By March a small crack can be a steady drip.
-### Summer heat in the attic
-A poorly vented attic bakes shingles from below. They dry out, curl and shed granules years early, usually on the south and west slopes first.
-### Heavy, fast rain
-Valleys carry the runoff from two slopes at once. If the valley lining is worn or badly cut, a downpour will find it before a drizzle does. [Roof leak repair](roof-leak-repair)
-### Wet, heavy snow
-Snow load tests the deck and the framing. Low-slope porch and addition roofs suffer most because snow sits there and melts slowly.
 
 ## How to choose a roofer in Connecticut {default gray}
 - **Check the registration.** Home improvement contractors must be registered with the Department of Consumer Protection. Search the name on the state eLicense website and make sure the status is active.
