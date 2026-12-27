@@ -16,7 +16,7 @@ Nearly every call about a roof is one of these three. Pick yours to see what the
 
 ## What happens when you call {steps gray}
 ### Say what is wrong
-Give your town and describe the leak, the missing shingles or the age of the roof. The phone line is open 24 hours a day, 7 days a week. If you would rather write, use the [request form](contact).
+Give your town and describe the leak, the missing shingles or the age of the roof. The phone line is open 24 hours a day, 7 days a week.
 ### Get connected
 You are put in touch with an independent roofing contractor, who takes it from there. Providers may not be available in every town at every time.
 ### You decide

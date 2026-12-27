@@ -33,9 +33,9 @@ The site is built around phone calls. `phone` in `config.json` feeds every call 
 
 ## Going live
 
-1. Fill in `brand_name`, `phone`, `email`, `address`, `license`, `base_url` and `form_endpoint` in `config.json`.
+1. Fill in `brand_name`, `phone`, `email`, `address`, `license` and `base_url` in `config.json`.
 2. Set `live` to `true`. This removes noindex from the pages, `.htaccess` and `vercel.json`, and adds canonical tags and a sitemap.
-3. Check that the privacy policy matches what the live site does (form handler, analytics, who receives requests), and update `legal_updated`.
+3. Check that the privacy policy matches what the live site does (analytics, who receives requests), and update `legal_updated`.
 4. Rebuild and upload.
 
 While `live` is `false` every page is noindex. `robots.txt` still allows crawling on purpose, because a blocked crawler cannot see noindex.

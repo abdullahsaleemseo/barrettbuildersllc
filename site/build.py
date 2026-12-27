@@ -40,7 +40,6 @@ PH='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.
 def callb(pg,text='Call '+C['phone'],cls='btn call',alt='Request an estimate'):
     # every main button on the site: a phone call when there is a number, the contact page when there is not
     return f'<a class="{cls}" href="{TEL}">{PH}<span>{e(text)}</span></a>' if TEL else f'<a class="btn" href="{pg.url("contact")}">{e(alt)}</a>'
-def online(pg): return f'<a class="btn ghost" href="{pg.url("contact")}">Request online</a>' if TEL else ''
 class Page:
     def __init__(s,path): s.up='../'*path.count('/')
     def url(s,key):
@@ -104,7 +103,7 @@ def sections(pg,body,key):
     return out,faqs
 def crumbs(pg,trail): return '<nav class="crumb" aria-label="Breadcrumb">'+' / '.join(f'<a href="{pg.url(k)}">{n}</a>' if k else n for k,n in trail)+'</nav>'
 def hero(pg,h1,lead,img,trail=None):
-    return f'<div class="hero">{pg.img(img,eager=True,sizes="100vw")}<div class="in">{crumbs(pg,trail) if trail else ""}<h1>{e(h1)}</h1><p class="lead">{e(lead)}</p><div class="acts">{callb(pg)}{online(pg)}</div>{NOTE}</div></div>'
+    return f'<div class="hero">{pg.img(img,eager=True,sizes="100vw")}<div class="in">{crumbs(pg,trail) if trail else ""}<h1>{e(h1)}</h1><p class="lead">{e(lead)}</p><div class="acts">{callb(pg)}</div>{NOTE}</div></div>'
 NOTE='<p class="note">Phone line open 24 hours, 7 days a week. Free for homeowners, no obligation to hire.</p>'
 def strip(pg,body):
     # one call prompt in the middle of a long page
@@ -196,16 +195,12 @@ def main():
     old=sorted(ST,key=lambda t:ST[t]['med']); rows=''.join(f'<tr><th scope="row"><a href="{pg.url(t)}">{t}</a></th><td>{ST[t]["med"] if t in ST else "Not published"}</td><td>{str(ST[t]["pre50"])+"%" if t in ST else ""}</td><td>{str(ST[t]["new"])+"%" if t in ST else ""}</td></tr>' for t in old+[t for t in T if t not in ST])
     loc=hero(pg,'Local roofers in Connecticut','Pick your town for typical costs, common roof problems and a number to call at any hour.','street',[('home','Home'),(None,'Locations')])+f'<section><div class="in"><div class="head"><h2>Choose your town</h2><p>Not on the list? Call anyway. The service covers homeowners anywhere in Connecticut.</p></div>{towns(pg)}</div></section><section class="gray"><div class="in two"><div><h2>Which towns have the oldest homes?</h2><p style="margin-top:16px">Older homes tend to have board decking, brick chimneys and more past roofs. Newer ones have larger, more complex roof shapes. This table runs from oldest to newest by middle year built.</p></div><div class="t"><div class="scroll"><table><thead><tr><th>Town</th><th>Middle year built</th><th>Before 1950</th><th>Since 2000</th></tr></thead><tbody>{rows}</tbody></table></div><p class="src">Source: 2026 Connecticut Parcel and CAMA Data, residential records. Avon does not publish year built in this data set.</p></div></div></section>'+cta(pg)
     write('locations','Local Roofers in Connecticut by Town | Roof Repair & Replacement','Find a local roofer by town in Connecticut. Roof repair and replacement costs, common problems and housing age for 29 towns. Phone line open 24/7.',loc,[])
-    pg=Page('contact/'); ep=C['form_endpoint']
-    opt=''.join(f'<option>{x}</option>' for x in['Roof repair','Roof replacement','Emergency','Not sure yet'])
-    form=f'<form id="est" method="post" action="{e(ep)}"><label>Name<input id="n" name="name" autocomplete="name" required></label><label>Phone<input id="p" name="phone" type="tel" autocomplete="tel" required></label><label>Email<input id="m" name="email" type="email" autocomplete="email"></label><label>Town<input id="t" name="town" autocomplete="address-level2" required></label><label class="f">What do you need?<select id="s" name="service">{opt}</select></label><label class="f">What is happening with the roof?<textarea id="d" name="details" rows="6"></textarea></label><p class="f consent">By sending this form, you agree that your details may be shared with an independent roofing provider, who may contact you about your request. See the <a href="{pg.url("privacy-policy")}">privacy policy</a>.</p><div class="f"><button class="btn">Send request</button></div></form>'
-    if not ep: form+='<script>document.getElementById("est").addEventListener("submit",function(e){e.preventDefault();var p=this.querySelector(".msg")||document.createElement("p");p.className="msg";p.setAttribute("role","status");p.textContent="This is a preview. The form is not connected yet, so nothing was sent.";this.append(p)})</script>'
+    pg=Page('contact/')
     tips='<ul style="margin-top:18px"><li>Your town, and roughly how old the roof is</li><li>Shingle, metal, slate or flat</li><li>Where the leak shows, and in what weather</li><li>One or two stories</li><li>Any date you are working toward, such as a house sale</li></ul>'
     con=hero(pg,'Call to get connected with a roofer' if TEL else 'Request a roofing estimate','Say what the roof is doing and where the house is. You are put in touch with an independent roofing provider, and the service is free.','plans',[('home','Home'),(None,'Contact')])
-    con=con.replace(online(pg),'<a class="btn ghost" href="#est">Use the form</a>') if TEL else re.sub(r'<div class="acts">.*?</div>','',con)
+    if not TEL: con=re.sub(r'<div class="acts">.*?</div>','',con)
     if TEL: con+=f'<section><div class="in split"><div class="callbox"><h2>Call about your roof</h2><a class="num" href="{TEL}">{e(C["phone"])}</a><div class="scroll"><table><tbody><tr><th scope="row">Hours</th><td>24 hours, 7 days a week</td></tr><tr><th scope="row">Area</th><td>All of Connecticut</td></tr><tr><th scope="row">Services</th><td>Roof repair, roof replacement, emergency roof repair</td></tr><tr><th scope="row">Payment</th><td>The service is free. You pay the roofer directly, so ask which methods they accept before you sign.</td></tr></tbody></table></div><p style="margin:0">If anyone is hurt or a wire is down, call 911 or your electric utility first.</p></div><div><h2>Helpful to have ready</h2>{tips}</div></div></section>'
-    con+=f'<section class="{"gray" if TEL else ""}"><div class="in two"><div><h2>{"Prefer to write?" if TEL else "Helpful to include"}</h2>{"<p style=margin-top:16px>Send the details here instead of calling.</p>" if TEL else tips}</div><div class="t">{form}</div></div></section>'
-    write('contact','Call for Roofing Help in Connecticut' if TEL else 'Request a Roofing Estimate in Connecticut','Call or send a request to get connected with an independent roofer for roof repair or replacement in Connecticut, 24 hours a day.',con,[])
+    write('contact','Call for Roofing Help in Connecticut' if TEL else 'Request a Roofing Estimate in Connecticut','Call to get connected with an independent roofer for roof repair or replacement in Connecticut, 24 hours a day.',con,[])
     for k,m in LG.items():
         pg=Page(PATH[k]); b=m['body'].replace('{Name}',WHO).replace('{name}',C['brand_name'] or 'this website')
         intro,*secs=re.split(r'^## ',b,flags=re.M)
