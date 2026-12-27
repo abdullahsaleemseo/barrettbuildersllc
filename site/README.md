@@ -27,7 +27,7 @@ Older pages (roof installation, metal, slate, flashing and others) were removed.
 
 ## Voice
 
-The site is a free service that connects homeowners with independent roofers. Copy must not say that we do roofing work.
+The site is a free service that connects homeowners with independent roofers. Copy must not say that we do roofing work. Write like a business owner talking to a customer: the problem, how it gets fixed, the price, a call. "We can help" and "call us" are fine. Never describe the website itself ("this page covers", "see the guide", "records show").
 
 ## Phone number
 

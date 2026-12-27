@@ -247,7 +247,7 @@
    "Manchester"
   ],
   "intro": "East Windsor is a set of villages with farmland between them. Warehouse Point and Broad Brook have the older homes. The open country around them gives the wind a clear run.",
-  "local": "State records show more metal roofs here than in most towns this size, many of them on farmhouses and working properties. Homes beside open fields take wind with nothing to slow it. Missing shingles on the west side are a familiar sight after a front moves through.",
+  "local": "You see more metal roofs here than in most towns this size, many of them on farmhouses and working properties. Homes beside open fields take wind with nothing to slow it. Missing shingles on the west side are a familiar sight after a front moves through.",
   "q": [
    [
     "Is metal a good choice for a farmhouse in East Windsor?",
@@ -275,7 +275,7 @@
    "South Windsor"
   ],
   "intro": "Enfield has two kinds of roof. Thompsonville and Hazardville have mill-era homes. Southwood Acres and Sherwood Manor have street after street of ranches and Capes from the 1950s and 1960s.",
-  "local": "Around two thirds of Enfield homes were built between 1950 and 1979, the highest share of any town on this site. Streets were often built all at once, so neighbors tend to need roofs in the same few years. If two or three houses near you have new ones, yours is probably the same age. In Thompsonville, look out for low-slope porches and additions behind older two-family homes.",
+  "local": "Around two thirds of Enfield homes were built between 1950 and 1979. Streets were often built all at once, so neighbors tend to need roofs in the same few years. If two or three houses near you have new ones, yours is probably the same age. In Thompsonville, look out for low-slope porches and additions behind older two-family homes.",
   "q": [
    [
     "Can a few missing shingles be repaired on an Enfield home?",
@@ -393,8 +393,8 @@
    "Windsor",
    "Newington"
   ],
-  "intro": "Hartford has the oldest housing of any town on this site. About three quarters of its homes were built before 1950, and about half by 1925.",
-  "local": "The West End has large houses from the early 1900s with slate, dormers and tall brick chimneys. Frog Hollow, Barry Square and Parkville have the brick and frame multi-family buildings the city is known for, many with flat roofs behind a parapet. State records list more than 900 homes with flat roofs and 225 with slate, so an asphalt-only roofer will not be the right fit for a good part of the city.",
+  "intro": "Hartford has some of the oldest homes in the area. About three quarters of its homes were built before 1950, and about half by 1925.",
+  "local": "The West End has large houses from the early 1900s with slate, dormers and tall brick chimneys. Frog Hollow, Barry Square and Parkville have the brick and frame multi-family buildings the city is known for, many with flat roofs behind a parapet. More than 900 homes have flat roofs and over 200 have slate, so it pays to say what kind of roof you have when you call.",
   "q": [
    [
     "What usually fails on a flat roof in Hartford?",
@@ -448,7 +448,7 @@
    "East Windsor"
   ],
   "intro": "Manchester's silk mills shaped the town, and the streets around the Cheney district still have the houses built for people who worked there. Capes and Colonials make up most of the rest.",
-  "local": "Capes are the most common style in state records for Manchester, with close to 4,000 of them. Dormers and knee walls make them prone to ice dams and flashing leaks, so the small side attics deserve extra time. Two-family homes near the center often have steep main roofs and shallow porches.",
+  "local": "Capes are the most common style in Manchester, with close to 4,000 of them. Dormers and knee walls make them prone to ice dams and flashing leaks, so the small side attics deserve extra time. Two-family homes near the center often have steep main roofs and shallow porches.",
   "q": [
    [
     "Why do Capes in Manchester get ice dams?",
@@ -504,7 +504,7 @@
    "West Hartford"
   ],
   "intro": "New Britain was built by its hardware factories, and the housing followed. Two and three family homes stand shoulder to shoulder near the center, with Capes and ranches toward Stanley Quarter.",
-  "local": "State records list about 2,700 two-family homes and more than 1,500 three-family homes in New Britain. Narrow side yards, shared driveways and overhead wires affect how a roof is staged here. Tenants also need notice, parking and a safe way in and out while the work is going on.",
+  "local": "There are about 2,700 two-family homes and more than 1,500 three-family homes in New Britain. Narrow side yards, shared driveways and overhead wires affect how a roof is staged here. Tenants also need notice, parking and a safe way in and out while the work is going on.",
   "q": [
    [
     "What should landlords in New Britain plan for during a roof job?",
@@ -589,7 +589,7 @@
    "Berlin",
    "Glastonbury"
   ],
-  "intro": "Rocky Hill has one of the highest shares of condominiums of any town on this site, along with older homes near the river and Colonials from the last few decades to the west.",
+  "intro": "Rocky Hill has a lot of condominiums for its size, along with older homes near the river and Colonials from the last few decades to the west.",
   "local": "In the shared communities, roofs are done building by building under the association's plan. Single-family owners have more freedom, but watch the calendar: about three in ten Rocky Hill homes were built between 1980 and 1999, so many are on their original second roof and due for a check.",
   "q": [
    [
@@ -623,7 +623,7 @@
   "q": [
    [
     "What is the most common roof in Simsbury?",
-    "Asphalt shingles on a gable roof. State records show more than 7,300 Simsbury homes with asphalt, against 31 with metal and only 9 with slate."
+    "Asphalt shingles on a gable roof. More than 7,300 Simsbury homes have them. Metal and slate are rare here."
    ],
    [
     "A limb came down on my Simsbury roof. What now?",
@@ -703,7 +703,7 @@
    "Hartland"
   ],
   "intro": "Suffield's Main Street is lined with houses from the 1700s and 1800s, and there are tobacco barns still standing in the fields behind them. It has a wider mix of roofing materials than almost anywhere nearby.",
-  "local": "State records show 95 metal roofs, 51 slate and 31 wood shingle on Suffield homes. Those need different repair methods from asphalt, and different metals for the flashing. If your house is in the historic district around Main Street, check with the town before changing a visible material. Around Congamond Lakes, small converted cottages bring low slopes and tight lots.",
+  "local": "You will find metal, slate and wood shingle roofs on Suffield homes as well as asphalt. Those need different repair methods from asphalt, and different metals for the flashing. If your house is in the historic district around Main Street, check with the town before changing a visible material. Around Congamond Lakes, small converted cottages bring low slopes and tight lots.",
   "q": [
    [
     "Can a wood shingle roof in Suffield be repaired?",
@@ -734,7 +734,7 @@
    "New Britain"
   ],
   "intro": "West Hartford was mostly finished by the 1970s. Around half of its homes were built before 1950, and only about 4 percent since 1980, so this is a town of older houses that people look after.",
-  "local": "It also has the largest group of slate roofs of any town on this site: 538 homes in state records, plus more than 900 gambrels. Tudors and brick Colonials from the 1920s and 1930s often have slate, copper valleys and tall chimneys. Elmwood has smaller Capes and two-family homes in asphalt. The first question on any older house here is what is up there now and how much life is left in it.",
+  "local": "It also has more than 500 slate roofs, far more than its neighbors. Tudors and brick Colonials from the 1920s and 1930s often have slate, copper valleys and tall chimneys. Elmwood has smaller Capes and two-family homes in asphalt. The first question on any older house here is what is up there now and how much life is left in it.",
   "q": [
    [
     "How do I know if my West Hartford slate roof is worth saving?",
@@ -763,7 +763,7 @@
    "East Hartford"
   ],
   "intro": "Old Wethersfield is one of the largest historic districts in Connecticut, and houses there can be older than the country. The rest of town is mostly Colonials and ranches from the 1950s and 1960s.",
-  "local": "If you live in the historic district, exterior changes that can be seen from the street may go before the commission, so build that time into your plan. State records show 54 wood shingle roofs and 39 slate among Wethersfield homes. Elsewhere in town, saltboxes with long, shallow rear slopes are worth a careful look, since the back of the roof can be too flat for a normal shingle job.",
+  "local": "If you live in the historic district, exterior changes that can be seen from the street may go before the commission, so build that time into your plan. Some of its older homes still have wood shingle or slate roofs. Elsewhere in town, saltboxes with long, shallow rear slopes are worth a careful look, since the back of the roof can be too flat for a normal shingle job.",
   "q": [
    [
     "Can I repair a roof in Old Wethersfield without approval?",
@@ -792,7 +792,7 @@
    "East Granby"
   ],
   "intro": "Windsor calls itself Connecticut's first town, and Palisado Avenue has the houses to back that up. Most residents, though, live in Colonials, ranches and Capes built after the Second World War.",
-  "local": "Nearly 700 Windsor homes are listed as old style in state records, mostly around the center, Palisado and Poquonock. Those often have layered additions, brick chimneys and board decking. Raised ranches are common too, and many have a small roof over the entry that was flashed poorly from day one.",
+  "local": "Nearly 700 Windsor homes are older houses, mostly around the center, Palisado and Poquonock. Those often have layered additions, brick chimneys and board decking. Raised ranches are common too, and many have a small roof over the entry that was flashed poorly from day one.",
   "q": [
    [
     "Why does the small roof over my front door leak?",

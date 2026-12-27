@@ -6,16 +6,16 @@ lead: Pick what is wrong or enter the size of your home. You get a price range r
 img: plans
 
 ## What roof repairs cost in Connecticut {default gray}
-The calculator starts from these ranges and adjusts them for your roof.
+Not sure what counts as small? One missing shingle or one cracked boot is small. If the wood is wet, pick large.
 
 {repair_table}
 
-Small means one spot. Medium means one side or detail. Large means several spots or damage that has reached the wood. For what each job involves, see [roof repair](roof-repair) or [roof leak repair](roof-leak-repair).
+Water coming in? Ask about [roof leak repair](roof-leak-repair). For shingles, flashing or anything else, start with [roof repair](roof-repair).
 
 ## What a new roof costs in Connecticut {default}
 {material_table}
 
-Prices are per square foot of roof, not floor area. A 2,000 square foot Colonial and a 2,000 square foot ranch can have very different roofs. The [roof replacement cost](roof-replacement-cost) page explains each part of the price.
+Prices are per square foot of roof, not floor area. A 2,000 square foot Colonial and a 2,000 square foot ranch can have very different roofs. Thinking about a new one? Compare [roof replacement cost](roof-replacement-cost) by material.
 
 ## How the numbers are worked out {default gray}
 The repair ranges, material prices, steep roof increase, flashing, decking and temporary cover figures are based on published 2026 cost guides, several of them written by roofing companies. The small, medium and large steps are our reading of those ranges.

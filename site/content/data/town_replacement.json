@@ -2,11 +2,11 @@
  "Hartford": {
   "lead": "Hartford has the oldest homes in the area, so a new roof here is about the deck and the brick as much as the shingles. See what to plan for, then call.",
   "title": "What kind of roof is being replaced?",
-  "intro": "Three very different jobs share the name roof replacement in Hartford.",
+  "intro": "Tell us which of these sounds like yours.",
   "items": [
    [
     "Asphalt on a frame house",
-    "The usual job, on more than 13,000 homes in city records. Plan for a full tear-off, some new decking, ice barrier at the eaves, and new flashing at every chimney."
+    "The usual job, for most homes in the city. Plan for a full tear-off, some new decking, ice barrier at the eaves, and new flashing at every chimney."
    ],
    [
     "Flat roof on a brick building",
@@ -138,11 +138,11 @@
  "Bristol": {
   "lead": "Ranch, Cape or three-family, the roof on a Bristol home sets the price. Call with your address and the age of the roof to get it measured.",
   "title": "New roofs for Bristol homes",
-  "intro": "These are the house types that come up most, and what each one adds to the job.",
+  "intro": "Every style of house has its own quirks. Here is what to plan for with yours.",
   "items": [
    [
     "Ranches",
-    "Around 3,850 in the records. One of the simpler roofs to strip and cover. Wide eaves need ice barrier well up the slope."
+    "One of the simpler roofs to strip and cover. Wide eaves need ice barrier well up the slope."
    ],
    [
     "Capes",
