@@ -8,6 +8,8 @@ Static site, 56 pages, no dependencies. Upload everything inside `public/` (incl
 - `config.json`: business details. Empty fields are left off the site
 - `static/`: styles, fonts, photos (Unsplash licence)
 
+On Vercel, import the repository and leave the root directory as the repository root. `vercel.json` is written by `build.py` and serves `site/public` as is. Run the build and commit `public/` before pushing, since Vercel does not run Python here.
+
 Rebuild with `python3 build.py`. Do not edit `public/` by hand.
 
 ## Voice
@@ -17,7 +19,7 @@ The site is a free service that connects homeowners with independent roofers. Co
 ## Going live
 
 1. Fill in `brand_name`, `phone`, `email`, `address`, `license`, `base_url` and `form_endpoint` in `config.json`.
-2. Set `live` to `true`. This removes noindex from the pages and `.htaccess`, and adds canonical tags and a sitemap.
+2. Set `live` to `true`. This removes noindex from the pages, `.htaccess` and `vercel.json`, and adds canonical tags and a sitemap.
 3. Check that the privacy policy matches what the live site does (form handler, analytics, who receives requests), and update `legal_updated`.
 4. Rebuild and upload.
 

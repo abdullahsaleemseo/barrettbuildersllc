@@ -185,6 +185,12 @@ def main():
         ht='ErrorDocument 404 /404.html\nOptions -Indexes\n<IfModule mod_expires.c>\nExpiresActive On\nExpiresByType image/webp "access plus 1 month"\nExpiresByType font/woff2 "access plus 1 year"\n</IfModule>\n'
         if not C['live']: ht+='<IfModule mod_headers.c>\nHeader set X-Robots-Tag "noindex, nofollow"\n</IfModule>\n'
         (OUT/'.htaccess').write_text(ht)
+        if '--out' not in sys.argv:
+            # Vercel ignores .htaccess, so the same noindex switch is written to vercel.json
+            hd=[] if C['live'] else [{'source':'/(.*)','headers':[{'key':'X-Robots-Tag','value':'noindex, nofollow'}]}]
+            hd.append({'source':'/fonts/(.*)','headers':[{'key':'Cache-Control','value':'public, max-age=31536000'}]})
+            hd.append({'source':'/img/(.*)','headers':[{'key':'Cache-Control','value':'public, max-age=2592000'}]})
+            (R.parent/'vercel.json').write_text(json.dumps({'$schema':'https://openapi.vercel.sh/vercel.json','framework':None,'installCommand':'','buildCommand':'echo "Pages are prebuilt in site/public"','outputDirectory':'site/public','trailingSlash':True,'headers':hd},indent=2)+'\n')
         # crawling stays allowed on purpose: a blocked crawler can never see the noindex
         rb='User-agent: *\nAllow: /\n'
         if C['live'] and C['base_url']:
