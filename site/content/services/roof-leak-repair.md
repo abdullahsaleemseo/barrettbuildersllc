@@ -1,5 +1,5 @@
 parent: roof-repair
-title: Roof Leak Repair in Connecticut | Find the Source, Stop the Leak
+title: Roof Leak Repair in Connecticut | Call 24/7
 desc: Leaking roof in Connecticut? Call {phone}, 24/7, for roof leak repair. Pipe boots, chimneys, valleys and flat roofs, with typical repair prices.
 h1: Roof leak repair in Connecticut
 name: Roof leak repair

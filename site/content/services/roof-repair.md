@@ -1,4 +1,4 @@
-title: Roof Repair in Connecticut | Leaks, Shingles, Flashing, Ice Dams
+title: Roof Repair in Connecticut | Leaks, Shingles & Flashing
 desc: Need roof repair in Connecticut? Call {phone}, 24/7. Leaks, shingles, flashing, ice dams and flat roofs, with typical prices before you book.
 h1: Roof repair in Connecticut
 name: Roof repair

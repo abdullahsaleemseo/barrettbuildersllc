@@ -1,5 +1,5 @@
 parent: roof-replacement
-title: Roof Replacement Cost in Connecticut (2026) | What Drives the Price
+title: Roof Replacement Cost in Connecticut | 2026 Prices
 desc: Roof replacement cost in Connecticut for 2026: about $10,000 to $22,000 for asphalt on a 2,000 sq ft home. Compare materials, then call {phone}.
 h1: Roof replacement cost in Connecticut
 name: Roof replacement cost

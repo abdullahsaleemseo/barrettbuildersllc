@@ -45,3 +45,6 @@ While `live` is `false` every page is noindex. `robots.txt` still allows crawlin
 ## Search intent
 
 Service and town pages answer commercial searches: services, prices, how it works and a call come first. Do not add long how-to or history sections to them. Longer guide sections were removed and are in git history.
+
+## Share image and image sizes
+`static/img/share.jpg` (1200 x 630) is the preview shown when a link is shared. It has the site name and phone number on it, so make a new one if either changes. Every photo needs an 800, 1200 and 1600 pixel wide `.webp` file.

@@ -1,5 +1,5 @@
-title: Roof Replacement in Connecticut | New Roof Prices & Estimates
-desc: Roof replacement in Connecticut. Call {phone}, 24/7, for a new roof. Asphalt, flat, metal and slate, with typical prices and what your estimate should list.
+title: Roof Replacement in Connecticut | New Roof Prices
+desc: Roof replacement in Connecticut. Call {phone}, 24/7, for a new roof. Asphalt, flat, metal and slate roofs, with typical prices.
 h1: Roof replacement in Connecticut
 name: Roof replacement
 short: Full tear-off down to the deck, bad wood replaced, then a complete new roof system with ice barrier, flashing and ventilation.
