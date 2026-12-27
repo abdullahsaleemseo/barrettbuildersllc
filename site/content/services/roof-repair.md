@@ -1,5 +1,5 @@
-title: Roof Repair in Connecticut | Leaks, Shingles, Flashing, Storm Damage
-desc: Roof repair in Connecticut that starts with finding the real cause. Leaks, missing shingles, chimney flashing, ice dam and storm damage, flat roofs and rotted decking.
+title: Roof Repair in Connecticut | Leaks, Shingles, Flashing, Ice Dams
+desc: Roof repair in Connecticut: what it costs, which repairs last and how to reach a roofer 24/7. Leaks, shingles, flashing, ice dams and flat roofs.
 h1: Roof repair in Connecticut
 name: Roof repair
 short: Leaks, lifted shingles, tired flashing, storm and ice damage. Find the cause, fix the cause, and leave the good parts of the roof alone.
@@ -13,8 +13,20 @@ This is why so many repairs fail. Someone smears sealant on the shingle above th
 
 [Request a roof repair estimate](contact){btn}
 
-## Types of roof repair {children}
-Each of these has its own causes and its own right way to fix it. Pick the one closest to what you are seeing.
+## Types of roof repair {cards}
+Two problems have their own page: [roof leak repair](roof-leak-repair) for stains and drips, and [emergency roof repair](emergency-roof-repair) for storm damage and water coming in now. The rest are covered here.
+### Shingle repair
+Missing, creased or cracked shingles are swapped one at a time and hand sealed, as long as the ones around them still bend.
+### Flashing repair
+Metal at chimneys, walls, skylights and vents is rebuilt in layers. Tar over old metal is not a repair.
+### Ice dam repair
+Wet decking and lifted shingles at the eaves are replaced and the ice barrier is extended. The attic heat that caused it needs attention too.
+### Flat roof repair
+Open seams, splits and blisters on rubber, TPO and modified bitumen are patched with material made for that membrane.
+### Rotted decking repair
+Soft plywood or boards are cut back to solid wood and replaced before anything goes over them.
+### Vent and pipe boot repair
+A cracked rubber collar is one of the most common leaks on a roof that is otherwise fine, and one of the smallest jobs.
 
 ## What is included in a roof repair {default}
 "Roof repair" can mean a tube of sealant or two days of careful work. This is what the job covers when it is done as a repair and not as a cover-up.
@@ -136,7 +148,7 @@ There is a point where repair money stops making sense. If one repair costs more
 ## When a repair is the wrong choice {split plans}
 There comes a point when patching no longer makes sense. The usual signs are shingles that crack when lifted, leaks turning up in a new place each season, or soft decking in more than one area.
 
-At that point, each repair disturbs brittle shingles around it and creates the next leak. The money is better put toward a [roof replacement](roof-replacement). If only one side is worn out, look at a [partial roof replacement](partial-roof-replacement) first.
+At that point, each repair disturbs brittle shingles around it and creates the next leak. The money is better put toward a [roof replacement](roof-replacement). If only one side is worn out, ask for a price on that slope alone first.
 
 ## Common situations, and what usually fixes them {cards}
 ### The buyer's inspector flagged the roof
@@ -189,11 +201,11 @@ Small jobs attract people with a ladder and a bucket of tar. A few questions sor
 
 ## Repairs by type of roof {cards gray}
 ### Asphalt shingles
-Most repairs in the state. Individual shingles, boots and flashing can all be replaced while the roof is still flexible. See [shingle roof repair](shingle-roof-repair).
+Most repairs in the state. Individual shingles, boots and flashing can all be replaced while the roof is still flexible.
 ### Flat and low-slope membranes
-Every product needs its own primer, tape or weld. Asphalt cement on rubber does damage. See [flat roof repair](flat-roof-repair).
+Every product needs its own primer, tape or weld. Asphalt cement on rubber does damage.
 ### Slate
-Single slates can be pulled and replaced without disturbing the rest. The danger is foot traffic and tar. Read about [repairing or replacing slate](slate-roof-replacement).
+Single slates can be pulled and replaced without disturbing the rest. The danger is foot traffic and tar.
 ### Metal
 Loose screws, dried washers and split sealant at the trim are the usual faults. Panels themselves seldom leak.
 ### Wood shingles

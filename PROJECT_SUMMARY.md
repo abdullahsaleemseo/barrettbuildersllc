@@ -45,7 +45,7 @@ Home · About · Roofing · Other Services · Contact
 ## Inputs (pending from owner)
 - [x] Old website design (screenshots)
 - [x] New design reference(s)
-- [x] Service focus: roof repair, roof replacement, roof installation (no washing or cleaning)
+- [x] Service focus: roof repair, roof replacement, emergency roof repair (no washing or cleaning)
 - [ ] Further requirements (tech stack, pages, etc.)
 
 ## Temporary content rules (until the owner lifts them)
@@ -54,3 +54,5 @@ Home · About · Roofing · Other Services · Contact
 - Keep the whole site noindex
 - The site is positioned as a free service connecting homeowners with independent roofers, not as a roofing contractor
 - Phone calls are the main call to action. The number is (877) 792-0431, given by the owner
+- Phone line hours: 24 hours, 7 days a week
+- Brand name, old address, founding year and reviews stay off the site until the link to the original business is documented

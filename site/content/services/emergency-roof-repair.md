@@ -1,10 +1,10 @@
 parent: roof-repair
-title: Emergency Roof Repair in Connecticut | Tarping and Fast Protection
+title: Emergency Roof Repair in Connecticut | 24/7 Phone Line
 desc: Emergency roof repair in Connecticut after wind, fallen trees or sudden leaks. What to do first, how temporary protection works and what follows it.
 h1: Emergency roof repair in Connecticut
 name: Emergency roof repair
 short: Temporary protection after a storm or sudden leak, then a proper permanent repair.
-lead: When water is coming in, the first job is to stop more damage. The permanent repair comes after, once the roof is dry and the failed part can be seen.
+lead: The phone line is open 24 hours a day. When water is coming in, the first job is to stop more damage. The permanent repair comes after, once the roof is dry and the failed part can be seen.
 img: repair
 
 ## First, make sure everyone is safe {default gray}
@@ -73,7 +73,7 @@ The state is heavily wooded, and wet soil with a strong wind brings down whole t
 Gusts start at an edge or a ridge and peel back from there. A strip of missing shingles leaves underlayment exposed. That will usually shed rain for a short time, provided it has not torn.
 
 ### Ice and thaw
-A leak that starts on a sunny day in February with snow on the roof is almost always an ice dam. The emergency step is to let the trapped water drain, not to hammer at the ice. See [ice dam roof repair](ice-dam-roof-repair).
+A leak that starts on a sunny day in February with snow on the roof is almost always an ice dam. The emergency step is to let the trapped water drain, not to hammer at the ice.
 
 ### Heavy snow
 Flat roofs, porches and carports are the ones to watch, especially after rain falls on top of snow. Signs of overload are doors that jam, cracks spreading from corners, and creaking. Leave the building and call for help.
@@ -99,7 +99,7 @@ The boards that hold a tarp should be fixed into rafters through sound roofing b
 ## A tarp buys time, not a season {split capebrown}
 Tarps flap, tear and let sun through. In Connecticut wind they are good for days or a few weeks. Leaving one on through winter usually means wet decking, and a small repair becomes a large one.
 
-Keep every receipt for temporary work. Most policies ask you to prevent further damage, and reasonable costs for doing that are often considered as part of a claim. Your insurer will tell you what your policy allows. More on documenting a claim is on the [storm damage roof repair](storm-damage-roof-repair) page.
+Keep every receipt for temporary work. Most policies ask you to prevent further damage, and reasonable costs for doing that are often considered as part of a claim. Your insurer will tell you what your policy allows.
 
 [Get connected with a roofer](contact){btn}
 
@@ -185,8 +185,6 @@ A sheet that has started to lift needs weight or temporary fastening along the o
 
 ### Keep records for each unit
 Photograph damage in every apartment. Tenants' belongings usually fall under their own renters insurance, while the building is on the owner's policy.
-
-The permanent options are on the [flat roof repair](flat-roof-repair) page.
 
 ## Questions to ask whoever answers your emergency call {cards}
 ### Is the price for covering it fixed?

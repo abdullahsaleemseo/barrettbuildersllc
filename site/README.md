@@ -1,6 +1,6 @@
 # Connecticut roofing website
 
-Static site, 56 pages, no dependencies. Upload everything inside `public/` (including `.htaccess`) to the web root.
+Static site, 41 pages, no dependencies. Upload everything inside `public/` (including `.htaccess`) to the web root.
 
 - `content/home.md`, `content/services/*.md`: page text
 - `content/data/town_copy.json`: town text. `town_stats.json`: figures from the 2026 Connecticut Parcel and CAMA Data on data.ct.gov
@@ -11,6 +11,17 @@ Static site, 56 pages, no dependencies. Upload everything inside `public/` (incl
 On Vercel, import the repository and leave the root directory as the repository root. `vercel.json` is written by `build.py` and serves `site/public` as is. Run the build and commit `public/` before pushing, since Vercel does not run Python here.
 
 Rebuild with `python3 build.py`. Do not edit `public/` by hand.
+
+## Focus
+
+Each page has one main search topic, so pages do not compete with each other:
+
+- Home: roofing contractors in Connecticut
+- `roof-repair`, `roof-replacement`: the two services, state level
+- `roof-leak-repair`, `emergency-roof-repair`, `roof-replacement-cost`: supporting pages
+- 29 town pages: roof repair and roofers in that town. Unique copy per town is in `content/data/town_focus.md` and `town_copy.json`
+
+Older pages (roof installation, metal, slate, flashing and others) were removed. They are in git history before this change if they are needed again.
 
 ## Voice
 

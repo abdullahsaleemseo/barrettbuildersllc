@@ -99,7 +99,7 @@ The shingles above the pipe are unsealed and lifted, the old boot is pulled, and
 Siding is loosened or cut back to free the old metal. New pieces go in one at a time, each lying on top of one shingle and beneath the next, with the upper leg behind the house wrap. A kick-out at the bottom turns water into the gutter.
 
 ### Chimney
-Shingles come off around all four sides. Membrane is run up the brick. Then base, step and back pan flashing, and counterflashing set into a groove in the mortar. Wide chimneys get a cricket behind them. The whole process is on the [roof flashing repair](roof-flashing-repair) page.
+Shingles come off around all four sides. Membrane is run up the brick. Then base, step and back pan flashing, and counterflashing set into a groove in the mortar. Wide chimneys get a cricket behind them. More on that is in the [roof repair](roof-repair) guide.
 
 ### Valley
 Shingles are opened on both sides, wider than you would think, so new lining can lie flat. Nails stay away from the center line. The top shingle corners are clipped so water does not follow them sideways.
@@ -140,7 +140,7 @@ Ask whether the price covers finding the leak, or only fixing what is found. If 
 Wind from the northeast pushes rain sideways for hours. Walls and chimneys facing that way leak first, and may never leak in any other storm.
 
 ### January thaws
-Snow on the roof melts from the bottom up, and the runoff meets frozen gutters. Water backs up behind the ice and goes under the shingles. If that is your pattern, go to [ice dam roof repair](ice-dam-roof-repair).
+Snow on the roof melts from the bottom up, and the runoff meets frozen gutters. Water backs up behind the ice and goes under the shingles. If that is your pattern, look at the attic before you look at the shingles.
 
 ### Summer downpours
 Two inches in an hour overwhelms valleys and gutters that cope with ordinary rain. Leaks at the bottom of a valley or behind a chimney often belong here.
@@ -200,10 +200,10 @@ Those need covering before they need repairing, so begin with [emergency roof re
 
 ## Leaks by roof type {default}
 ### Asphalt shingles
-Nearly always at a detail: a boot, a wall, a chimney, a valley or a nail. When the open field leaks, the shingles are cracked or have lost their seal, and [shingle roof repair](shingle-roof-repair) explains how to judge whether they can be saved.
+Nearly always at a detail: a boot, a wall, a chimney, a valley or a nail. When the open field leaks, the shingles are cracked or have lost their seal. Bend one gently. If it cracks, the shingles around it are too old to lift for a repair.
 
 ### Flat and low-slope roofs
-Water travels between layers, so the opening may be 20 feet from the drip. Seams, corners and drains come first. Wet insulation has to be found and cut out, or the roof will keep leaking stored water after the hole is closed. See [flat roof repair](flat-roof-repair).
+Water travels between layers, so the opening may be 20 feet from the drip. Seams, corners and drains come first. Wet insulation has to be found and cut out, or the roof will keep leaking stored water after the hole is closed.
 
 ### Metal roofs
 Look at screws, end laps and trim. Rubber washers dry out after 10 to 20 years. Condensation under the panels can also drip like a leak if there is no proper underlayment.

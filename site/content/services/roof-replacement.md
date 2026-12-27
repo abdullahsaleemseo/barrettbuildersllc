@@ -1,4 +1,4 @@
-title: Roof Replacement in Connecticut | Full Tear-Off and New Roof
+title: Roof Replacement in Connecticut | New Roof Cost, Steps, Roofers
 desc: Roof replacement in Connecticut explained step by step: when it is time, what a full tear-off includes, ice barrier and ventilation rules, cost factors and timing.
 h1: Roof replacement in Connecticut
 name: Roof replacement
@@ -44,8 +44,20 @@ Housing age adds to it. State property records for 2026 cover about 970,000 home
 
 The practical result is that 20 to 25 years is a fair expectation for architectural shingles on a typical house. A shaded, well-vented slope can go further. A south slope over a stuffy attic may not reach 18.
 
-## Roof replacement options {children gray}
-The right route depends on what is up there now and how much of it has failed.
+## Which kind of roof replacement do you need? {cards gray}
+Prices for each material are on the [roof replacement cost](roof-replacement-cost) page.
+### Asphalt shingle roof
+What most Connecticut homes have. Full tear-off, new ice barrier and flashing, then architectural shingles.
+### Flat or low-slope roof
+For porches, additions and multi-family buildings. EPDM, TPO or modified bitumen, with slope and drains corrected.
+### Metal roof
+Standing seam for homes that hold a lot of snow or where you plan to stay for decades.
+### Slate roof
+Repair is worth pricing first. When the stone is worn out, choose new slate, synthetic slate or a heavy shingle.
+### One slope only
+Possible when one side has failed and the other has years left. The join belongs at the ridge.
+### New roof on an addition
+A new roof installation has to tie into the old one, with membrane and flashing running across the joint.
 
 ## Tear-off or a second layer? {default}
 Laying new shingles over old ones is cheaper on the day. It skips the dumpster and some labor. It also hides the deck, so any rot stays and keeps spreading. The old, uneven surface shows through the new shingles, the extra layer holds heat, and the next replacement costs more because there are two roofs to remove.
@@ -140,7 +152,7 @@ Most replacements here are like for like. Across about 868,000 Connecticut homes
 | Natural slate | About $12 to $24 | Looks right on old houses, lasts for generations | Weight, cost, few skilled installers |
 | EPDM membrane, low slope | About $5 to $12 | The right answer under 2 in 12 | Not for pitched roofs |
 
-Those figures come from several published guides that do not agree with each other. They are useful for comparing materials, not for budgeting your house to the dollar. More detail is on the [asphalt](asphalt-shingle-roof-replacement), [metal](metal-roof-installation), [slate](slate-roof-replacement) and [flat roof](flat-roof-replacement) pages.
+Those figures come from several published guides that do not agree with each other. They are useful for comparing materials, not for budgeting your house to the dollar.
 
 ## Problems a replacement should solve, not cover {default}
 A new roof is the one time everything is open. If any of these were bothering you before, they should be in the scope.
@@ -179,7 +191,7 @@ Until the old roof is off, the condition of the wood is an estimate. That is nor
 
 Ask for a price per sheet of plywood, or per foot for boards, written into the contract, along with how many are already included. Then ask how you will be told. A photo of the bad section with a tape measure in it settles most questions.
 
-The age of the house gives a hint of what to expect. Homes from before 1950 usually have solid boards, which are strong but may have wide gaps. Those from the 1950s to the 1970s often have thin plywood that has sagged between the rafters. Later homes tend to be fine except along the eaves and around old leaks. There is more on the [roof decking repair](roof-decking-repair) page.
+The age of the house gives a hint of what to expect. Homes from before 1950 usually have solid boards, which are strong but may have wide gaps. Those from the 1950s to the 1970s often have thin plywood that has sagged between the rafters. Later homes tend to be fine except along the eaves and around old leaks.
 
 ## Living through the job {default gray}
 ### The week before

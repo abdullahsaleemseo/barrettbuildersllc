@@ -24,8 +24,6 @@ These are rounded from several guides and contractor sites for Connecticut. They
 
 Be careful with the words "2,000 square foot house". That is floor area. The third column is roof area, and the two can be very different. The roof area section below shows how to work out yours.
 
-Each material has its own page: [asphalt](asphalt-shingle-roof-replacement), [flat roofs](flat-roof-replacement), [metal](metal-roof-installation) and [slate](slate-roof-replacement).
-
 ## What moves the price up or down {cards gray}
 ### Roof area
 Roofers price by the square, which is 100 square feet of roof surface. That is always more than your floor area.
