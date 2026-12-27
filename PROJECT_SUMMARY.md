@@ -52,3 +52,4 @@ Home · About · Roofing · Other Services · Contact
 - No brand name, past phone number, address, founding year, reviews or credentials anywhere on the site
 - Homepage and service pages target Connecticut; only the location pages target towns
 - Keep the whole site noindex
+- The site is positioned as a free service connecting homeowners with independent roofers, not as a roofing contractor

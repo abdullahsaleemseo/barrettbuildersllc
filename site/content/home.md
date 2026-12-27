@@ -1,21 +1,29 @@
 title: Roofing Services in Connecticut | Repair, Replacement, Installation
 desc: Roofing in Connecticut for homes that deal with ice, wind and heavy rain. Roof repair, full roof replacement and new roof installation, with a clear written scope.
 h1: Roofing services in Connecticut
-lead: Roof repair, roof replacement and new roof installation for Connecticut homes. We find out what your roof needs, show you the evidence, and put the scope in writing before any work starts.
+lead: Roof repair, roof replacement and new roof installation for Connecticut homes. Learn what your roof needs, then get connected with an independent local roofer. The service is free for homeowners.
 img: hero
 
 ## A roof problem gets cheaper the earlier you understand it {split colonials}
 Most calls start the same way. There is a brown ring on the bedroom ceiling, a few shingles on the lawn after a windy night, or a home inspector has written "near end of life" in a report. None of those tells you what the roof needs. They only tell you it is time to look.
 
-So that is where we start. We check the roof from above, the attic from below, and the places where the roof meets something else, because that is where most leaks begin. Then you get one of three answers: repair it, replace it, or leave it alone for now and keep an eye on it.
+A good roofer checks the roof from above, the attic from below, and the places where the roof meets something else, because that is where most leaks begin. Then you should get one of three answers: repair it, replace it, or leave it alone for now and keep an eye on it.
 
 [Request an estimate](contact){btn}
 
-## Three services, done properly {services}
-We only do roofs. That keeps the work focused on three jobs and the smaller jobs that belong to each one.
+## Three services, explained properly {services}
+This site covers roofs and nothing else. Pick the job you need, read what it should include, and ask to be connected with a roofer who does it.
 
-## What Connecticut weather does to a roof {cards gray}
-A roof here goes through more in one year than a roof in a mild state goes through in three. These are the patterns behind most of the damage we look for.
+## How this free service works {steps gray}
+### Say what is wrong
+Fill in the short form with your town and what the roof is doing. There is no charge.
+### Get connected
+Your request goes to an independent roofing provider, who can contact you about it. Providers may not be available in every town at every time.
+### You decide
+Compare the written price, check the provider's registration and insurance, and hire them only if you are happy. The agreement is between you and them.
+
+## What Connecticut weather does to a roof {cards}
+A roof here goes through more in one year than a roof in a mild state goes through in three. These are the patterns behind most of the damage roofers find here.
 ### Ice dams at the eaves
 Heat escaping into the attic melts snow from below. The water runs down, reaches the cold overhang and freezes. The next melt has nowhere to go, so it backs up under the shingles. [How ice dam damage is repaired](ice-dam-roof-repair)
 ### Nor'easters and wind
@@ -32,7 +40,7 @@ Snow load tests the deck and the framing. Low-slope porch and addition roofs suf
 ## Repair or replace? A straight way to decide {default}
 Nobody should buy a new roof because of one leak. Nobody should pay for a fifth patch on a roof that is finished either. These are the questions that settle it.
 
-| What we find | Usually points to repair | Usually points to replacement |
+| What the roofer finds | Usually points to repair | Usually points to replacement |
 |---|---|---|
 | Age of an asphalt roof | Under about 15 years | Past 20 to 25 years |
 | Where the damage is | One slope or one detail | Several slopes, or everywhere |
@@ -53,12 +61,12 @@ Shingles are the part you see. The parts you do not see decide how long the roof
 - **Shingles and ridge vent:** the weather surface, and the exit for warm attic air.
 
 ## How a roofing job runs from first look to final sweep {steps dark}
-### We look at the whole roof
-Shingles, flashing, valleys, vents, the deck where we can see it, and the attic. We take photos as we go so you can see what we saw.
+### The whole roof gets checked
+Shingles, flashing, valleys, vents, the visible parts of the deck, and the attic. Ask for photos, so you can see what the roofer saw.
 ### You get a written scope
 Materials by name, what gets removed, what gets replaced, how surprises such as rotten decking are priced, and what the total covers.
 ### Permit and scheduling
-Most Connecticut towns want a building permit for a full replacement. We agree who files it, then pick a dry window.
+Most Connecticut towns want a building permit for a full replacement. Agree who files it, then pick a dry window.
 ### Protection goes down first
 Tarps over planting beds, plywood where debris will land, and a clear path to your doors.
 ### The roof goes on in order
@@ -84,12 +92,12 @@ Slate can outlast several asphalt roofs. The nails, flashing and valleys wear ou
 ## What a new roof costs in Connecticut {split street}
 Published 2026 cost guides put a typical asphalt roof on a 2,000 square foot Connecticut home somewhere between $10,000 and $22,000. That is a wide range because houses differ, not because roofing is a mystery.
 
-The things that move the number are roof area, pitch, the number of layers to remove, how much decking has to be replaced, chimneys and skylights, and the shingle you choose. We break each of these down on the [roof replacement cost](roof-replacement-cost) page so you can read any estimate, including one from another roofer, with confidence.
+The things that move the number are roof area, pitch, the number of layers to remove, how much decking has to be replaced, chimneys and skylights, and the shingle you choose. Each of these is broken down on the [roof replacement cost](roof-replacement-cost) page so you can read any estimate, with confidence.
 
 [See what drives the cost](roof-replacement-cost){btn}
 
 ## Roofing across Connecticut {towns gray}
-Our work covers homes across the state. The town pages below look at local housing age and roof types using state property records, so you can see what is common near you.
+Homeowners anywhere in the state can use this service. The town pages below look at local housing age and roof types using state property records, so you can see what is common near you.
 
 ## Frequently asked questions {faq}
 ### How do I know if my roof needs repair or replacement?
@@ -99,10 +107,10 @@ Most architectural shingle roofs give about 20 to 30 years here. Older three-tab
 ### Do I need a permit to replace a roof in Connecticut?
 Most towns require a building permit for a full replacement, and the fee is set by the town. Small repairs often do not need one. Call your local building department before work starts, because the rules on what counts as a repair vary.
 ### Can a roof be replaced in winter?
-Yes, on dry days with safe footing. Shingle seal strips need warmth to bond, so in cold weather some shingles are sealed by hand. If your roof can safely wait until spring, we will say so. If it is leaking, it should not wait.
+Yes, on dry days with safe footing. Shingle seal strips need warmth to bond, so in cold weather some shingles are sealed by hand. If the roof can safely wait until spring, an honest roofer will say so. If it is leaking, it should not wait.
 ### Can new shingles go over the old ones?
-Building code allows a second layer in some cases, but not over two existing layers, and not over shingles that are soaked or badly deteriorated. We recommend a full tear-off in most cases because it is the only way to see and fix the deck.
+Building code allows a second layer in some cases, but not over two existing layers, and not over shingles that are soaked or badly deteriorated. A full tear-off is the better choice in most cases because it is the only way to see and fix the deck.
 ### What should a Connecticut roofing contract include?
 State law requires a written contract for home improvement work, signed by both sides, with the contractor's name, address and registration number, start and completion dates, and notice of your right to cancel within three business days. You can check any contractor's registration on the state eLicense website.
-### Will you work with my insurance company?
-We can document storm damage with photos and a written scope that you can give your insurer. The decision on coverage is always the insurer's. Nobody can promise you a claim will be approved, and you should be careful of anyone who does.
+### Can a roofer help with my insurance claim?
+A roofer can document storm damage with photos and a written scope that you can give your insurer. The decision on coverage is always the insurer's. Nobody can promise you a claim will be approved, and you should be careful of anyone who does.
