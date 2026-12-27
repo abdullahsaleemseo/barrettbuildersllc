@@ -3,7 +3,7 @@
 ## Overview
 - **Project:** Rebuild of an existing (old) website
 - **Domain:** https://barrettbuildersllc.com/
-- **Status:** Old design reviewed — waiting on new reference + service focus
+- **Status:** First version of the new site built in `site/` (noindex preview). See `site/README.md`
 
 ## Core Business Details (from old site)
 - **Business name:** Barrett Builders LLC
@@ -44,6 +44,11 @@ Home · About · Roofing · Other Services · Contact
 
 ## Inputs (pending from owner)
 - [x] Old website design (screenshots)
-- [ ] New design reference(s)
-- [ ] Service focus / list for the new site
+- [x] New design reference(s)
+- [x] Service focus: roof repair, roof replacement, roof installation (no washing or cleaning)
 - [ ] Further requirements (tech stack, pages, etc.)
+
+## Temporary content rules (until the owner lifts them)
+- No brand name, past phone number, address, founding year, reviews or credentials anywhere on the site
+- Homepage and service pages target Connecticut; only the location pages target towns
+- Keep the whole site noindex

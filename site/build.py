@@ -1,0 +1,179 @@
+#!/usr/bin/env python3
+"""Builds the static site. python3 build.py [--preview] [--out DIR]
+Edit text in content/, business details in config.json. No dependencies."""
+import json,re,sys,html,shutil,pathlib
+from diagrams import D
+R=pathlib.Path(__file__).parent; C=json.load(open(R/'config.json'))
+PRE='--preview' in sys.argv
+OUT=pathlib.Path(sys.argv[sys.argv.index('--out')+1]) if '--out' in sys.argv else R/'public'
+e=lambda s:html.escape(s,quote=True)
+ALT={'hero':'Roofer in a harness walking a shingle roof','repair':'Roofer standing on a shingle roof beside a ladder','colonials':'Row of Colonial style homes with shingle roofs','capebrown':'Older house with a worn brown shingle roof in fall','house2':'White house with gray shingle roof and several gables','street':'Homes with gray shingle roofs and front gables','autumn':'White gabled house among fall trees','metal':'White house with a red metal roof and dormers','plans':'Hand drawing building plans on paper','wood':'Carpenter measuring lumber on site','flat':'Low-slope roof edge on a brick building','woods':'House with dormers surrounded by tall trees','porch':'House with a covered front porch and gable dormers'}
+IMGS=['autumn','street','colonials','woods','house2','porch','capebrown']
+def load(p):
+    h,b=p.read_text().split('\n\n',1); m=dict(l.split(': ',1) for l in h.splitlines()); m['body']=b; return m
+S={p.stem:load(p) for p in (R/'content/services').glob('*.md')}
+PIL=['roof-repair','roof-replacement','roof-installation']
+ORD=['roof-leak-repair','emergency-roof-repair','storm-damage-roof-repair','shingle-roof-repair','roof-flashing-repair','ice-dam-roof-repair','flat-roof-repair','roof-decking-repair','asphalt-shingle-roof-replacement','flat-roof-replacement','slate-roof-replacement','partial-roof-replacement','roof-replacement-cost','asphalt-shingle-roof-installation','metal-roof-installation','flat-roof-installation','new-construction-roof-installation']
+assert set(ORD+PIL)==set(S)
+KIDS={p:[k for k in ORD if S[k]['parent']==p] for p in PIL}
+T=json.load(open(R/'content/data/town_copy.json')); ST=json.load(open(R/'content/data/town_stats.json'))
+tslug=lambda t:t.lower().replace(' ','-')+'-ct'
+PATH={'home':'','contact':'contact/','locations':'locations/'}
+for p in PIL:
+    PATH[p]=p+'/'
+    for k in KIDS[p]: PATH[k]=f'{p}/{k}/'
+for t in T: PATH[t]=f'locations/{tslug(t)}/'
+NAME=C['brand_name'] or C['placeholder_name']
+LOGO='<svg viewBox="0 0 46 34" aria-hidden="true"><path d="M23 0L46 19l-3 4L23 7 3 23l-3-4Z" fill="#d3212b"/><path d="M8 23L23 11l15 12v11H27V24h-8v10H8Z" fill="currentColor"/></svg>'
+class Page:
+    def __init__(s,path): s.up='../'*path.count('/')
+    def url(s,key):
+        p=PATH[key]; return (s.up+p+'index.html') if PRE else (s.up+p or './')
+    def img(s,n,cls='',eager=False,sizes='(max-width:860px) 100vw, 50vw'):
+        return f'<img src="{s.up}img/{n}-800.webp" srcset="{s.up}img/{n}-800.webp 800w, {s.up}img/{n}-1600.webp 1600w" sizes="{sizes}" width="1600" height="992" alt="{e(ALT[n])}" {"fetchpriority=high" if eager else "loading=lazy"}>'
+    def inl(s,t):
+        t=e(t).replace('&quot;','"').replace('&#x27;',"'")
+        t=re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',t)
+        return re.sub(r'\[(.+?)\]\(([^)]+)\)(\{btn\})?',lambda m:f'<a{" class=btn" if m[3] else ""} href="{s.url(m[2])}">{m[1]}</a>',t)
+    def md(s,t):
+        o=''
+        for b in re.split(r'\n\s*\n',t.strip()):
+            L=b.splitlines()
+            if L[0].startswith('|'):
+                rows=[[s.inl(c.strip()) for c in l.strip('|').split('|')] for l in L if not re.match(r'^\|[-| ]+$',l)]
+                o+='<div class="scroll"><table><thead><tr>'+''.join(f'<th>{c}</th>' for c in rows[0])+'</tr></thead><tbody>'+''.join('<tr><th scope="row">'+r[0]+'</th>'+''.join(f'<td>{c}</td>' for c in r[1:])+'</tr>' for r in rows[1:])+'</tbody></table></div>'
+            elif L[0].startswith('- '): o+='<ul>'+''.join(f'<li>{s.inl(l[2:])}</li>' for l in L)+'</ul>'
+            else: o+=f'<p>{s.inl(" ".join(L))}</p>'
+        return o
+def plain(t): return re.sub(r'\*\*|\{btn\}','',re.sub(r'\[(.+?)\]\([^)]+\)',r'\1',t)).strip()
+def h3s(b):
+    a=re.split(r'^### ',b,flags=re.M); return a[0].strip(),[(x.split('\n',1)[0].strip(),x.split('\n',1)[1].strip()) for x in a[1:]]
+def faq_html(pg,title,qs): return f'<section class="faq gray" id="faq"><div class="in"><h2>{title}</h2>'+''.join(f'<details{" open" if i==0 else ""}><summary><h3>{e(q)}</h3></summary>{pg.md(a)}</details>' for i,(q,a) in enumerate(qs))+'</div></section>'
+def kids(pg,ks): return '<div class="kids">'+''.join(f'<a href="{pg.url(k)}"><b>{S[k]["name"]}</b>{e(S[k]["short"])}</a>' for k in ks)+'</div>'
+def svc(pg):
+    im={'roof-repair':'repair','roof-replacement':'capebrown','roof-installation':'house2'}
+    return '<div class="svc">'+''.join(f'<article>{pg.img(im[p],sizes="(max-width:600px) 100vw, 33vw")}<div class="b"><h3><a href="{pg.url(p)}">{S[p]["name"]}</a></h3><p>{e(S[p]["short"])}</p><ul>'+''.join(f'<li><a href="{pg.url(k)}">{S[k]["name"]}</a></li>' for k in KIDS[p])+'</ul></div></article>' for p in PIL)+'</div>'
+def towns(pg): return '<ul class="towns">'+''.join(f'<li><a href="{pg.url(t)}">{t}, CT</a></li>' for t in T)+'</ul>'
+def grid(items,pg):
+    n=len(items); c='g2' if n in(2,4) else ('g4' if n==8 else '')
+    # pad so the last row of a grid never leaves a hole
+    pad=(-n)%(4 if c=='g4' else 2 if c else 3)
+    return f'<div class="grid {c}">'+''.join(f'<div><h3>{e(h)}</h3>{pg.md(b)}</div>' for h,b in items)+'<div aria-hidden="true"></div>'*pad+'</div>'
+def sections(pg,body,key):
+    out='';faqs=[];flip=0
+    for sec in re.split(r'^## ',body,flags=re.M)[1:]:
+        first,b=(sec.split('\n',1)+[''])[:2]
+        m=re.match(r'(.+?)(?: \{(.+?)\})?$',first.strip()); title=e(m[1]).replace('&#x27;',"'"); a=(m[2] or 'default').split(); k=a[0]
+        tone=next((x for x in('gray','dark') if x in a),''); b=b.strip()
+        if k=='faq': faqs=h3s(b)[1]; out+=faq_html(pg,title,faqs); continue
+        if k in('split','diagram'):
+            flip+=1
+            med=pg.img(a[1]) if k=='split' else f'<div class="fig">{D[a[1]]}</div>'
+            out+=f'<section class="{tone}"><div class="in split {"flip" if flip%2==0 else ""}"><div class="m">{med}</div><div class="t"><h2>{title}</h2>{pg.md(b)}</div></div></section>'; continue
+        if k=='default': out+=f'<section class="{tone}"><div class="in two"><h2>{title}</h2><div class="t">{pg.md(b)}</div></div></section>'; continue
+        intro,items=h3s(b); tail=''
+        if items:
+            h,x=items[-1]; mm=re.search(r'\n\n(\[[^\]]+\]\([^)]+\)\{btn\})\s*$',x)
+            if mm: items[-1]=(h,x[:mm.start()]); tail=f'<p style="margin:32px 0 0">{pg.inl(mm[1])}</p>'
+        head=f'<div class="head"><h2>{title}</h2>{pg.md(intro) if intro else ""}</div>'
+        inner={'cards':lambda:grid(items,pg),'steps':lambda:'<ol class="steps">'+''.join(f'<li><h3>{e(h)}</h3>{pg.md(x)}</li>' for h,x in items)+'</ol>','services':lambda:svc(pg),'children':lambda:kids(pg,KIDS[key]),'towns':lambda:towns(pg)}[k]()
+        out+=f'<section class="{tone}"><div class="in">{head}{inner}{tail}</div></section>'
+    return out,faqs
+def crumbs(pg,trail): return '<nav class="crumb" aria-label="Breadcrumb">'+' / '.join(f'<a href="{pg.url(k)}">{n}</a>' if k else n for k,n in trail)+'</nav>'
+def hero(pg,h1,lead,img,trail=None):
+    return f'<div class="hero">{pg.img(img,eager=True,sizes="100vw")}<div class="in">{crumbs(pg,trail) if trail else ""}<h1>{e(h1)}</h1><p class="lead">{e(lead)}</p><div class="acts"><a class="btn" href="{pg.url("contact")}">Request an estimate</a></div></div></div>'
+def cta(pg,t='Tell us what your roof is doing',p='Describe the problem, add your town, and we will take it from there.'):
+    return f'<section class="cta"><div class="in"><div><h2>{t}</h2><p>{p}</p></div><a class="btn" href="{pg.url("contact")}">Request an estimate</a></div></section>'
+def shell(pg,key,title,desc,main,ld):
+    cur=lambda k:' aria-current="page"' if k==key else ''
+    items=''.join(f'<li><a href="{pg.url(p)}"{cur(p)}>{S[p]["name"]}</a><ul>'+''.join(f'<li><a href="{pg.url(k)}"{cur(k)}>{S[k]["name"]}</a></li>' for k in KIDS[p])+'</ul></li>' for p in PIL)
+    links=f'<li><a href="{pg.url("home")}"{cur("home")}>Home</a></li>{items}<li><a href="{pg.url("locations")}"{cur("locations")}>Locations</a></li>'
+    logo=f'<a class="logo" href="{pg.url("home")}">{LOGO}<span>{e(NAME).replace(" ","<br>",1) if not C["brand_name"] else e(NAME)}</span></a>'
+    call=f'<a class="btn" href="tel:{re.sub(r"[^0-9+]","",C["phone"])}">{e(C["phone"])}</a>' if C['phone'] else f'<a class="btn" href="{pg.url("contact")}">Get an estimate</a>'
+    robots='' if C['live'] else '<meta name="robots" content="noindex, nofollow">'
+    canon=f'<link rel="canonical" href="{C["base_url"].rstrip("/")}/{PATH.get(key,"")}">' if C['base_url'] and key in PATH else ''
+    who=''.join(f'<p>{e(C[k])}</p>' for k in('address','phone','email') if C[k])
+    foot=f'<footer><div class="in"><div class="c"><div>{logo}<p>Roof repair, roof replacement and roof installation for homes in Connecticut.</p>{who}</div>'+''.join(f'<div><h2>{S[p]["name"]}</h2><ul>'+''.join(f'<li><a href="{pg.url(k)}">{S[k]["name"]}</a></li>' for k in [p]+KIDS[p])+'</ul></div>' for p in PIL)+f'</div><p class="fine"><a href="{pg.url("locations")}">All Connecticut locations</a> &nbsp; <a href="{pg.url("contact")}">Contact</a>{" &nbsp; Registration "+e(C["license"]) if C["license"] else ""}</p></div></footer>'
+    lds=''.join(f'<script type="application/ld+json">{json.dumps(x,ensure_ascii=False).replace("</","<\\/")}</script>' for x in ld)
+    search=f'<meta name="claude:search" content="{e(desc)}">' if PRE else ''
+    return f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><title>{e(title)}</title>{search}<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{e(desc)}">{robots}{canon}<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website"><link rel="icon" href="{pg.up}img/icon.svg" type="image/svg+xml"><link rel="preload" href="{pg.up}fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{pg.up}style.css">{lds}</head><body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="in">{logo}<ul class="nav">{links}</ul>{call}<details class="mob"><summary>Menu</summary><nav aria-label="Mobile"><ul>{links}<li><a href="{pg.url("contact")}">Contact</a></li></ul></nav></details></div></header><main id="main">{main}</main>{foot}</body></html>\n'
+def ld_faq(q): return {'@context':'https://schema.org','@type':'FAQPage','mainEntity':[{'@type':'Question','name':a,'acceptedAnswer':{'@type':'Answer','text':plain(b)}} for a,b in q]}
+def ld_svc(n,d,area): return {'@context':'https://schema.org','@type':'Service','name':n,'serviceType':n,'description':d,'areaServed':area}
+CT={'@type':'State','name':'Connecticut'}
+N=0
+def write(key,title,desc,main,ld,path=None):
+    global N; N+=1; path=PATH[key] if path is None else path
+    f=OUT/path/'index.html'; f.parent.mkdir(parents=True,exist_ok=True); f.write_text(shell(Page(path),key,title,desc,main,ld))
+def town_sections(pg,t):
+    d=T[t]; s=ST.get(t); o=''
+    o+=f'<section><div class="in split"><div class="m">{pg.img(IMGS[list(T).index(t)%len(IMGS)])}</div><div class="t"><h2>Roofs in {t}</h2><p>{e(d["intro"])}</p><p>{e(d["local"])}</p></div></div></section>'
+    eras=[('Before 1950','pre50'),('1950 to 1979','mid'),('1980 to 1999','late'),('2000 and later','new')]
+    if s:
+        hi=max(eras,key=lambda x:s[x[1]])[1]; cov=s['cover']; tot=sum(cov.values()); ok=tot>.6*s['n']
+        nums=[(s['med'],'middle year built, so half the homes are that age or older'),(f"{s['n']:,}",'home records counted')]
+        if ok:
+            pct=100*cov.get('asphalt shingle',0)/tot; nums.append((f"{pct:.0f}%",'of recorded roofs are asphalt shingle'))
+            x=max(((cov.get(k,0),k) for k in('slate','metal','wood shingle'))); 
+            if x[0]>=5: nums.append((f'{x[0]:,}',f'homes recorded with a {x[1]} roof'))
+        while len(nums)%2: nums.pop() if len(nums)>2 else nums
+        txt={'pre50':'Most homes here were built before 1950. Expect board decking, brick chimneys and more than one past reroof. Ask about the price per foot for replacing boards, and have the chimney flashing looked at closely, because the masonry is as old as the house.',
+         'mid':'The largest group went up between 1950 and 1979. Those homes are often on their second or third roof, sometimes with two layers still in place. Thin plywood decking and blocked or missing soffit vents are common, and both are best fixed during a replacement.',
+         'late':'A large group dates from the 1980s and 1990s. An original roof from then is past its normal life. Roofs replaced in the early 2010s are now at the age when pipe boots and flashing start to go, before the shingles do.',
+         'new':'A large share was built after 2000. First roofs on these homes are reaching the age where a check-up makes sense, starting with pipe boots and the south-facing slopes.'}[hi]
+        cape=sum(n for k,n in s['style'] if 'cape' in k.lower())/s['n']; ranch=sum(n for k,n in s['style'] if 'ranch' in k.lower())/s['n']; col=sum(n for k,n in s['style'] if 'colonial' in k.lower())/s['n']
+        big=max((cape,'Cape'),(ranch,'ranch'),(col,'Colonial'))
+        sty={'Cape':'Capes lead the list of house styles, so dormer flashing and ice dams deserve extra attention.','ranch':'Ranches and raised ranches are the largest style group. They have low slopes and wide eaves, so ice barrier has to reach further up the roof.','Colonial':'Colonials are the largest style group. Their main slopes are simple, so leaks tend to come from chimneys, pipe boots and lower roofs that meet a wall.'}[big[1]] if big[0]>.15 else ''
+        o+=f'<section class="gray"><div class="in"><div class="head"><h2>How old are {t} homes, and what does that mean for your roof?</h2><p>{txt} {sty}</p></div><div class="data"><div class="nums">'+''.join(f'<div><b>{a}</b><span>{b}</span></div>' for a,b in nums)+'</div><div class="bars">'+''.join(f'<div{" class=hi" if k==hi else ""}><span>{n}</span><i style="width:{max(s[k],1)*100/max(s[q] for _,q in eras):.0f}%"></i><span>{s[k]}%</span></div>' for n,k in eras)+f'</div></div><p class="src">Year built, share of homes. Source: <a href="https://data.ct.gov/d/ibe8-9i3q" rel="nofollow">2026 Connecticut Parcel and CAMA Data</a>, residential records for {t}. Assessor records can lag behind recent work.</p></div></section>'
+    c=(s or {}).get('cover',{}); f=(s or {}).get('struct',{}).get('flat',0)
+    pick=['roof-leak-repair','roof-flashing-repair']
+    if c.get('slate',0)>=30: pick.append('slate-roof-replacement')
+    if f>=50: pick+=['flat-roof-repair','flat-roof-replacement']
+    if c.get('metal',0)>=35 or t=='Hartland': pick.append('metal-roof-installation')
+    for k in('ice-dam-roof-repair','asphalt-shingle-roof-replacement','storm-damage-roof-repair','roof-replacement-cost','shingle-roof-repair','roof-decking-repair'):
+        if len(pick)<6: pick.append(k)
+    o+=f'<section><div class="in"><div class="head"><h2>Roof repair, replacement and installation in {t}</h2><p>Start with the main service you need, or go straight to the problem that brought you here.</p></div>{kids(pg,PIL+pick[:5])}</div></section>'
+    o+=f'<section class="dark"><div class="in"><div class="head"><h2>What to expect when we look at a {t} roof</h2></div><ol class="steps"><li><h3>A few questions first</h3><p>Age of the roof, number of layers if you know it, where it leaks and in what weather. Photos from the ground help.</p></li><li><h3>Roof and attic check</h3><p>Shingles or membrane, flashing, valleys, vents and the underside of the deck.</p></li><li><h3>A written scope</h3><p>Repair, replace or wait, with photos and a price that lists each layer. The {t} building department can confirm the permit and fee for your job.</p></li></ol></div></section>'
+    o+=f'<section><div class="in two"><h2>Areas of {t} we cover</h2><div class="t"><ul class="chips">'+''.join(f'<li><span>{e(a)}</span></li>' for a in d['areas'])+f'</ul><h3 style="margin:30px 0 14px">Nearby towns</h3><ul class="chips">'+''.join(f'<li><a href="{pg.url(n)}">{n}</a></li>' for n in d['near'])+'</ul></div></div></section>'
+    return o
+def main():
+    shutil.rmtree(OUT,ignore_errors=True); shutil.copytree(R/'static',OUT)
+    (OUT/'img/icon.svg').write_text(LOGO.replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" ').replace('currentColor','#15171a'))
+    h=load(R/'content/home.md'); pg=Page(''); body,q=sections(pg,h['body'],'home')
+    opts=[('It is leaking','roof-leak-repair'),('Shingles are missing','shingle-roof-repair'),('Storm damage','storm-damage-roof-repair'),('Ice dams','ice-dam-roof-repair'),('It is just old','roof-replacement'),('I need a price','roof-replacement-cost'),('Flat roof trouble','flat-roof-repair'),('Building or adding on','roof-installation')]
+    hr=f'<div class="hero home">{pg.img(h["img"],eager=True,sizes="100vw")}<div class="in"><div><h1>{h["h1"]}</h1><p class="lead">{e(h["lead"])}</p><div class="acts"><a class="btn" href="{pg.url("contact")}">Request an estimate</a><a class="btn ghost" href="{pg.url("roof-replacement-cost")}">See roof costs</a></div></div><div class="pick"><h2>What is going on with your roof?</h2><div>'+''.join(f'<a href="{pg.url(k)}">{n}</a>' for n,k in opts)+'</div></div></div></div>'
+    write('home',h['title'],h['desc'],hr+body+cta(pg),[ld_svc('Roofing services',h['desc'],CT),ld_faq(q)])
+    for k,m in S.items():
+        pg=Page(PATH[k]); body,q=sections(pg,m['body'],k); par=m.get('parent')
+        tr=[('home','Home')]+([(par,S[par]['name'])] if par else [])+[(None,m['name'])]
+        rel=''
+        if par: rel=f'<section><div class="in"><div class="head"><h2>Related {S[par]["name"].lower()} services</h2></div>{kids(pg,[par]+[x for x in KIDS[par] if x!=k][:5])}</div></section>'
+        write(k,m['title'],m['desc'],hero(pg,m['h1'],m['lead'],m['img'],tr)+body+rel+cta(pg),[ld_svc(m['name'],m['desc'],CT),ld_faq(q)])
+    for t,d in T.items():
+        pg=Page(PATH[t]); q=[tuple(x) for x in d['q']]
+        q.append((f'Do I need a permit to replace a roof in {t}?',f'A full replacement normally needs a building permit, and {t} sets its own fee. The local building department can tell you what applies to your job, including whether a small repair needs one.'))
+        desc=f'Roofing in {t}, CT: roof repair, replacement and new installation. Local housing age, common roof types and the problems we look for on {t} homes.'
+        write(t,f'Roofing in {t}, CT | Roof Repair, Replacement, Installation',desc,hero(pg,f'Roofing in {t}, CT',f'Roof repair, roof replacement and new roof installation for homes in {t} and nearby towns.',IMGS[(list(T).index(t)+3)%len(IMGS)],[('home','Home'),('locations','Locations'),(None,t)])+town_sections(pg,t)+faq_html(pg,f'{t} roofing questions',q)+cta(pg,f'Need a roofer in {t}?','Send the details and a few photos if you have them.'),[ld_svc(f'Roofing in {t}, CT',desc,{'@type':'City','name':t,'containedInPlace':CT}),ld_faq(q)])
+    pg=Page('locations/')
+    old=sorted(ST,key=lambda t:ST[t]['med']); rows=''.join(f'<tr><th scope="row"><a href="{pg.url(t)}">{t}</a></th><td>{ST[t]["med"] if t in ST else "Not published"}</td><td>{str(ST[t]["pre50"])+"%" if t in ST else ""}</td><td>{str(ST[t]["new"])+"%" if t in ST else ""}</td></tr>' for t in old+[t for t in T if t not in ST])
+    loc=hero(pg,'Connecticut towns we cover','Pick your town for local housing age, common roof types and the problems we look for there.','street',[('home','Home'),(None,'Locations')])+f'<section><div class="in"><div class="head"><h2>Choose your town</h2></div>{towns(pg)}</div></section><section class="gray"><div class="in two"><div><h2>Which towns have the oldest homes?</h2><p style="margin-top:16px">Older homes tend to have board decking, brick chimneys and more past roofs. Newer ones have larger, more complex roof shapes. This table runs from oldest to newest by middle year built.</p></div><div class="t"><div class="scroll"><table><thead><tr><th>Town</th><th>Middle year built</th><th>Before 1950</th><th>Since 2000</th></tr></thead><tbody>{rows}</tbody></table></div><p class="src">Source: 2026 Connecticut Parcel and CAMA Data, residential records. Avon does not publish year built in this data set.</p></div></div></section>'+cta(pg)
+    write('locations','Roofing Service Areas in Connecticut | Towns We Cover','Connecticut towns covered for roof repair, replacement and installation, with local housing age and roof types for each one.',loc,[])
+    pg=Page('contact/'); ep=C['form_endpoint']
+    opt=''.join(f'<option>{x}</option>' for x in['Roof repair','Roof replacement','Roof installation','Not sure yet'])
+    form=f'<form id="est" method="post" action="{e(ep)}"><label>Name<input id="n" name="name" autocomplete="name" required></label><label>Phone<input id="p" name="phone" type="tel" autocomplete="tel" required></label><label>Email<input id="m" name="email" type="email" autocomplete="email"></label><label>Town<input id="t" name="town" autocomplete="address-level2" required></label><label class="f">What do you need?<select id="s" name="service">{opt}</select></label><label class="f">What is happening with the roof?<textarea id="d" name="details" rows="6"></textarea></label><div class="f"><button class="btn">Send request</button></div></form>'
+    if not ep: form+='<script>document.getElementById("est").addEventListener("submit",function(e){e.preventDefault();var p=this.querySelector(".msg")||document.createElement("p");p.className="msg";p.setAttribute("role","status");p.textContent="This is a preview. The form is not connected yet, so nothing was sent.";this.append(p)})</script>'
+    con=hero(pg,'Request a roofing estimate','Tell us what the roof is doing and where the house is. The more detail, the better the first answer.','plans',[('home','Home'),(None,'Contact')]).replace(f'<div class="acts"><a class="btn" href="{pg.url("contact")}">Request an estimate</a></div>','')+f'<section><div class="in two"><div><h2>Helpful to include</h2><ul style="margin-top:18px"><li>Roughly how old the roof is</li><li>Shingle, metal, slate or flat</li><li>Where the leak shows, and in what weather</li><li>One or two stories</li><li>Any date you are working toward, such as a house sale</li></ul><p>If anyone is hurt or a wire is down, call 911 or your utility first.</p></div><div class="t">{form}</div></div></section>'
+    write('contact','Request a Roofing Estimate in Connecticut','Request an estimate for roof repair, roof replacement or roof installation in Connecticut.',con,[])
+    if not PRE:
+        pg=Page(''); f=shell(pg,'404','Page not found','Page not found',f'<section><div class="in"><h1>Page not found</h1><p style="margin-top:18px">That page does not exist. Try the <a href="/">homepage</a> or the <a href="/locations/">list of towns</a>.</p></div></section>',[]).replace('href="./"','href="/"')
+        f=re.sub(r'(href|src)="(?!/|#|http|tel)([^"]+)"',r'\1="/\2"',f); (OUT/'404.html').write_text(f)
+        ht='ErrorDocument 404 /404.html\nOptions -Indexes\n<IfModule mod_expires.c>\nExpiresActive On\nExpiresByType image/webp "access plus 1 month"\nExpiresByType font/woff2 "access plus 1 year"\n</IfModule>\n'
+        if not C['live']: ht+='<IfModule mod_headers.c>\nHeader set X-Robots-Tag "noindex, nofollow"\n</IfModule>\n'
+        (OUT/'.htaccess').write_text(ht)
+        # crawling stays allowed on purpose: a blocked crawler can never see the noindex
+        rb='User-agent: *\nAllow: /\n'
+        if C['live'] and C['base_url']:
+            b=C['base_url'].rstrip('/'); rb+=f'Sitemap: {b}/sitemap.xml\n'
+            (OUT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{b}/{p}</loc></url>' for p in PATH.values())+'</urlset>\n')
+        (OUT/'robots.txt').write_text(rb)
+    print(N,'pages ->',OUT)
+main()
