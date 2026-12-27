@@ -4,7 +4,7 @@ desc: Roof replacement cost in Connecticut for 2026: about $10,000 to $22,000 fo
 h1: Roof replacement cost in Connecticut
 name: Roof replacement cost
 short: Prices by material and home size, and smart ways to keep the bill down.
-lead: Published 2026 guides put an asphalt roof on a 2,000 square foot Connecticut home at about $10,000 to $22,000. Compare prices by material, then call to get your own roof priced.
+lead: Most asphalt roofs on a 2,000 square foot Connecticut home cost about $10,000 to $22,000. Compare prices by material, then call to get your own roof priced.
 img: plans
 
 ## What a new roof costs in Connecticut {default}
@@ -27,7 +27,7 @@ Your roof is larger than your floor plan because of the slope and overhangs. The
 | Home | Roof area | Asphalt roof |
 |---|---|---|
 | Ranch, one story | About 2,000 sq ft | $8,000 to $16,000 |
-| Colonial, two stories | About 1,600 sq ft | $6,400 to $12,900 |
+| Colonial, two stories | About 1,600 sq ft | $6,400 to $12,800 |
 | Cape with dormers | About 1,600 sq ft | $6,400 to $12,800, usually near the top |
 
 A ranch often costs more than people expect because all the roof is on one level. A Cape has less roof but more corners, and that takes time.
@@ -74,12 +74,12 @@ Never pay the full amount before work starts. If you plan to finance, ask which 
 
 ## Roof cost questions {faq}
 ### How much is a new roof on a 2,000 square foot house in Connecticut?
-Published 2026 guides generally say between about $10,000 and $22,000 for asphalt. House shape matters as much as size, since a two-story home has roughly half the roof of a one-story home with the same living space.
+Usually about $10,000 to $22,000 for asphalt, based on published 2026 prices. A two-story home has roughly half the roof of a ranch with the same living space, so it often costs less.
 ### What does a "square" of roofing mean?
 One square is 100 square feet of roof surface. A 20-square roof is 2,000 square feet of roofing, before waste.
 ### Is the cheapest estimate a bad sign?
 Not always, but find out what is missing. Look for reused flashing, limited ice barrier and no decking price.
 ### How much deposit is reasonable?
-There is no single rule for every job. Paying a modest amount up front, more when materials arrive and work is under way, and the rest after the final check is a sensible pattern. Never pay it all at the start.
+A modest amount up front, more as the work moves along, and the rest once you have checked the finished roof. Never pay it all at the start.
 ### Is it cheaper to replace a roof in winter?
 Sometimes. Crews have more openings, but short days, snow removal and hand sealing take some of the saving back.

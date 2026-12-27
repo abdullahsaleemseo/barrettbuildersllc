@@ -1,107 +1,107 @@
 {
  "Hartford": {
   "title": "Roof repair by building type in Hartford",
-  "intro": "What a roof repair involves in Hartford depends mostly on the building. These are the four you see most.",
+  "intro": "Tell us what kind of building you have. It changes the repair.",
   "items": [
    [
-    "Flat roofs on brick multi-families",
-    "Flat roof repair starts with the drains, the parapet and the chimney base. If water sits on the roof two days after rain, say so when you call. A small membrane patch only holds if the insulation under it is dry."
+    "Flat roofs on multi-family buildings",
+    "Blocked drains, split seams and worn edges repaired before the water reaches the next floor down."
    ],
    [
-    "Two and three family frame houses",
-    "Rear porches are often covered separately from the main roof and wear out first. A stain on the third floor points at the main roof. A stain at the back wall points at the porch or where it meets the house."
+    "Two and three family homes",
+    "Leaking porch roofs, chimneys and worn shingles fixed, with your tenants kept in the loop."
    ],
    [
-    "Slate in the West End",
-    "More than 200 homes in the city still have slate. A slate roof repair should replace single slates with matching ones and use copper or stainless fasteners. Tar on slate hides the problem and makes the next repair harder."
+    "Slate roofs in the West End",
+    "Broken slates replaced with matching ones, and old copper repaired or renewed. No tar."
    ],
    [
-    "Asphalt shingles on older homes",
-    "Shingles cover more than 13,000 Hartford homes. On a house from the 1920s, nails may be going into old boards, so a good repair checks that the deck still holds them."
+    "Shingle roofs on older homes",
+    "Missing shingles, bad flashing and soft boards replaced, so the repair holds."
    ]
   ],
   "q": [
    [
     "Who do I call for emergency roof repair in Hartford at night?",
-    "Our phone line is open 24 hours a day. If a wire is down or a ceiling is sagging, leave the area and call 911 or the electric utility first. Then call about a temporary cover for the roof."
+    "Call us. The line is open 24 hours a day. If a wire is down or a ceiling is sagging, get out and call 911 or the electric company first."
    ]
   ]
  },
  "West Hartford": {
   "title": "Roof repair by house style in West Hartford",
-  "intro": "Roofers in West Hartford move between slate Tudors and plain asphalt Capes in the same week. The style of your house says a lot about where a leak will start.",
+  "intro": "The style of your house says a lot about where the leak will be.",
   "items": [
    [
     "Colonials",
-    "More than 9,000 homes here are Colonials. The big front and back slopes last well. Leaks start at the chimney, at pipe boots, and where a lower porch or garage roof meets a wall."
+    "Leaking chimneys, cracked pipe boots and porch roofs that let water in at the wall."
    ],
    [
-    "Tudors and brick homes with slate",
-    "Slate roof repair is usually about metal: worn copper valleys, tired flashing and rusted nails. Ask for photos of all three before anyone talks about removing the slate."
+    "Slate Tudors and brick homes",
+    "Broken slates, worn copper valleys and old flashing repaired, so you can keep the roof you have."
    ],
    [
-    "Capes",
-    "There are close to 2,900 Capes, many in Elmwood. Dormer cheeks and warm knee walls lead to ice dams, so the attic matters as much as the shingles."
+    "Elmwood Capes",
+    "Dormer leaks and ice dam damage fixed, along with the cause in the attic."
    ],
    [
     "Ranches and split levels",
-    "Roughly 4,000 homes fall in this group. Low slopes drain slowly, and a split level has a wall where two roofs meet. Failed step flashing at that wall is a common leak and can be repaired on its own."
+    "New flashing where the lower roof meets the wall, and better protection at the eaves."
    ]
   ],
   "q": [
    [
     "How much does slate roof repair cost in West Hartford?",
-    "It depends on how many slates are broken, how steep the roof is and whether the copper needs work. Ask for a price per slate and a separate line for flashing, so two estimates can be compared."
+    "It depends on how many slates are broken and whether the copper needs work. Call with a few photos ready, and ask for the slates and the metal to be priced separately."
    ]
   ]
  },
  "New Britain": {
   "title": "Roof repair by house type in New Britain",
-  "intro": "New Britain mixes tight city lots with quiet streets of Capes and ranches. Each brings its own roofing problems.",
+  "intro": "City lots and quiet streets of Capes need different repairs. We can help with both.",
   "items": [
    [
-    "Three-family houses",
-    "New Britain has more than 1,500 of them. The main roof is high and hard to reach, so ladders or staging can cost more than the repair itself. Ask for that as its own line."
+    "Three-family homes",
+    "High roofs, shared chimneys and flat sections. Ask for the ladder or staging cost to be listed on its own."
    ],
    [
-    "Two-family houses",
-    "Porch roofs front and back are low sloped and often need membrane rather than shingles. Shingles on a nearly flat porch are a common reason a roof leak keeps coming back."
+    "Two-family homes",
+    "Porch roofs that are too flat for shingles can be given a membrane, and that ends the repeat leaks."
    ],
    [
     "Capes near Stanley Quarter",
-    "Capes are the largest single style in the city, with about 3,400. Look at dormer flashing and attic insulation first when a ceiling stains in winter."
+    "Winter stains near a dormer usually mean flashing, ice or both. Each has a proper fix."
    ],
    [
     "Ranches",
-    "Around 2,100 homes. Wide eaves and a low pitch let ice creep a long way up. If a ceiling stains along the outside wall in February, look for an ice dam before blaming the shingles."
+    "Ice damage along the eaves repaired, with more barrier added so it does not return."
    ]
   ],
   "q": [
    [
     "Who pays for a roof leak in a New Britain rental?",
-    "The owner is normally responsible for the roof. Tenants should report the leak in writing with photos, and owners should get it covered quickly, since a slow response can damage more than one apartment."
+    "Normally the owner. If you are a tenant, report it in writing with photos. If you are the owner, call early, because one leak can reach more than one apartment."
    ]
   ]
  },
  "Manchester": {
   "title": "Roof repair by house style in Manchester",
-  "intro": "Capes get most of the attention, but Manchester roofers see plenty of Colonials, ranches and newer homes too.",
+  "intro": "Capes, Colonials, ranches or something newer, here is what usually needs fixing.",
   "items": [
    [
     "Capes",
-    "Two dormers add four side walls where shingles meet siding, and each one relies on step flashing. That is where most Cape leaks begin, and it can usually be repaired without touching the rest of the roof."
+    "New step flashing at the dormers and repairs to ice damage along the eaves."
    ],
    [
     "Colonials",
-    "About 3,400 homes. Chimney flashing and pipe boots cause most roof leaks here. Both can be repaired on their own if the shingles still bend without cracking."
+    "Leaking chimneys and cracked pipe boots, two of the simpler repairs on any roof."
    ],
    [
     "Ranches",
-    "About 2,400 homes. They are easy to reach, so small repairs are usually quicker. Low slopes let wind push rain under loose shingles, so lifted tabs should be sealed early."
+    "Loose shingles sealed or replaced before the wind takes the next row."
    ],
    [
     "Homes from the 1980s and 1990s",
-    "Around 14 percent of Manchester homes date from these years. If the first roof was replaced around 2010, pipe boots are now due for a look even if the shingles seem fine."
+    "Worn boots and flashing renewed while the shingles are still good."
    ]
   ],
   "q": [

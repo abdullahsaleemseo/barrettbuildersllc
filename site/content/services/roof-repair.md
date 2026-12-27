@@ -88,14 +88,14 @@ Ask for both prices on the same visit. Then you can decide with real numbers in 
 
 ## Roof repair questions {faq}
 ### Can a roof leak be repaired without replacing the whole roof?
-Usually, yes. Most leaks come from one failed detail such as a pipe boot, a chimney corner or a few damaged shingles. If the surrounding shingles are still flexible and the deck is solid, a local repair is the right call.
+Usually, yes. Most leaks come from one worn part, like a pipe boot, chimney flashing or a few shingles. If the rest of the roof is sound, that part can be fixed on its own.
 ### How long does a roof repair take?
 Most single repairs are finished in part of a day. Chimney reflashing and jobs with rotten decking can take a full day or more. Weather decides the rest.
 ### Can a roof be repaired in winter?
 Yes, when the surface is dry and safe. Asphalt shingles get brittle in the cold and need gentle handling and hand sealing. Some membrane work also has minimum temperatures, so in a cold snap the area may be protected first and finished when it warms up.
 ### Does homeowners insurance cover roof repair?
-Policies often cover sudden damage such as wind or a fallen limb, and exclude wear and age. Your policy and insurer decide. Take photos early, prevent further damage, and keep receipts for any emergency work.
+Often, if the damage was sudden, like wind or a fallen limb. Wear and age are usually not covered. Take photos, keep your receipts and call your insurer early.
 ### Do I need a permit for a roof repair in Connecticut?
-Small repairs often do not need one, but towns draw the line in different places. A quick call to your local building department gives you a firm answer.
+Small repairs often do not. Bigger ones may, and each town has its own rules, so check with your building department before work starts.
 ### Can I combine several small repairs into one visit?
 Yes, and it is usually better value. Setting up ladders and safety gear is a big part of a small job. Ask for the pipe boots and exposed nails to be checked while someone is already up there.

@@ -96,10 +96,10 @@ No. It is loud, and pets and young children may be happier elsewhere, but the ho
 ### Will I need a building permit?
 Most Connecticut towns require one for a full replacement. The estimate should say who applies and whether the fee is included.
 ### What happens if rotten wood is found?
-The roofer should stop, photograph it and show you. If the price per sheet is agreed in the estimate, you know the cost before it is replaced.
+You should be shown photos and told the cost before anything is replaced. Agree on a price per sheet in your estimate and there is no surprise.
 ### Can I replace only part of the roof?
-Sometimes. If one slope took storm damage or wore out early, replacing just that slope can work. Shingles will not match exactly and the join must be planned at a ridge, hip or valley.
+Often, yes. If one side took storm damage or wore out early, that side can be replaced on its own. The color may be slightly different from the older side.
 ### How long will a new roof last in Connecticut?
-Architectural asphalt typically gives 20 to 30 years here, standing seam metal 40 or more, and good slate far longer. Ventilation and installation decide which end of the range you get.
+Usually 20 to 30 years for architectural shingles, 40 or more for standing seam metal and far longer for good slate. Careful work and good attic airflow help you get the most out of it.
 ### Should skylights be replaced at the same time?
-If they are close to the age of the old roof, yes. The labor to flash around them is being spent anyway, and a failed seal two years later means opening a new roof.
+If they are as old as the roof, yes. It costs less now than opening up a new roof in two years because a seal failed.

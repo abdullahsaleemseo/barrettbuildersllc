@@ -76,14 +76,14 @@ Say what kind of roof you have when you call, so the right roofer comes out. If 
 
 ## Roof leak questions {faq}
 ### Why does my roof only leak sometimes?
-Because the gap only takes on water from one direction or at one volume. Wind-driven rain gets into places that calm rain never reaches. Write down the wind direction and how heavy the rain was, since that narrows the search.
+Some gaps only let water in when the wind blows a certain way or the rain is heavy. Note what the weather was like and tell us when you call. It helps find the spot faster.
 ### How do I tell a leak from condensation?
-Leaks follow rain or thaw and leave a defined trail. Condensation shows up in cold weather as widespread dampness, frost on nails or dark staining across the north side of the deck.
+A leak shows up after rain or a thaw, usually in one spot. Condensation shows up in cold weather and makes a wider area damp. If you are not sure, have the attic checked.
 ### Who should I call for a leak, a roofer or a plumber?
-If it follows rain or a thaw, call a roofer. If it happens in dry weather or after someone showers, call a plumber. If it only happens with the air conditioning running, check that drain first.
+If it follows rain or melting snow, call us. If it happens in dry weather or after someone showers, call a plumber. If it only happens with the air conditioning running, check that drain first.
 ### How long does it take to find a roof leak?
 Many are found in the first half hour. Leaks that depend on wind direction can take a water test of an hour or two, with one person on the roof and another in the attic.
 ### Can a leak dry up on its own?
-The stain can dry. The hole does not close. A leak that seems to have stopped is waiting for the same wind and rain to return.
+The stain can dry, but the hole is still there. It will leak again in the next storm like the last one.
 ### Does a roof leak cause mold?
 It can, if material stays damp for more than a day or two. Dry the area quickly and remove insulation that is soaked. Large or spreading patches are a job for a mold specialist.

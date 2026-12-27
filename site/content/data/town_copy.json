@@ -15,12 +15,12 @@
    "Burlington",
    "West Hartford"
   ],
-  "intro": "Avon runs from the Farmington River up the side of Talcott Mountain, and the roofs change with the ground. Houses near Route 44 sit in the valley. Homes up the ridge catch far more wind.",
-  "local": "The compact cottages around Secret Lake are a different job from the large Colonials off Route 10 and in West Avon. The cottages often have shallow rear additions that need membrane. The big Colonials have several valleys, tall chimneys and long upper slopes, so flashing and staging take up more of the work than the shingles do.",
+  "intro": "Living up on the Talcott Mountain side? Wind is probably what brought you here. Down by Route 44 or in West Avon, it is more likely a leaking valley, chimney or skylight.",
+  "local": "Big Colonials with tall chimneys and small cottages near Secret Lake need very different repairs. Tell us which one is yours and we can point you to the right help from the first call.",
   "q": [
    [
     "Are homes on Avon Mountain harder on roofs?",
-    "They tend to take stronger wind along the ridge line, so shingle edges and ridge caps deserve a closer look. Six nails per shingle and well-sealed starter strips are worth asking for on exposed slopes."
+    "They can be. Wind is stronger along the ridge, so edges and ridge caps come loose sooner. Extra nails and well-sealed edges are worth asking for on any repair up there."
    ],
    [
     "Why does my Avon skylight leak only in winter?",
@@ -44,12 +44,12 @@
    "Rocky Hill",
    "Wethersfield"
   ],
-  "intro": "Berlin is really three places: Kensington on the west side, East Berlin along the Mattabesset River, and the center between them. Each has its own age of house and its own roof problems.",
-  "local": "Kensington has older two-story homes with steep front gables, and later ranches filled in the land around them. Berlin also has more Dutch Colonials than most of its neighbors. Their gambrel roofs change pitch halfway down, and the line where the steep part meets the shallow part is the first place to check for lifted shingles.",
+  "intro": "Whether you are in Kensington, East Berlin or near the center, a small roof problem is easier to deal with now than after another winter.",
+  "local": "Got a barn-style gambrel roof? Berlin has more than 330 of them, and the shingles tend to lift where the steep part meets the shallow part. That can usually be repaired on its own.",
   "q": [
    [
-    "What goes wrong with gambrel roofs in Berlin?",
-    "The upper section of a gambrel is shallow, so water and snow move slowly there while the lower part is nearly a wall. Shingles at the break in pitch get stressed, and the upper slope often wears out first."
+    "Can a gambrel roof be repaired without replacing it?",
+    "Usually, yes. If the lower part is still sound, the shingles and metal at the bend can be replaced on their own. The upper part wears faster, so have it checked at the same time."
    ],
    [
     "Where do gambrel roofs in Berlin leak?",
@@ -73,16 +73,16 @@
    "Hartford",
    "East Granby"
   ],
-  "intro": "Bloomfield did most of its growing between the 1950s and the 1970s, so a lot of its roofs belong to ranches and split levels, with older farmhouses out toward the ridge.",
-  "local": "Split levels are the ones to watch here. The lower roof runs into the side wall of the upper level, and on many homes of that age no kick-out flashing was ever fitted. Water slides behind the siding for years, and the first sign can be a soft corner in the room below.",
+  "intro": "Own a split level in Bloomfield? If there is a stain where the lower roof meets the wall, you are looking at one of the most common leaks in town.",
+  "local": "Ranches have their own weak spot. Low slopes and wide eaves let ice back up in winter, so a stain along the outside wall is worth a call before the next freeze.",
   "q": [
    [
     "Why does my Bloomfield split level leak where the two roofs meet?",
     "That joint needs step flashing under every shingle course and a kick-out at the bottom. Many homes from the 1950s and 1960s have one long bent strip, or no kick-out at all. Rebuilding the joint fixes it."
    ],
    [
-    "Do ranch homes in Bloomfield need special ice protection?",
-    "Low slopes and wide overhangs mean the ice barrier has to run further up the roof to get 24 inches past the wall line. On many ranches one roll width is not enough."
+    "Why does ice build up on my Bloomfield ranch?",
+    "Low slopes and wide eaves keep snow near the cold edge of the roof. A wider strip of ice barrier helps, and so does better attic insulation."
    ]
   ]
  },
@@ -102,16 +102,16 @@
    "Farmington",
    "New Britain"
   ],
-  "intro": "Bristol grew up around clock and spring factories, and you can still read that in its housing. Worker homes and three-family houses sit close to the center, with newer neighborhoods climbing Chippens Hill.",
-  "local": "Federal Hill has large older houses with turrets, porches and several rooflines each, where flashing is most of the work. Forestville and the streets near downtown have two and three family homes with flat rear porches. Those porch roofs are small, easy to forget, and a common cause of leaks into the kitchen below.",
+  "intro": "Leak over the kitchen in a two or three family house? In Bristol, check the flat back porch first. That small roof causes more trouble than its size suggests.",
+  "local": "Older homes on Federal Hill have turrets, dormers and several rooflines. Up on Chippens Hill, wind is the bigger worry. Whatever you have, the repair should fit the roof.",
   "q": [
    [
     "Can one roofer handle a multi-family roof in Bristol?",
-    "Usually, if they do both kinds of roofing. Many have a pitched main roof and flat porch roofs at the back, so one building can need both shingles and membrane. Each part should be looked at separately."
+    "Often, yes, if they work on both flat and shingle roofs. Tell us about the porches as well as the main roof when you call."
    ],
    [
-    "Is Chippens Hill windier than the rest of Bristol?",
-    "Higher, open ground usually is. If shingles keep coming off the same corner, check the nailing and starter strip there before blaming the shingle."
+    "Why do shingles keep coming off the same corner?",
+    "That corner probably takes the most wind, or was never nailed and sealed properly. Fixing the edge itself stops it from happening after every storm."
    ]
   ]
  },
@@ -131,16 +131,16 @@
    "Avon",
    "Plainville"
   ],
-  "intro": "Burlington is wooded, hilly and newer than most towns around it. Trees are the main roofing issue here: shade, needles, leaves and the occasional limb.",
-  "local": "Many homes went up in the 1980s and 1990s, which puts their first roof past its life and their second one into middle age. Contemporaries from that time often have low, single-slope sections, skylights and tall walls meeting the roof. The older cottages near Lake Garda have small roofs with tight access.",
+  "intro": "Trees make Burlington beautiful and make life hard for a roof. Needles fill the valleys, shingles stay damp and a falling limb can do real damage.",
+  "local": "Homes from the 1980s and 1990s often have skylights and low roof sections that leak before anything else does. Cottages near Lake Garda have small roofs that wear in the same way.",
   "q": [
    [
     "Do trees over my Burlington roof really shorten its life?",
     "Yes. Shade keeps shingles damp, needles hold water in the valleys, and branches scrape off granules. Trimming limbs back from the roof is worth doing before you put on new shingles."
    ],
    [
-    "My 1980s contemporary has a very low roof section. Can it be shingled?",
-    "Only if the slope is at least 2 in 12, and then with double underlayment. Below that it needs a membrane, even if shingles are on it now."
+    "Why does the low section of my roof keep leaking?",
+    "It may be too flat for shingles. Sections with very little slope need a membrane, even if shingles are on there now. Once that is changed, the leak usually stops."
    ]
   ]
  },
@@ -160,16 +160,16 @@
    "Granby",
    "Hartland"
   ],
-  "intro": "Canton has two sides. Collinsville is a tightly built old mill village on the Farmington River. The rest of town is hillside homes with long driveways and plenty of trees.",
-  "local": "The worker houses that the Collins axe company built in Collinsville are simple in shape, but they stand close together on steep streets. Setting up ladders and a dumpster takes planning. Many have board decking under several generations of roofing. Up in North Canton the elevation brings more snow and slower melting.",
+  "intro": "From the old village houses in Collinsville to the hillside homes in North Canton, every roof in town has to handle snow, trees and age.",
+  "local": "Up in North Canton, snow sits longer and ice builds at the eaves. In Collinsville, older chimneys and porch roofs are where water usually gets in.",
   "q": [
    [
     "Who repairs roofs on older Collinsville houses?",
-    "Look for a roofer who has worked with board decking and brick chimneys. Nails hold differently in old boards, and a chimney leak there often needs mortar work as well as flashing."
+    "Ask for a roofer who is used to old boards and brick chimneys. Tell us it is an older Collinsville house when you call."
    ],
    [
-    "Does North Canton get more ice dams than the valley?",
-    "Higher ground holds snow longer, so there is more time for ice to build at the eaves. Attic air sealing pays off quickly there."
+    "How do I stop ice dams in North Canton?",
+    "Repair the damaged edge, add ice barrier and keep warm air out of the attic. Doing only the first one means the ice will be back."
    ]
   ]
  },
@@ -188,16 +188,16 @@
    "Simsbury",
    "Bloomfield"
   ],
-  "intro": "East Granby is a small town beneath the Metacomet Ridge, best known for Old New-Gate Prison and its copper mine. Most of its houses are Colonials, ranches and Capes on decent-sized lots.",
-  "local": "About half of the homes here date from the 1950s through the 1970s. On a house that age, the roof has probably been done two or three times, and there may still be two layers on it. Finding that out before you ask for estimates keeps the numbers honest.",
+  "intro": "Does your roof only leak in certain storms? Below the ridge in East Granby, gusts can push rain in from odd directions.",
+  "local": "Many homes here have been reroofed more than once, and some still have two layers up there. That is good to know before anyone gives you a price.",
   "q": [
    [
     "How can I tell if my East Granby roof has two layers?",
     "Look at the edge along the gable end. Two layers show as a double thickness, often with an uneven line. If you cannot tell from the ground, it is quick to confirm during an inspection."
    ],
    [
-    "Does being close to the ridge affect my roof?",
-    "Homes below a ridge can get gusty, swirling wind from odd directions. Leaks that only appear in certain storms are often wind-driven rain at a wall or chimney."
+    "Why does my roof leak only in some storms?",
+    "Wind-driven rain is the usual reason. Below the ridge it can come from odd directions and get in beside a wall or chimney. New flashing at that spot usually takes care of it."
    ]
   ]
  },
@@ -217,16 +217,16 @@
    "Glastonbury",
    "Wethersfield"
   ],
-  "intro": "East Hartford filled up fast to house aircraft workers in the 1940s and 1950s. Only about one home in twenty was built after 1980, so nearly every roof here sits on older decking.",
-  "local": "The small Capes and ranches in places like Mayberry Village have simple roofs, so most repairs are easy to reach. Two things are worth checking on them: thin or board decking that no longer holds nails, and attics with almost no ventilation, since few were built with ridge vents or working soffits.",
+  "intro": "Most East Hartford homes are Capes and ranches from before 1980. The roofs are simple, so many repairs are quick once the cause is found.",
+  "local": "The wood under the shingles is often original. If it feels soft, it should be replaced as part of the repair, so the new shingles have something to hold on to.",
   "q": [
    [
-    "Are small Capes in East Hartford cheaper to roof?",
-    "Smaller area helps, but setup, permit and disposal cost about the same as on a bigger house, so the price per square is often higher. Dormers and extra layers matter more than floor area."
+    "Can a soft spot on my roof be repaired?",
+    "Yes. The shingles come off that area, the bad wood is replaced, and new shingles go back on. Do not walk on it in the meantime."
    ],
    [
-    "Do 1950s homes in East Hartford need new decking?",
-    "Not always. Solid boards from that time are often in good shape. The question is whether the gaps are narrow enough and the wood still grips a nail, which can be checked once the roof is off."
+    "Is my leak from the roof or a bathroom fan?",
+    "If the stain grows after showers and not after rain, suspect the fan. If it grows after rain, it is the roof. A quick look in the attic settles it."
    ]
   ]
  },
@@ -246,12 +246,12 @@
    "Windsor",
    "Manchester"
   ],
-  "intro": "East Windsor is a set of villages with farmland between them. Warehouse Point and Broad Brook have the older homes. The open country around them gives the wind a clear run.",
-  "local": "You see more metal roofs here than in most towns this size, many of them on farmhouses and working properties. Homes beside open fields take wind with nothing to slow it. Missing shingles on the west side are a familiar sight after a front moves through.",
+  "intro": "Losing shingles on the same side of the house every time the wind picks up? Around Broad Brook and Windsorville, open fields give storms a clear run at your roof.",
+  "local": "Farmhouses, village homes and metal roofs are all part of East Windsor. Let us know what you have and we can help with any of them.",
   "q": [
    [
-    "Is metal a good choice for a farmhouse in East Windsor?",
-    "Often, yes. Long, simple slopes suit standing seam, and snow slides off well. Plan where that snow will land, especially above doors and walkways."
+    "Can a metal roof be repaired?",
+    "Yes. Most metal roof leaks come from loose screws, worn washers or open seams, and those can be fixed without replacing the panels."
    ],
    [
     "Why do I lose shingles on only one side?",
@@ -274,16 +274,16 @@
    "Windsor Locks",
    "South Windsor"
   ],
-  "intro": "Enfield has two kinds of roof. Thompsonville and Hazardville have mill-era homes. Southwood Acres and Sherwood Manor have street after street of ranches and Capes from the 1950s and 1960s.",
-  "local": "Around two thirds of Enfield homes were built between 1950 and 1979. Streets were often built all at once, so neighbors tend to need roofs in the same few years. If two or three houses near you have new ones, yours is probably the same age. In Thompsonville, look out for low-slope porches and additions behind older two-family homes.",
+  "intro": "If you own a ranch or Cape in Enfield, there is a good chance the roof is on its second or third round. Small leaks are common at that age, and most of them can be fixed.",
+  "local": "In Thompsonville, look at the low porch roof before blaming the main one. Shingles on a slope that shallow often let water through.",
   "q": [
    [
     "Can a few missing shingles be repaired on an Enfield home?",
     "Yes, if the shingles around them still bend without cracking. Get it done soon, since the exposed layer underneath is not meant to face weather for long."
    ],
    [
-    "What is typical for a 1960s Enfield ranch?",
-    "Low slopes, wide eaves and little attic airflow. Pay most attention to ice barrier width, soffit vents and the condition of thin plywood decking."
+    "Why is my ceiling stained along the outside wall?",
+    "In winter, that usually points to an ice dam at the edge of the roof. In other seasons, check the gutter and the edge flashing. Either one can be repaired."
    ]
   ]
  },
@@ -304,12 +304,12 @@
    "Bristol",
    "New Britain"
   ],
-  "intro": "Farmington ranges from eighteenth-century homes on Main Street to townhouse communities near the highway. Few towns in the area ask for such different kinds of roofing.",
-  "local": "In the historic village, visible changes to a roof may need approval, and some homes still have slate or wood shingles. Unionville has mill housing along the river. Condominium townhouses make up a large share of the town, and there the roof is usually the association's job, so check your bylaws before you book anyone.",
+  "intro": "Own a Colonial in Farmington? Chimneys and valleys are the first places to look when a stain shows up. In the village, slate and wood shingle roofs need a roofer who knows them.",
+  "local": "Live in a townhouse? Your association usually looks after the roof, so check with them first. If the roof is yours, call us.",
   "q": [
    [
-    "Do I need approval to change a roof in Farmington village?",
-    "If your property is in a local historic district, a visible change of material may need sign-off. Ask at town hall before you order anything."
+    "Do I need approval for roof repair in Farmington village?",
+    "Matching repairs are often simpler than a change of material, but ask town hall first if your home is in the historic district."
    ],
    [
     "Who pays for a condo roof in Farmington?",
@@ -333,12 +333,12 @@
    "Rocky Hill",
    "Wethersfield"
   ],
-  "intro": "Glastonbury is known for its orchards and for how many very old houses are still lived in. It also has a large stock of big Colonials from the 1980s and 1990s.",
-  "local": "Those two groups need opposite things. Early homes along Main Street and in South Glastonbury may have uneven framing, wide boards and center chimneys. Newer Colonials have complicated roofs with many valleys, tall foyers and upper slopes that empty onto lower ones. On those, the shingles under the drip line of an upper roof wear out first.",
+  "intro": "See a worn strip on your lower roof? On many Glastonbury Colonials, an upper downspout empties right onto the shingles below. It is a simple fix if you catch it early.",
+  "local": "Older homes in South Glastonbury have center chimneys and uneven framing, so repairs there take a gentler hand.",
   "q": [
    [
-    "Can new shingles look right on a very old Glastonbury house?",
-    "Yes. A plain architectural shingle in a dark, quiet color suits most early homes. Uneven framing will still show a little, and forcing it perfectly flat is usually not worth the cost."
+    "Can a repair match my older Glastonbury roof?",
+    "Close, but rarely perfect. Shingles fade in the sun, so new ones stand out a little at first. Using the same style and shade keeps it neat."
    ],
    [
     "Why is one strip of my lower roof bald?",
@@ -362,16 +362,16 @@
    "Hartland",
    "Canton"
   ],
-  "intro": "Granby is spread out and heavily wooded, with old farms along Salmon Brook and Colonials set well back from the road. North and West Granby are higher and noticeably snowier than the center.",
-  "local": "Metal is more common here than in most nearby towns, partly because of barns and partly because it sheds snow. Long driveways and soft ground matter as well. Before a delivery, check whether a truck can get close to the house without sinking into the lawn or the septic field.",
+  "intro": "Snow stays on the roof longer in North and West Granby, and that is when leaks along the eaves show up. If you have a stain on an outside wall in February, call.",
+  "local": "Closer to the center, falling limbs and packed leaves do most of the damage. Metal roofs are common here too, and loose screws or worn seals can be repaired.",
   "q": [
    [
-    "Can a roofing dumpster damage my septic system?",
-    "Yes, if it is parked on top of it. Mark the tank and leaching field before delivery day and keep trucks off that area."
+    "Will a roof repair damage my yard or septic field?",
+    "It should not. Most repairs need only a truck and ladders. Mark the septic area before the visit so nobody parks on it."
    ],
    [
-    "Does metal make sense for a house in North Granby?",
-    "It can. Longer snow cover and simple farmhouse roofs both favor it. Compare the full cost with good shingles over the number of years you expect to stay."
+    "Can a leaking metal roof in Granby be fixed?",
+    "Most of the time, yes. Worn washers, loose screws and split seams are the usual causes, and each can be repaired without new panels."
    ]
   ]
  },
@@ -393,12 +393,12 @@
    "Windsor",
    "Newington"
   ],
-  "intro": "Hartford has some of the oldest homes in the area. About three quarters of its homes were built before 1950, and about half by 1925.",
-  "local": "The West End has large houses from the early 1900s with slate, dormers and tall brick chimneys. Frog Hollow, Barry Square and Parkville have the brick and frame multi-family buildings the city is known for, many with flat roofs behind a parapet. More than 900 homes have flat roofs and over 200 have slate, so it pays to say what kind of roof you have when you call.",
+  "intro": "Three-family with a flat roof, a slate house in the West End or a shingle roof in Blue Hills. Hartford has them all, and each one needs a different kind of repair.",
+  "local": "More than 900 homes in the city have flat roofs and over 200 have slate. Say which one you have when you call, so the right roofer comes out.",
   "q": [
    [
-    "What usually fails on a flat roof in Hartford?",
-    "Parapet flashing, chimney bases and clogged drains, more often than the open membrane. On a triple-decker, one blocked drain can affect three households."
+    "Why does my flat roof in Hartford keep leaking?",
+    "Often it is a blocked drain, a worn parapet or the base of the chimney. On a three-family, one bad drain can affect every floor, so it is worth fixing quickly."
    ],
    [
     "Should I keep the slate on my West End house?",
@@ -419,8 +419,8 @@
    "Canton",
    "Suffield"
   ],
-  "intro": "Hartland is one of the smallest and highest towns in the area, split in two by the Barkhamsted Reservoir. Winter comes early and leaves late, and roofs here carry snow for longer.",
-  "local": "With fewer than 1,000 homes in town, houses are spread out and often surrounded by forest. Snow load, ice at the eaves and falling limbs are the three things to plan for. Material deliveries need more notice because of the distance and the narrow roads, and a dry window in November can close quickly.",
+  "intro": "Winter comes early in Hartland and hangs around. If a shingle is loose or a pipe boot is cracked, get it fixed before the snow does.",
+  "local": "Heavy snow, ice at the eaves and falling limbs are hard on roofs up here. A quick check in the fall can save you a cold, wet call in January.",
   "q": [
    [
     "Can a Hartland roof be repaired in winter?",
@@ -428,7 +428,7 @@
    ],
    [
     "How much snow is too much for a roof?",
-    "It depends on the framing and on how wet the snow is, so there is no safe depth that fits every house. Sticking doors, new cracks or creaking are signs to leave and call for help."
+    "There is no single safe depth. If doors start sticking, walls crack or the roof creaks, leave the house and call for help."
    ]
   ]
  },
@@ -447,16 +447,16 @@
    "Glastonbury",
    "East Windsor"
   ],
-  "intro": "Manchester's silk mills shaped the town, and the streets around the Cheney district still have the houses built for people who worked there. Capes and Colonials make up most of the rest.",
-  "local": "Capes are the most common style in Manchester, with close to 4,000 of them. Dormers and knee walls make them prone to ice dams and flashing leaks, so the small side attics deserve extra time. Two-family homes near the center often have steep main roofs and shallow porches.",
+  "intro": "Own a Cape in Manchester? You are in good company. There are close to 4,000 of them, and most leaks start at the dormers.",
+  "local": "Icicles along the eaves every winter are a warning sign. The roof may need repair, and the small side attics may need sealing, or the ice will be back next year.",
   "q": [
    [
     "Why do Capes in Manchester get ice dams?",
     "The sloped ceilings upstairs leave little space for insulation or airflow, so heat reaches the roof easily. Sealing the knee-wall attics and running wider ice barrier both help."
    ],
    [
-    "Are there rules for roofs in the Cheney district?",
-    "Historic areas can have extra review for visible changes. Call the planning office before you change material or color on a house there."
+    "Can I repair my roof in the Cheney district?",
+    "Yes. Matching repairs are usually simple. Call the planning office before you change the color or material."
    ]
   ]
  },
@@ -473,12 +473,12 @@
    "East Hartford",
    "Manchester"
   ],
-  "intro": "Marlborough is a small wooded town with a lake at its center. Most homes were built after 1950, and about one in six after 2000.",
-  "local": "Around Lake Terramuggus, seasonal cottages have been turned into year-round homes, often with additions built at different times. That leaves several low roofs meeting at odd angles. Away from the lake, Colonials and raised ranches sit under tall oaks that drop leaves into the valleys every fall.",
+  "intro": "Lake house with an addition or two? Around Lake Terramuggus, leaks love the spots where one roof meets the next.",
+  "local": "Away from the lake, big oaks drop leaves into the valleys every fall. Packed leaves hold water, and that water finds its way in.",
   "q": [
    [
-    "My lake house has three different roof sections. Can they be done separately?",
-    "Yes, if each section ends at a wall, ridge or valley. Where low roofs meet each other, it is usually better to do them together so the membrane is continuous."
+    "Can one section of my lake house roof be repaired on its own?",
+    "Yes, if the leak is in that section. If it is at the joint between two of them, both sides need to be opened so the new flashing covers the whole joint."
    ],
    [
     "How often should valleys be cleared under oak trees?",
@@ -503,12 +503,12 @@
    "Bristol",
    "West Hartford"
   ],
-  "intro": "New Britain was built by its hardware factories, and the housing followed. Two and three family homes stand shoulder to shoulder near the center, with Capes and ranches toward Stanley Quarter.",
-  "local": "There are about 2,700 two-family homes and more than 1,500 three-family homes in New Britain. Narrow side yards, shared driveways and overhead wires affect how a roof is staged here. Tenants also need notice, parking and a safe way in and out while the work is going on.",
+  "intro": "Own a two or three family house in New Britain? A roof leak is never only your problem. It is your tenants' problem too, so it pays to move quickly.",
+  "local": "Capes and ranches toward Stanley Quarter have a different set of issues, mostly dormers in winter and ice along the eaves.",
   "q": [
    [
-    "What should landlords in New Britain plan for during a roof job?",
-    "Give tenants dates in writing, clear the driveway, and keep entrances protected. Attic storage should be covered because tear-off shakes dust loose."
+    "How do I arrange a roof repair with tenants in the building?",
+    "Give them the date in writing, keep the driveway clear and let us know which floors have stains. Most repairs need little or no access to the apartments."
    ],
    [
     "How do you find a roof leak in a New Britain three-family?",
@@ -533,12 +533,12 @@
    "Berlin",
    "Rocky Hill"
   ],
-  "intro": "Newington is a compact postwar town. More than six in ten homes were built between 1950 and 1979, and there are large condominium communities on the south and west sides.",
-  "local": "Nearly every house here has a plain gable or hip roof in asphalt, which keeps pricing easy to compare. Details still vary. Split levels near Cedar Mountain have the wall and roof joints that leak, and raised ranches often have shallow overhangs where ice barrier was never installed.",
+  "intro": "Most Newington roofs are simple shingle roofs, and that is good news. Repairs are usually straightforward and easy to price.",
+  "local": "Split levels near Cedar Mountain tend to leak where the lower roof meets the wall. In a condo, ask your association first, since the roof is often theirs to fix.",
   "q": [
    [
-    "Is a simple Newington ranch cheaper to roof?",
-    "Simple shapes cost less per square. A ranch also has more roof for its living space than a two-story house, so the total can surprise people."
+    "How quickly can a small roof repair be done?",
+    "Many small repairs take only part of a day once the visit is booked. The date depends on the weather and how busy things are."
    ],
    [
     "Who handles a roof leak in a Newington condo?",
@@ -561,16 +561,16 @@
    "New Britain",
    "Burlington"
   ],
-  "intro": "Plainville is a small town with a bit of everything: older houses near the center, postwar ranches and Capes around them, and condominiums that arrived in the 1980s.",
-  "local": "The land is flat and open around the airport, so wind has room to build. Homes near the center are close together with detached garages behind. Those garages often have the oldest roof on the property, and it makes sense to price them at the same time as the house.",
+  "intro": "Missing shingles after a windy day? Near the airport there is not much to slow the wind down, and the edges of the roof take the worst of it.",
+  "local": "Do not forget the garage. In Plainville it often has the oldest roof on the property, and it can rot quietly for years.",
   "q": [
    [
     "Is a garage roof leak worth repairing in Plainville?",
     "Usually, if the deck is dry. Garage leaks are often a small flashing or edge problem. Where the garage meets the house wall, fix it quickly so water does not reach the framing."
    ],
    [
-    "Do two layers of shingles make a roof repair harder?",
-    "They can. New flashing has to reach the deck to seal properly, and extra layers hide soft spots. Tell the roofer if you know the house has two layers."
+    "Can a roof with two layers be repaired?",
+    "Yes, though it takes longer. The new flashing has to reach the wood to seal properly, so mention the second layer if you know about it."
    ]
   ]
  },
@@ -589,12 +589,12 @@
    "Berlin",
    "Glastonbury"
   ],
-  "intro": "Rocky Hill has a lot of condominiums for its size, along with older homes near the river and Colonials from the last few decades to the west.",
-  "local": "In the shared communities, roofs are done building by building under the association's plan. Single-family owners have more freedom, but watch the calendar: about three in ten Rocky Hill homes were built between 1980 and 1999, so many are on their original second roof and due for a check.",
+  "intro": "Stain on the bathroom ceiling? On Rocky Hill homes from the 1980s and 1990s, a cracked pipe boot is the first thing to check, and it is a small repair.",
+  "local": "If you own a condo, start with your association. If it is a single-family home, call us and tell us how old the roof is.",
   "q": [
    [
-    "Can a condo association get a roof scope for several buildings?",
-    "Yes. It helps to list each building with its age, layers and leak history, so work can be phased by need and not just by address."
+    "Can you help with roof repairs for a condo association?",
+    "Yes, call us. Have the list of buildings ready, along with the leaks reported in each one, so the urgent repairs can be priced first."
    ],
    [
     "Which roof repairs are common on 1990s homes in Rocky Hill?",
@@ -618,12 +618,12 @@
    "East Granby",
    "Bloomfield"
   ],
-  "intro": "Simsbury lies along the Farmington River with Talcott Mountain on one side and wooded hills on the other. Colonials are the most common house by a wide margin, and big trees stand over a lot of them.",
-  "local": "People here still talk about the October 2011 snowstorm, when heavy, wet snow landed on trees that still had their leaves and brought limbs down across the valley. That mix of mature trees and early snow is the local risk. Tariffville has older, closely spaced village homes. West Simsbury has larger houses with more valleys, chimneys and skylights to look after.",
+  "intro": "Big trees and early snow are part of life in Simsbury. They are also why so many roofs here end up with punctures, cracked ridge caps and clogged valleys.",
+  "local": "In West Simsbury, larger homes tend to leak at chimneys and skylights. In Tariffville, houses are older and closer together, and the wood under the shingles may need attention too.",
   "q": [
    [
-    "What is the most common roof in Simsbury?",
-    "Asphalt shingles on a gable roof. More than 7,300 Simsbury homes have them. Metal and slate are rare here."
+    "Can a leaking skylight be repaired?",
+    "If the glass is fine and the flashing has failed, yes. If there is fog between the panes, the skylight itself needs replacing."
    ],
    [
     "A limb came down on my Simsbury roof. What now?",
@@ -645,16 +645,16 @@
    "East Hartford",
    "Windsor"
   ],
-  "intro": "South Windsor went from tobacco fields to neighborhoods in a couple of decades. More than half its homes date from 1950 to 1979, with another wave in the 1980s and 1990s.",
-  "local": "Colonials, ranches and raised ranches cover most of town, and hip roofs are more common here than in many nearby places. A hip roof handles wind well, but it has less ridge to vent. If the attic runs hot, the answer may be better soffit intake with other exhaust vents, since a short ridge vent alone cannot do it. The old houses along Main Street in East Windsor Hill are a world apart and need gentler handling.",
+  "intro": "Hip roofs are popular in South Windsor, and they stand up well to wind. When they do fail, the caps along the corners usually go first.",
+  "local": "Raised ranches tend to leak at a pipe boot or the chimney. Older houses in East Windsor Hill need slower, more careful work.",
   "q": [
    [
-    "Does a hip roof cost more than a gable?",
-    "Usually a little. There is more cutting, more waste and more cap shingle. In return it stands up better to wind."
+    "Can hip caps be replaced without a new roof?",
+    "Yes. If the shingles below them are in good shape, the caps can be replaced on their own."
    ],
    [
-    "How do you vent a hip roof with a short ridge?",
-    "By using hip vents or a few box vents high on the rear slope, matched with clear soffit intake. Different exhaust types should not be mixed carelessly, since one can pull air from another."
+    "Why is my attic so hot under a hip roof?",
+    "Hip roofs have a short ridge, so there is less room for vents. Blocked soffits make it worse. More airflow can be added during a repair, and it helps the shingles last."
    ]
   ]
  },
@@ -673,16 +673,16 @@
    "Berlin",
    "New Britain"
   ],
-  "intro": "Southington has kept growing longer than most of its neighbors. Half of its homes are from 1950 to 1979, and about 15 percent have been built since 2000.",
-  "local": "The older villages of Plantsville, Milldale and Marion have mixed housing with porches and additions. Newer subdivisions on the edges have large Colonials with builder-grade roofs, many of which are now reaching 20 years. Those first roofs often went on quickly, with basic shingles and minimal ice barrier, so they can wear out sooner than owners expect.",
+  "intro": "Is your Southington home about 20 years old? Builder roofs from that time often start leaking at the pipe boots and valleys well before the shingles are finished.",
+  "local": "In Plantsville and Milldale, porch roofs and additions are the weak spots, right where the shingles meet a wall.",
   "q": [
    [
-    "My Southington house was built in 2004. Does it need a roof?",
-    "It is in the window where an inspection makes sense. Check the south slope for bald spots and the pipe boots for cracks. Boots often fail first and are a small repair."
+    "My Southington roof is 20 years old. Is it worth repairing?",
+    "If the shingles still bend and the leak is in one spot, usually yes. If they crack or have bald patches, ask for a price on a new roof too."
    ],
    [
-    "What should be better on my second roof?",
-    "Architectural shingles in place of basic ones, full ice barrier in valleys as well as at the eaves, and ventilation that is measured and not guessed."
+    "Why is my roof leaking in the valley?",
+    "Valleys carry the most water, and many builder roofs have no lining under them. The valley can be opened, lined and reshingled without replacing the rest."
    ]
   ]
  },
@@ -702,16 +702,16 @@
    "Granby",
    "Hartland"
   ],
-  "intro": "Suffield's Main Street is lined with houses from the 1700s and 1800s, and there are tobacco barns still standing in the fields behind them. It has a wider mix of roofing materials than almost anywhere nearby.",
-  "local": "You will find metal, slate and wood shingle roofs on Suffield homes as well as asphalt. Those need different repair methods from asphalt, and different metals for the flashing. If your house is in the historic district around Main Street, check with the town before changing a visible material. Around Congamond Lakes, small converted cottages bring low slopes and tight lots.",
+  "intro": "Slate, wood, metal or asphalt? Suffield has a bit of everything, so tell us what is on your roof when you call.",
+  "local": "Old houses on Main Street need repairs that match. Cottages around Congamond Lakes often have low additions at the back where shingles do not have enough slope to work.",
   "q": [
    [
     "Can a wood shingle roof in Suffield be repaired?",
     "Often, yes. Split or missing pieces can be replaced one at a time if the rest are sound. In the historic district, ask whether a repair with matching material needs any approval."
    ],
    [
-    "Do tobacco barns and outbuildings need the same roof as the house?",
-    "No. Exposed fastener metal is a sensible, affordable choice for barns. Unheated buildings generally do not need ice barrier either."
+    "Can a barn or outbuilding roof be repaired too?",
+    "Yes. Mention it when you call so both roofs can be looked at on the same visit."
    ]
   ]
  },
@@ -733,8 +733,8 @@
    "Bloomfield",
    "New Britain"
   ],
-  "intro": "West Hartford was mostly finished by the 1970s. Around half of its homes were built before 1950, and only about 4 percent since 1980, so this is a town of older houses that people look after.",
-  "local": "It also has more than 500 slate roofs, far more than its neighbors. Tudors and brick Colonials from the 1920s and 1930s often have slate, copper valleys and tall chimneys. Elmwood has smaller Capes and two-family homes in asphalt. The first question on any older house here is what is up there now and how much life is left in it.",
+  "intro": "Got a slate roof in West Hartford? A leak does not mean the slate is finished. Quite often it is the old copper or the chimney flashing that has worn out.",
+  "local": "In Elmwood, Capes and two-family homes with asphalt roofs tend to leak at the dormers and porches. Both are common repairs.",
   "q": [
    [
     "How do I know if my West Hartford slate roof is worth saving?",
@@ -762,16 +762,16 @@
    "Glastonbury",
    "East Hartford"
   ],
-  "intro": "Old Wethersfield is one of the largest historic districts in Connecticut, and houses there can be older than the country. The rest of town is mostly Colonials and ranches from the 1950s and 1960s.",
-  "local": "If you live in the historic district, exterior changes that can be seen from the street may go before the commission, so build that time into your plan. Some of its older homes still have wood shingle or slate roofs. Elsewhere in town, saltboxes with long, shallow rear slopes are worth a careful look, since the back of the roof can be too flat for a normal shingle job.",
+  "intro": "Own an older home in Old Wethersfield? A repair that matches what is already there is usually the easiest way to go, and it keeps the look of the house.",
+  "local": "Saltboxes have a long, shallow slope at the back where water slows down and works under the shingles. That is the first place to check for a leak.",
   "q": [
    [
     "Can I repair a roof in Old Wethersfield without approval?",
     "Repairs that match what is there are often simpler than a change of material, but rules differ by case. Ask the historic district commission before work starts."
    ],
    [
-    "What is different about a saltbox roof?",
-    "The rear slope is long and often shallow. Water moves slowly, so it needs careful underlayment, and in some cases a membrane near the bottom."
+    "Why does the back of my saltbox leak?",
+    "The slope is long and shallow, so water moves slowly and creeps under the shingles. The lower part may need better underlayment or a membrane."
    ]
   ]
  },
@@ -791,16 +791,16 @@
    "Hartford",
    "East Granby"
   ],
-  "intro": "Windsor calls itself Connecticut's first town, and Palisado Avenue has the houses to back that up. Most residents, though, live in Colonials, ranches and Capes built after the Second World War.",
-  "local": "Nearly 700 Windsor homes are older houses, mostly around the center, Palisado and Poquonock. Those often have layered additions, brick chimneys and board decking. Raised ranches are common too, and many have a small roof over the entry that was flashed poorly from day one.",
+  "intro": "Water coming in over the front door? The little entry roof on many Windsor raised ranches was sealed with caulk, and caulk does not last.",
+  "local": "Around Palisado Avenue and Poquonock, older homes have brick chimneys and additions that need more care.",
   "q": [
    [
     "Why does the small roof over my front door leak?",
     "Entry roofs meet a wall on one or two sides and are often finished with caulk where there should be step flashing. Rebuilding that joint is a modest job and stops water getting into the wall."
    ],
    [
-    "What makes roof repair harder on very old Windsor homes?",
-    "Uneven framing and old boards. Shingles need a flat, solid surface, so a repair may include resetting or replacing a few boards, and the chimney mortar should be checked first."
+    "Can the roof on a very old Windsor home be repaired?",
+    "Yes, with more care. A few boards may need replacing so the new shingles sit flat, and the chimney brick should be checked first."
    ]
   ]
  },
@@ -819,16 +819,16 @@
    "East Windsor",
    "Enfield"
   ],
-  "intro": "Windsor Locks grew along its canal and then again around Bradley Airport. Ranches are the most common house, and more than half of all homes were built between 1950 and 1979.",
-  "local": "The land near the airport is flat and open. People who were here in October 1979 remember the tornado that crossed town, and strong straight-line winds are far more common than that. Good nailing, sealed edges and solid decking are what matter on low ranch roofs in exposed spots.",
+  "intro": "Near the airport, wind gets under the edges of low ranch roofs. If you find shingles in the yard, there are probably more loose ones still up there.",
+  "local": "Ranches are the most common home in town, and their low roofs are easy to reach. That keeps many repairs quick.",
   "q": [
    [
-    "What helps a ranch roof stand up to wind in Windsor Locks?",
-    "Six nails per shingle, starter strip on the gable ends as well as the eaves, and decking that grips the nails. The brand of shingle matters less than those three."
+    "How do I stop losing shingles in the wind?",
+    "Have the edges sealed and nailed properly, not only the missing shingles replaced. On an open lot in Windsor Locks, that makes the biggest difference."
    ],
    [
     "Can a roof be repaired on a tight lot near Main Street?",
-    "Yes. Most repairs need only ladders and a clear strip beside the house. Move cars from the driveway and tell the neighbor if a ladder has to stand on their side."
+    "Yes. Most repairs only need ladders and a little space beside the house. Let us know about parking when you call."
    ]
   ]
  }
