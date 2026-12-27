@@ -18,7 +18,7 @@ The site is a free service that connects homeowners with independent roofers. Co
 
 ## Phone number
 
-The site is built around phone calls. `phone` in `config.json` feeds every call button, the header, the footer and the mobile call bar. The current number is a demo from the reserved 555-01xx range and does not ring. The build refuses `live: true` until it is replaced.
+The site is built around phone calls. `phone` in `config.json` feeds every call button, the header, the footer and the mobile call bar. The build refuses `live: true` if a 555-01xx demo number is ever put back.
 
 ## Going live
 
