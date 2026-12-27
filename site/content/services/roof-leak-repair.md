@@ -46,6 +46,8 @@ Several of those guides are written by roofing companies, so use them as a rough
 
 Ask whether the price covers finding the leak, or only fixing what is found. If a first repair does not stop it, you want to know what happens next before you agree.
 
+You can check a likely range in the [roof cost calculator](calculator) before you call.
+
 [Call about a roof leak](contact){btn}
 
 ## What a lasting leak repair includes {default gray}

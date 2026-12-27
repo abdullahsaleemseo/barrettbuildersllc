@@ -35,6 +35,8 @@ The lower end of the first row is a boot or a handful of shingles on a roof that
 
 There is a point where repair money stops making sense. If one repair costs more than about a quarter of a new roof, and the roof is past 18 years or so, ask for both prices before you decide. See [roof replacement cost](roof-replacement-cost) for the other half of that comparison.
 
+For a range that fits your roof, use the [roof cost calculator](calculator).
+
 [Call for a roof repair estimate](contact){btn}
 
 ## What your roof repair should include {default}

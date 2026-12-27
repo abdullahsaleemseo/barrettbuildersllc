@@ -42,7 +42,7 @@ A replacement is a system, not a layer of shingles. These items should appear by
 | Rubber membrane, 2,000 sq ft of low-slope roof | About $10,000 to $24,000 |
 | Standing seam metal, 2,000 sq ft of roof | About $18,000 to $36,000 |
 
-These are published ranges and not quotes. Size, pitch, old layers and decking move the number. See [roof replacement cost](roof-replacement-cost) for a full breakdown.
+These are published ranges and not quotes. Size, pitch, old layers and decking move the number. See [roof replacement cost](roof-replacement-cost) for a full breakdown, or put your home into the [cost calculator](calculator).
 
 [Call for a new roof estimate](contact){btn}
 

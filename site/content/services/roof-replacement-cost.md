@@ -24,6 +24,8 @@ These are rounded from several guides and contractor sites for Connecticut. They
 
 Be careful with the words "2,000 square foot house". That is floor area. The third column is roof area, and the two can be very different. The roof area section below shows how to work out yours.
 
+To skip the math, enter your home in the [roof cost calculator](calculator).
+
 [Call for a price on your roof](contact){btn}
 
 ## What a new roof costs on three example houses {default}

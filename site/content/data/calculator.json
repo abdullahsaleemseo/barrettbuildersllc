@@ -1,0 +1,33 @@
+{
+ "_note": "Prices behind /roof-cost-calculator/. Ranges are [low, high] in dollars. 'published' values come from 2026 cost guides. Values under 'assumed' are our own planning assumptions. Swap in a roofer's real prices when available, then rebuild.",
+ "repair": {
+  "leak": {"name": "Roof leak, cause not known", "r": [[150, 700], [350, 1500], [1500, 4000]]},
+  "shingles": {"name": "Missing or damaged shingles", "r": [[150, 600], [450, 1300], [1000, 2500]]},
+  "boot": {"name": "Pipe boot or roof vent", "r": [[150, 500], [300, 1000], [600, 1500]]},
+  "chimney": {"name": "Chimney flashing", "r": [[400, 900], [600, 1600], [950, 3000]]},
+  "skylight": {"name": "Skylight leak", "r": [[200, 600], [400, 1200], [900, 2800]]},
+  "valley": {"name": "Roof valley", "r": [[300, 900], [600, 1500], [950, 3200]]},
+  "ice": {"name": "Ice dam damage", "r": [[400, 900], [600, 1500], [1500, 5000]]},
+  "flat": {"name": "Flat roof leak", "r": [[150, 700], [400, 1500], [1000, 4000]]},
+  "storm": {"name": "Tree or storm damage", "r": [[450, 1500], [1500, 4000], [2500, 7000]]}
+ },
+ "tarp": [200, 1200],
+ "decking": [500, 1500],
+ "material": {
+  "asphalt": {"name": "Architectural asphalt shingles", "r": [4, 8]},
+  "membrane": {"name": "Flat roof membrane (rubber)", "r": [5, 12]},
+  "metal": {"name": "Standing seam metal", "r": [9, 18]},
+  "slate": {"name": "Natural slate", "r": [12, 24]}
+ },
+ "chimney": [400, 1600],
+ "skylight": [300, 1200],
+ "steep": [1.2, 1.3],
+ "assumed": {
+  "waste": 1.12,
+  "overhang": 1.1,
+  "layer": [0.75, 1.5],
+  "dormer": [300, 900],
+  "stories": {"1": [1, 1], "2": [1.05, 1.15], "3": [1.15, 1.3]},
+  "repairRoof": {"asphalt": [1, 1], "metal": [1.2, 1.5], "slate": [1.4, 2], "wood": [1.1, 1.4]}
+ }
+}

@@ -19,6 +19,7 @@ Each page has one main search topic, so pages do not compete with each other:
 - Home: roofing contractors in Connecticut
 - `roof-repair`, `roof-replacement`: the two services, state level
 - `roof-leak-repair`, `emergency-roof-repair`, `roof-replacement-cost`: supporting pages
+- `roof-cost-calculator`: text in `content/calculator.md`, prices in `content/data/calculator.json`, arithmetic in `static/calc.js`
 - 9 city pages under `roof-replacement/`: roof replacement only. Copy is in `content/data/town_replacement.json`
 - 29 town pages under `locations/`: roof repair only. Unique copy per town is in `content/data/town_focus.md` and `town_copy.json`
 
