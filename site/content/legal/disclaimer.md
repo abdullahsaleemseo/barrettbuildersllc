@@ -33,3 +33,5 @@ Photos on this website are stock images used for illustration. They do not show 
 
 ## Contact
 Questions about this disclaimer can be sent through the [contact page](contact). The [terms of service](terms-of-service) explain how the website may be used.
+
+This site is owned by Abdullah Saleem.
