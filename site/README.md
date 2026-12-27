@@ -19,7 +19,8 @@ Each page has one main search topic, so pages do not compete with each other:
 - Home: roofing contractors in Connecticut
 - `roof-repair`, `roof-replacement`: the two services, state level
 - `roof-leak-repair`, `emergency-roof-repair`, `roof-replacement-cost`: supporting pages
-- 29 town pages: roof repair and roofers in that town. Unique copy per town is in `content/data/town_focus.md` and `town_copy.json`
+- 4 city pages under `roof-replacement/`: roof replacement only. Copy is in `content/data/town_replacement.json`
+- 29 town pages under `locations/`: roof repair only. Unique copy per town is in `content/data/town_focus.md` and `town_copy.json`
 
 Older pages (roof installation, metal, slate, flashing and others) were removed. They are in git history before this change if they are needed again.
 
