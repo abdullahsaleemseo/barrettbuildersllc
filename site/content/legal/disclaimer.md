@@ -3,7 +3,7 @@ desc: This website is a free service that connects Connecticut homeowners with i
 name: Disclaimer
 
 ## What the service is
-{Name} is a free service that helps homeowners in Connecticut connect with independent roofing providers. Calling or sending a request does not cost anything beyond what your phone company charges. The roofing job itself, including the visit, the price and the work, is arranged between you and the provider you choose.
+{Name} is a free service that helps homeowners in Connecticut connect with independent roofing providers. Calling does not cost anything beyond what your phone company charges. The roofing job itself, including the visit, the price and the work, is arranged between you and the provider you choose.
 
 ## No warranty or guarantee
 The providers are independent businesses. Because of that, {name} does not warrant or guarantee their work, their prices, how soon they can come or the results of a job. Any promise about those things comes from the provider, so get it from them directly and in writing.
@@ -32,6 +32,6 @@ Whether a claim is covered is decided by your insurer under your policy. Nothing
 Photos on this website are stock images used for illustration. They do not show work done by a particular provider.
 
 ## Contact
-Questions about this disclaimer can be sent through the [contact page](contact). The [terms of service](terms-of-service) explain how the website may be used.
+Questions about this disclaimer can be asked by calling the number on the [contact page](contact). The [terms of service](terms-of-service) explain how the website may be used.
 
 This site is owned by Abdullah Saleem.

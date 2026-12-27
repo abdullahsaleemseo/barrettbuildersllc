@@ -1,0 +1,114 @@
+{
+ "Hartford": {
+  "title": "Hartford roofing by building type",
+  "intro": "What roof repair or roof replacement involves in Hartford depends mostly on the building. These are the four you see most.",
+  "items": [
+   [
+    "Flat roofs on brick multi-families",
+    "Flat roof repair starts with the drains, the parapet and the chimney base. If water sits on the roof two days after rain, say so when you call. A small membrane patch only holds if the insulation under it is dry."
+   ],
+   [
+    "Two and three family frame houses",
+    "Rear porches are often covered separately from the main roof and wear out first. A stain on the third floor points at the main roof. A stain at the back wall points at the porch or where it meets the house."
+   ],
+   [
+    "Slate in the West End",
+    "State records list 225 slate roofs in the city. A slate roof repair should replace single slates with matching ones and use copper or stainless fasteners. Tar on slate hides the problem and makes the next repair harder."
+   ],
+   [
+    "Asphalt shingles on older homes",
+    "Shingles cover more than 13,000 Hartford homes in the records. On a house from the 1920s, a new roof often means new decking in places, so get the price per sheet or per foot in writing first."
+   ]
+  ],
+  "q": [
+   [
+    "Who do I call for emergency roof repair in Hartford at night?",
+    "The phone line on this page is open 24 hours a day. If a wire is down or a ceiling is sagging, leave the area and call 911 or the electric utility first. Then call about a temporary cover for the roof."
+   ]
+  ]
+ },
+ "West Hartford": {
+  "title": "West Hartford roofing by house style",
+  "intro": "Roofers in West Hartford move between slate Tudors and plain asphalt Capes in the same week. The style of your house says a lot about where a leak will start.",
+  "items": [
+   [
+    "Colonials",
+    "More than 9,000 homes here are Colonials. The big front and back slopes last well. Leaks start at the chimney, at pipe boots, and where a lower porch or garage roof meets a wall."
+   ],
+   [
+    "Tudors and brick homes with slate",
+    "Slate roof repair is usually about metal: worn copper valleys, tired flashing and rusted nails. Ask for photos of all three before anyone talks about removing the slate."
+   ],
+   [
+    "Capes",
+    "There are close to 2,900 Capes, many in Elmwood. Dormer cheeks and warm knee walls lead to ice dams, so the attic matters as much as the shingles."
+   ],
+   [
+    "Ranches and split levels",
+    "Roughly 4,000 homes fall in this group. Low slopes drain slowly, and a split level has a wall where two roofs meet. That step flashing should be replaced with the roof, not reused."
+   ]
+  ],
+  "q": [
+   [
+    "How long does a roof replacement take in West Hartford?",
+    "A plain asphalt roof on a Colonial or Cape is often one to three days of dry weather. Steep Tudor roofs, slate removal and copper work take longer. Ask for the start and finish dates in the contract."
+   ]
+  ]
+ },
+ "New Britain": {
+  "title": "Roof repair and replacement for New Britain homes",
+  "intro": "New Britain mixes tight city lots with quiet streets of Capes and ranches. Each brings its own roofing problems.",
+  "items": [
+   [
+    "Three-family houses",
+    "There are more than 1,500 in the records. The main roof is high and hard to reach, so staging is a real part of the price. Ask for it as its own line on the estimate."
+   ],
+   [
+    "Two-family houses",
+    "Porch roofs front and back are low sloped and often need membrane rather than shingles. Shingles on a nearly flat porch are a common reason a roof leak keeps coming back."
+   ],
+   [
+    "Capes near Stanley Quarter",
+    "Capes are the largest single style in the city, with about 3,400. Look at dormer flashing and attic insulation first when a ceiling stains in winter."
+   ],
+   [
+    "Ranches",
+    "Around 2,100 homes. Wide eaves and a low pitch let ice creep a long way up, so ice barrier needs to reach further than the code minimum in many cases."
+   ]
+  ],
+  "q": [
+   [
+    "Who pays for a roof leak in a New Britain rental?",
+    "The owner is normally responsible for the roof. Tenants should report the leak in writing with photos, and owners should get it covered quickly, since a slow response can damage more than one apartment."
+   ]
+  ]
+ },
+ "Manchester": {
+  "title": "Manchester roofing by house style",
+  "intro": "Capes get most of the attention, but Manchester roofers see plenty of Colonials, ranches and newer homes too.",
+  "items": [
+   [
+    "Capes",
+    "Budget for flashing. Two dormers add four side walls where shingles meet siding, and each needs step flashing. A low estimate for roof replacement on a Cape often leaves that line out."
+   ],
+   [
+    "Colonials",
+    "About 3,400 homes. Chimney flashing and pipe boots cause most roof leaks here. Both can be repaired on their own if the shingles still bend without cracking."
+   ],
+   [
+    "Ranches",
+    "About 2,400 homes. They are easy to reach, so labor is lower, but the roof area is large for the size of the house. Measure the roof and not the living space."
+   ],
+   [
+    "Homes from the 1980s and 1990s",
+    "Around 14 percent of Manchester homes date from these years. If the first roof was replaced around 2010, pipe boots are now due for a look even if the shingles seem fine."
+   ]
+  ],
+  "q": [
+   [
+    "How much does a new roof cost on a Manchester Cape?",
+    "Published 2026 guides put an asphalt roof on a 2,000 square foot Connecticut home at about $10,000 to $22,000. Dormers, extra flashing and board replacement push a Cape up within that range. Get the dormer work listed separately."
+   ]
+  ]
+ }
+}

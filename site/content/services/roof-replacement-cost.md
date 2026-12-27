@@ -7,12 +7,12 @@ short: What published 2026 figures say, what moves your price, and how to compar
 lead: Most homeowners get three estimates and find they are thousands apart. This page explains why, so you can tell a fair price from an incomplete one.
 img: plans
 
-## The short answer {default}
+## How much does a roof replacement cost in Connecticut? {default}
 Published 2026 cost guides put a typical asphalt shingle replacement on a 2,000 square foot Connecticut home at roughly **$10,000 to $22,000**. Guides disagree with each other, and none has seen your roof. Treat the range as a sense check and not as a quote.
 
 Metal, slate and complicated roofs sit above that range. Small, simple ranches can fall near or below the bottom.
 
-## Cost by roofing material {default gray}
+## Roof replacement cost by material {default gray}
 | Material | Published 2026 cost per sq ft, installed | For 2,000 sq ft of roof |
 |---|---|---|
 | Architectural asphalt | About $4 to $8 | About $8,000 to $16,000 |
@@ -24,7 +24,7 @@ These are rounded from several guides and contractor sites for Connecticut. They
 
 Be careful with the words "2,000 square foot house". That is floor area. The third column is roof area, and the two can be very different. The roof area section below shows how to work out yours.
 
-## What moves the price up or down {cards gray}
+## What moves a new roof cost up or down {cards gray}
 ### Roof area
 Roofers price by the square, which is 100 square feet of roof surface. That is always more than your floor area.
 ### Pitch
@@ -42,7 +42,7 @@ Tight lots, no driveway or a long carry add labor that nobody sees in the finish
 ### Season
 Spring to fall is busy. Flexible dates can help, though winter adds hand sealing.
 
-## Estimate your roof area {diagram pitch}
+## Estimate your roof size in square feet {diagram pitch}
 You can get close without a ladder. Take the footprint of the house, including overhangs and an attached garage, and multiply by the factor for your pitch.
 
 | Pitch | Multiply footprint by |
@@ -88,7 +88,7 @@ Usually they are for three different jobs. Check these before you look at the to
 
 Write the answers in a grid with one column per roofer. The odd one out is normally obvious, and it is not always the cheapest.
 
-## Three example houses {default gray}
+## New roof cost for three example houses {default gray}
 These use the area method above, with 12 percent added for waste, and the $4 to $8 range for architectural shingles. They show how shape changes the total. They are not quotes.
 
 | House | Footprint with overhangs | Pitch | Roof area with waste | Rough range |

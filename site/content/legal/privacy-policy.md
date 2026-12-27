@@ -2,10 +2,10 @@ title: Privacy Policy
 desc: What information this Connecticut roofing website may collect, how it is used, who it is shared with and the choices you have.
 name: Privacy policy
 
-{Name} is a free service that helps homeowners connect with independent roofing providers in Connecticut. This policy explains in plain words what information may be collected when you use this website or send a request through it, how it is used and who sees it.
+{Name} is a free service that helps homeowners connect with independent roofing providers in Connecticut. This policy explains in plain words what information may be collected when you use this website or call the number on it, how it is used and who sees it.
 
 ## What may be collected
-**What you share.** When you call or send a request, you may give your name, phone number, email address, town, and details about your roof and the problem.
+**What you share.** When you call, you may give your name, phone number, town, and details about your roof and the problem.
 
 **Call details.** When you call the number on this website, the phone companies that carry the call may record the number you call from, the date and time, and how long the call lasts.
 
@@ -17,12 +17,12 @@ name: Privacy policy
 - To keep the website working and secure
 
 ## Who it is shared with
-The details in your request are shared with the provider handling it, so they can contact you about the job. That provider then handles your information under its own practices, so ask them directly if you have questions.
+The details you give on a call are shared with the provider handling it, so they can contact you about the job. That provider then handles your information under its own practices, so ask them directly if you have questions.
 
-Companies that host the website or deliver its messages may also process information so the service can run. Your information is not sold for unrelated marketing. It may be disclosed if the law requires it.
+Companies that host the website or carry its calls may also process information so the service can run. Your information is not sold for unrelated marketing. It may be disclosed if the law requires it.
 
-## Calls, texts and emails
-Calls to the number on this website may be forwarded to an independent roofing provider. If you send a request with your phone number or email address, you are asking to be contacted about that request. You can ask the provider to stop contacting you at any time.
+## Calls and call-backs
+Calls to the number on this website may be forwarded to an independent roofing provider. If you leave your phone number, you are asking to be contacted about your roof. You can ask the provider to stop contacting you at any time.
 
 ## Cookies and analytics
 This website does not currently set cookies of its own, and it does not run analytics or advertising trackers. If that changes, this page will be updated to say what is used and how to turn it off.
@@ -33,10 +33,10 @@ Some pages link to other websites, such as Connecticut's open data portal. Those
 Information is kept only as long as it is needed to handle your request, answer questions and meet legal or record-keeping needs.
 
 ## Security
-Reasonable steps are taken to protect the information you share. No website or storage system can be made completely secure, so please do not send sensitive details, such as payment card or Social Security numbers, through the website.
+Reasonable steps are taken to protect the information you share. No website or storage system can be made completely secure, so please do not send sensitive details, such as payment card or Social Security numbers, through the website or on a call.
 
 ## Your choices
-You can ask to see the information held about you, or ask for it to be corrected or deleted, through the [contact page](contact). Requests about information a provider holds should go to that provider.
+You can ask to see the information held about you, or ask for it to be corrected or deleted, by calling the number on the [contact page](contact). Requests about information a provider holds should go to that provider.
 
 ## Children
 This website is not directed to children under 13, and information from children under 13 is not knowingly collected.

@@ -1,15 +1,15 @@
 title: Roofing Contractors in Connecticut | Roof Repair & Replacement
-desc: Need a roofer in Connecticut? Call {phone}, open 24/7, for roof repair or roof replacement. Get connected with an independent local contractor, free.
+desc: Need a roofer in Connecticut? Call {phone}, open 24/7, for roof repair, roof replacement and emergency help in your town.
 h1: Roofing contractors in Connecticut
-lead: Roof repair, roof replacement and emergency help anywhere in Connecticut. One call, day or night, connects you with an independent local roofer.
+lead: Roof repair, roof replacement and emergency help anywhere in Connecticut. Call day or night and tell us what your roof is doing.
 img: hero
 
 ## How do you find a roofing contractor in Connecticut? {split colonials}
-**Short answer:** call {phone}, give your town and say what the roof is doing. You are put in touch with an independent roofer who takes that kind of work. You then get a price from them and decide.
+**Short answer:** call {phone}, give your town and say what the roof is doing. A local roofer looks at the shingles, flashing and attic, and gives you a written price. Then you decide.
 
 Before you hire anyone, look up their home improvement contractor registration on the state eLicense website, ask for proof of insurance, and get the price in a written contract. Those three checks take ten minutes and rule out most of the trouble people have with roofers.
 
-[Get connected](contact){btn}
+[Call a roofer](contact){btn}
 
 ## Roof repair, roof replacement or an emergency? {services}
 Nearly every call about a roof is one of these three. Pick yours to see what the job should include and what it costs in Connecticut.
@@ -17,10 +17,10 @@ Nearly every call about a roof is one of these three. Pick yours to see what the
 ## What happens when you call {steps gray}
 ### Say what is wrong
 Give your town and describe the leak, the missing shingles or the age of the roof. The phone line is open 24 hours a day, 7 days a week.
-### Get connected
-You are put in touch with an independent roofing contractor, who takes it from there. Providers may not be available in every town at every time.
+### A roofer looks at the roof
+A local roofer checks the shingles, flashing, vents and attic, then explains what is wrong. Timing depends on the weather and how busy your area is.
 ### You decide
-Compare the written price, check the registration and insurance, and hire them only if you are happy. The agreement is between you and them.
+You get the price in writing. Check the registration and insurance, compare it with other estimates, and go ahead only if you are happy.
 
 ## What a roof costs in Connecticut {default}
 | Job | Published 2026 range | Learn more |
@@ -30,7 +30,7 @@ Compare the written price, check the registration and insurance, and hire them o
 | Larger repair with decking | About $1,500 to $5,000 or more | [Roof repair](roof-repair) |
 | Asphalt roof replacement, 2,000 sq ft home | About $10,000 to $22,000 | [Roof replacement cost](roof-replacement-cost) |
 
-These come from published cost guides, not from any one contractor. Roof size, pitch, old layers and the condition of the decking decide where your house lands.
+These come from published cost guides and are not quotes. Roof size, pitch, old layers and the condition of the decking decide where your house lands.
 
 ## Repair or replace? A straight way to decide {default}
 Nobody should buy a new roof because of one leak. Nobody should pay for a fifth patch on a roof that is finished either. These are the questions that settle it.
@@ -85,9 +85,9 @@ Yes, on dry days with safe footing. Shingle seal strips need warmth to bond, so 
 State law requires a written contract for home improvement work, signed by both sides, with the contractor's name, address and registration number, start and completion dates, and notice of your right to cancel within three business days. You can check any contractor's registration on the state eLicense website.
 ### Can a roofer help with my insurance claim?
 A roofer can document storm damage with photos and a written scope that you can give your insurer. The decision on coverage is always the insurer's. Nobody can promise you a claim will be approved, and you should be careful of anyone who does.
-### Is this a roofing company?
-It is a free service that connects homeowners with independent roofing contractors. The roofer you choose sets the price, does the work and stands behind it.
+### Who does the roofing work?
+A local roofing contractor who works in your part of Connecticut. They set the price, sign the contract with you and stand behind the job.
 ### Can I call at night or on a weekend?
-Yes. The phone line is open 24 hours a day, 7 days a week. How soon a roofer can come depends on the contractor, the weather and your town.
+Yes. The phone line is open 24 hours a day, 7 days a week. How soon a roofer can come depends on the weather and your town.
 ### How do I pay for the work?
-Being connected costs you nothing. You pay the roofer directly for the job, so ask which payment methods they accept and get the payment stages written into the contract.
+Payment for the job goes to your roofer. Ask which methods they accept, and get the payment stages written into the contract before work starts.

@@ -2,7 +2,7 @@ title: Terms of Service
 desc: The terms for using this free Connecticut roofing website and for requesting a connection with an independent roofing provider.
 name: Terms of service
 
-These terms apply when you use this website, call the number on it or send a request through it. By doing either, you accept them. If you do not agree, please do not use the website.
+These terms apply when you use this website or call the number on it. By doing either, you accept them. If you do not agree, please do not use the website.
 
 ## The service
 {Name} is a free service for homeowners. It helps you connect with independent roofing providers who work in Connecticut, and it publishes general information about roof repair, replacement and installation. {Name} is not a roofing contractor and is not a party to any agreement you make with a provider.
@@ -26,7 +26,7 @@ Everything on this website is general information. Roofs differ by age, design a
 Product and company names belong to their owners. Any that appear here are used only to identify products and do not mean that a manufacturer endorses this website.
 
 ## Using the website fairly
-Please do not send false requests, try to disrupt the website, copy it in bulk or overload it with automated tools.
+Please do not make false calls, try to disrupt the website, copy it in bulk or overload it with automated tools.
 
 ## Limitation of liability
 The website is provided as it is. To the extent the law allows, {name} is not liable for work performed by any provider, or for any loss or damage that comes from using the website or its information. Nothing in these terms limits rights that the law does not allow to be limited.
@@ -38,4 +38,4 @@ These terms may change from time to time. The date at the top shows when they we
 These terms are governed by the laws of the State of Connecticut.
 
 ## Contact
-Questions about these terms can be sent through the [contact page](contact). How information is handled is explained in the [privacy policy](privacy-policy).
+Questions about these terms can be asked by calling the number on the [contact page](contact). How information is handled is explained in the [privacy policy](privacy-policy).

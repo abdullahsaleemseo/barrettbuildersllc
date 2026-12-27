@@ -1,6 +1,6 @@
 parent: roof-repair
 title: Emergency Roof Repair in Connecticut | 24/7 Phone Line
-desc: Emergency roof repair in Connecticut after wind, fallen trees or sudden leaks. What to do first, how temporary protection works and what follows it.
+desc: Emergency roof repair in Connecticut after storm damage, fallen trees or sudden leaks. What to do first, how temporary protection works and what follows it.
 h1: Emergency roof repair in Connecticut
 name: Emergency roof repair
 short: Temporary protection after a storm or sudden leak, then a proper permanent repair.
@@ -41,7 +41,7 @@ Photos before, during and after the temporary work, with notes on what was found
 ### A plan for the permanent fix
 A written scope once the roof is dry, so you are not making a big decision with water running down the wall.
 
-## How temporary protection works {steps}
+## How emergency roof tarping works {steps}
 ### Check it is safe to go up
 High wind, ice and lightning all rule out roof work. Until conditions allow, the work is indoors: catching water and protecting contents.
 ### Photograph the damage
@@ -65,7 +65,7 @@ Plastic over furniture, electronics off the floor, rugs rolled back.
 ### Take photos and write down the time
 Include the ceiling, the floor, damaged belongings and the view outside.
 
-## The kinds of emergencies Connecticut roofs have {default}
+## Storm damage and other roof emergencies in Connecticut {default}
 ### Trees and limbs
 The state is heavily wooded, and wet soil with a strong wind brings down whole trees. A limb can punch through a deck or crack rafters well away from the hole. Removing the tree comes first and is often a separate contractor with a crane. Roof covering follows as soon as the weight is off.
 
@@ -96,12 +96,12 @@ A blocked drain can hold thousands of pounds of water on a roof. If you can clea
 
 The boards that hold a tarp should be fixed into rafters through sound roofing beyond the damage, then those holes sealed when the tarp comes off. Sandbags and loose bricks are not a fixing. They slide, and they become a hazard of their own.
 
-## A tarp buys time, not a season {split capebrown}
+## A roof tarp buys time, not a season {split capebrown}
 Tarps flap, tear and let sun through. In Connecticut wind they are good for days or a few weeks. Leaving one on through winter usually means wet decking, and a small repair becomes a large one.
 
 Keep every receipt for temporary work. Most policies ask you to prevent further damage, and reasonable costs for doing that are often considered as part of a claim. Your insurer will tell you what your policy allows.
 
-[Get connected with a roofer](contact){btn}
+[Call about storm damage](contact){btn}
 
 ## What happens after the storm passes {steps}
 ### Dry-weather inspection
@@ -117,7 +117,7 @@ Decking, membrane, flashing and shingles rebuilt as a proper detail, not on top 
 ### Drying out
 Insulation, ceilings and walls are checked for moisture before anything is closed up.
 
-## What emergency work costs, and what changes it {default}
+## What emergency roof repair costs, and what changes it {default}
 Emergency work is priced differently from planned work, because you are paying for speed, conditions and a crew that has dropped something else. There is no reliable single figure for Connecticut, and anyone who quotes one without asking questions is guessing.
 
 These are the things that move it:
@@ -132,7 +132,7 @@ For comparison, published 2026 guides put ordinary leak repairs at about $150 to
 
 Ask for three things before work starts: the price for the temporary cover, whether any of it counts toward the permanent repair, and a receipt that lists it separately.
 
-## Insurance after an emergency {default gray}
+## Storm damage and your insurance {default gray}
 Connecticut's Insurance Department gives storm advice that is worth following in order.
 
 - **Report it quickly.** Call the insurer's claims line and note the claim number and who you spoke to.

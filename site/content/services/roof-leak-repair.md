@@ -4,7 +4,7 @@ desc: Roof leak repair in Connecticut. How leaks are traced to the true source, 
 h1: Roof leak repair in Connecticut
 name: Roof leak repair
 short: Ceiling stains, drips and damp attics traced back to the real entry point.
-lead: The stain on your ceiling tells you where the water stopped. A lasting repair starts by finding where it got in. Here is how that is done, what it costs, and how to get connected with a roofer.
+lead: A leaking roof rarely drips straight down. The stain shows where the water stopped, and a lasting roof leak repair starts by finding where it got in. Here is how that is done and what it costs.
 img: repair
 
 ## Where Connecticut roofs usually leak {cards}
@@ -22,7 +22,7 @@ Missing step flashing or a missing kick-out sends water behind the siding, where
 ### Exposed nails
 Old nails back out through the shingle above them. A tiny lifted spot is enough for a slow drip.
 
-## What a leak repair should cover {default gray}
+## What a roof leak repair should cover {default gray}
 ### Inside first
 The search starts where the water shows, then moves above it. The attic tells most of the story: tracks on the wood, rusty nail tips, flattened insulation, daylight where there should be none.
 
@@ -51,7 +51,7 @@ When a leak shows up tells you a lot about what is causing it. Note these before
 
 That last one matters. Frost on nail tips melts and drips when the sun hits the roof. New shingles will not cure it. Air sealing and ventilation will.
 
-## How a leak is traced {steps}
+## How a roof leak is found {steps}
 ### Start inside
 Mark the stain, then follow water tracks on rafters and the underside of the deck up the slope.
 ### Check above that line
@@ -91,7 +91,7 @@ Driven rain gets in above a window head, travels down and comes out at a ceiling
 ### Ice in a duct
 Bath fans that run through a cold attic collect frost all winter and drain it back in the first thaw.
 
-## The most common repairs, step by step {default gray}
+## The most common roof leak repairs, step by step {default gray}
 ### Pipe boot
 The shingles above the pipe are unsealed and lifted, the old boot is pulled, and the wood is checked. The new flange goes under the upper shingles and over the lower ones. A rubber collar lasts 10 to 15 years. Silicone and lead ones last longer and cost a little more, which is good value while someone is already up there.
 
@@ -110,7 +110,7 @@ The raised nail is pulled, the hole is sealed, and a new nail goes in beside it 
 ### Skylight
 If the flashing has failed and the unit is sound, a new kit matched to that model goes on with membrane up the sides of the curb. If there is fog between the panes, the glass has failed and new flashing will not clear it.
 
-## What a hidden leak does over time {steps}
+## What a hidden roof leak does over time {steps}
 ### First weeks
 Water dries between storms. Nothing shows except a faint mark on the wood in the attic.
 ### First few months
@@ -122,7 +122,7 @@ Soft spots form. Mold can take hold on drywall and wood that never dries fully.
 ### After that
 Rafters, wall plates and window headers are at risk. A repair that would have taken an hour now involves a carpenter.
 
-## What leak repair costs in Connecticut {default}
+## What roof leak repair costs in Connecticut {default}
 Published 2026 guides put most roof leak repairs between about $150 and $1,500, with averages around $900 to $1,200. Chimney flashing runs about $400 to $1,600. When decking has to be replaced or there are several entry points, guides quote $1,500 to $5,000 or more.
 
 Several of those guides are written by roofing companies, so use them as a rough check. Your own price turns on a few things:
@@ -150,7 +150,7 @@ Wet leaves hold water like a towel. A packed valley or a small pile behind a sky
 
 The state gets roughly 40 to 55 inches of rain and melted snow in an average year, spread fairly evenly across the months. There is no dry season that gives a leak time to be forgotten.
 
-## If it is leaking right now {split house2}
+## Is your roof leaking right now? {split house2}
 Catch the water, move what you can, and keep power off to any wet light fitting. Do not climb onto a wet roof. If water keeps coming in, temporary covering comes first and the permanent fix follows when the surface is dry. That is covered on the [emergency roof repair](emergency-roof-repair) page.
 
 Do not leave wet insulation in place. It holds moisture against the wood and loses its insulating value, so it should be dried or replaced once the leak is fixed.
@@ -175,7 +175,7 @@ Layers of tar can form a dam that sends water sideways to a new spot. It often h
 ### Ask whether the roof is simply finished
 If each repair is in a new place and the shingles crack when touched, no diagnosis will save it. Compare prices for [roof replacement](roof-replacement).
 
-## Preventing the next leak {cards gray}
+## How to prevent the next roof leak {cards gray}
 ### Check the boots at year 10
 Look at the rubber around each pipe with binoculars. If it is split at the top, replace all of them together.
 ### Keep valleys clear

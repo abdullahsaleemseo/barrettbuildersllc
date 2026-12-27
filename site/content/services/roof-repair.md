@@ -150,7 +150,7 @@ There comes a point when patching no longer makes sense. The usual signs are shi
 
 At that point, each repair disturbs brittle shingles around it and creates the next leak. The money is better put toward a [roof replacement](roof-replacement). If only one side is worn out, ask for a price on that slope alone first.
 
-## Common situations, and what usually fixes them {cards}
+## Common roof problems, and what usually fixes them {cards}
 ### The buyer's inspector flagged the roof
 Reports often say "near end of life" about a roof with a few cracked boots. Ask for photos of each item, then get a price for those items. Sellers and buyers both argue better with a written scope than with an opinion.
 ### A stain that comes and goes
@@ -233,7 +233,7 @@ Stay off the roof. Wet shingles and frosty shingles are both slippery, and a fal
 - Take photos with the date. They help with tracing the leak and with any insurance claim.
 - Note what the weather was doing when the leak started: wind direction, heavy rain, or a thaw.
 
-## What a written repair scope should say {steps}
+## What a written roof repair estimate should say {steps}
 ### The cause
 One or two sentences on why it leaked, with a photo. "Boot split at the collar" is a cause. "Roof leaking" is not.
 ### The work

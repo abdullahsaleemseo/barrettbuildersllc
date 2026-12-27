@@ -6,7 +6,7 @@ short: Full tear-off down to the deck, bad wood replaced, then a complete new ro
 lead: When a roof is worn out, the fix is a full tear-off and a complete new system, from the deck up. Here is what that includes, when it is worth doing, and how to compare estimates.
 img: capebrown
 
-## How to tell a roof is finished {cards}
+## Signs you need a roof replacement {cards}
 One of these on its own may still be repairable. Two or three together usually mean the roof has reached the end.
 ### Shingles curl or cup
 Edges turning up or centers lifting means the asphalt has dried out. Wind gets under them easily and they will not lie flat again.
@@ -66,7 +66,7 @@ Code sets limits too. A roof that already has two layers has to be stripped befo
 
 For most Connecticut homes, ice barrier settles the question. It needs to stick directly to the deck at the eaves, and that is only possible after a tear-off.
 
-## The day-by-day of a replacement {steps dark}
+## How a roof replacement goes, day by day {steps dark}
 ### Before the crew arrives
 Permit sorted, materials ordered, delivery spot agreed. Move cars out of the driveway and take pictures off walls on the top floor, since hammering travels.
 ### Tear-off
@@ -80,7 +80,7 @@ Valleys, walls and chimneys get new metal. Shingles go on in the nailing pattern
 ### Ventilation and cleanup
 Ridge vent cut in and capped, gutters cleared of debris, lawn and beds swept with a magnet more than once.
 
-## What goes on your roof, layer by layer {default}
+## What goes on a new roof, layer by layer {default}
 ### Deck
 Plywood, OSB or boards. It has to be dry, flat and thick enough to grip a nail. This is the only layer you may be keeping, so it deserves a proper look.
 
@@ -154,7 +154,7 @@ Most replacements here are like for like. Across about 868,000 Connecticut homes
 
 Those figures come from several published guides that do not agree with each other. They are useful for comparing materials, not for budgeting your house to the dollar.
 
-## Problems a replacement should solve, not cover {default}
+## Problems a roof replacement should solve, not cover {default}
 A new roof is the one time everything is open. If any of these were bothering you before, they should be in the scope.
 
 ### Ice dams at the same corner every year
