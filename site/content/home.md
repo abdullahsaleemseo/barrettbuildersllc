@@ -8,9 +8,9 @@ img: hero
 One leak or a whole new roof, start with a call. Tell us your town and what is going on.
 
 ## A straight answer about your roof {split colonials}
-Nobody should sell you a new roof when a small repair will do. And nobody should keep charging you for patches on a roof that is worn out.
+If a small repair will fix it, you should not be paying for a new roof. And if the roof is worn out, you should hear that before you spend more on patches.
 
-Call {phone} and describe the problem. A local roofer checks the shingles, flashing and attic, shows you what is wrong and puts the price in writing. You decide from there.
+Call {phone} and tell us what is going on. A local roofer checks the shingles, flashing and attic, shows you the problem and gives you a written price. No pressure. You decide from there.
 
 [Call a roofer](contact){btn}
 
@@ -30,43 +30,45 @@ Approve the written price, pick a date, and get your roof sorted.
 | [Larger roof repair](roof-repair) with new decking | About $1,500 to $5,000 or more |
 | [New asphalt roof](roof-replacement), 2,000 sq ft home | About $10,000 to $22,000 |
 
-Typical 2026 prices from published cost guides. Your written estimate is the price that counts. For a range that fits your home, use the [roof cost calculator](calculator).
+Typical 2026 prices from published cost guides. Your written estimate is the price that counts. Want a number closer to your own home? Try the [roof cost calculator](calculator).
 
 ## Repair or replace? {split capebrown gray}
-**A repair is usually enough** when the roof is under 15 years old, the shingles still bend and the trouble is in one spot.
+Leak in one spot and shingles that still bend? A [roof repair](roof-repair) is probably all you need.
 
-**A new roof makes more sense** when it is past 20 years, shingles are curling or cracking, or leaks keep showing up in new places.
+Roof past 20 years, shingles curling, or a new leak every season? Put that money toward a [new roof](roof-replacement) instead.
 
-Not sure which one you have? Get the roof looked at and ask for both prices.
+Not sure? Call us. Get the roof looked at once and ask for both prices.
 
 [Ask about your roof](contact){btn}
 
-## What you should expect {cards}
-Good roofing work is not complicated. This is the standard to hold any roofer to.
-### The price in writing
-Before the work starts, with the materials listed.
-### Photos
-Of the damage, and of the finished job.
+## What to expect from your roofer {cards}
+Fixing a roof should not be stressful. Here is how it should go.
+### A price in writing
+You know the cost and the materials before any work starts.
+### Photos of the problem
+See what is wrong up there without climbing a ladder.
 ### Registration and insurance
-Ask to see both. A good roofer will not mind.
+Ask to see both before you sign. It takes a minute and protects your home.
 ### A clean yard
-Old shingles hauled away and nails picked up.
+Old shingles hauled away and nails picked up before the job is done.
 
 ## Towns we cover {towns}
-From Hartford to the Farmington Valley and the river towns. If yours is not listed, call anyway. We take calls from all over Connecticut.
+Hartford, the Farmington Valley, the river towns and everywhere in between. Do not see yours? Call anyway. We take calls from all over Connecticut.
 
 ## Roofing questions {faq}
-### How long does an asphalt shingle roof last in Connecticut?
-Most architectural shingle roofs give about 20 to 30 years here. Older three-tab shingles usually last 15 to 20. Poor attic ventilation, a dark south-facing slope and careless nailing can take years off either one.
-### Do I need a permit to replace a roof in Connecticut?
-Most towns require a building permit for a full replacement, and the fee is set by the town. Small repairs often do not need one. Call your local building department before work starts, because the rules on what counts as a repair vary.
-### Can a roof be replaced in winter?
-Yes, on dry days with safe footing. Shingle seal strips need warmth to bond, so in cold weather some shingles are sealed by hand. If the roof can safely wait until spring, an honest roofer will say so. If it is leaking, it should not wait.
-### Can a roofer help with my insurance claim?
-A roofer can document storm damage with photos and a written scope that you can give your insurer. The decision on coverage is always the insurer's. Nobody can promise you a claim will be approved, and you should be careful of anyone who does.
-### Who does the roofing work?
-A local roofing contractor who works in your part of Connecticut. They set the price, sign the contract with you and stand behind the job.
+### How much does it cost to fix a roof in Connecticut?
+Most roof leaks cost about $150 to $1,500 to fix, based on published 2026 prices. Bigger repairs with new wood run about $1,500 to $5,000 or more. Call and tell us what you see, and get your roof priced in writing.
 ### Can I call at night or on a weekend?
-Yes. The phone line is open 24 hours a day, 7 days a week. How soon a roofer can come depends on the weather and your town.
+Yes. The line is open 24 hours a day, 7 days a week. How soon a roofer can come depends on the weather and your town. If water is coming in, ask for [emergency roof repair](emergency-roof-repair).
+### Is my roof too old to repair?
+Not always. Most shingle roofs here last 20 to 30 years. If the shingles still bend and the trouble is in one place, a repair can still make sense. If they crack when lifted, a new roof is the better buy.
+### Can you help if I have storm damage and an insurance claim?
+Yes, call us. A roofer can take photos and write up the damage for your insurance company. Your insurer decides what is covered, so be careful of anyone who promises you an approval.
+### Can a roof be replaced in winter?
+Yes, on dry days when it is safe to be up there. If your roof can wait until spring, you should be told so. If it is leaking, do not wait.
+### Do I need a permit for a new roof?
+In most Connecticut towns, yes. Small repairs often do not need one. Your estimate should say who takes care of it.
+### Who does the roofing work?
+A local roofing contractor who works in your part of Connecticut. They give you the price, sign the contract with you and stand behind the job.
 ### How do I pay for the work?
-Payment for the job goes to your roofer. Ask which methods they accept, and get the payment stages written into the contract before work starts.
+You pay your roofer directly, in stages as the work gets done. Ask which payment methods they take, and never pay the full amount up front.
