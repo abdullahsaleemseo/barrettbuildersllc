@@ -1,5 +1,5 @@
 title: Connecticut Roofing | Roof Repair, Replacement & Emergency
-desc: Roof repair, roof replacement and emergency roof repair across Connecticut. Leaks, storm damage or a worn roof? Call {phone}, open 24/7.
+desc: Roof repair, roof replacement and emergency roof repair across Connecticut. Free estimates. Call {phone}, open 24/7.
 h1: Roof repair and replacement in Connecticut
 lead: Leaking, storm damaged or just worn out? Call day or night and get your roof fixed, from one missing shingle to a complete new roof.
 img: hero
@@ -10,7 +10,7 @@ Looking for a roofing contractor in Connecticut? Start here. Whether it is one l
 ## A straight answer about your roof {split colonials}
 If a small repair will fix it, you should not be paying for a new roof. And if the roof is worn out, you should hear that before you spend more on patches.
 
-Call {phone} and tell us what is going on. The shingles, flashing and attic all get checked, you see what is wrong, and you get a written price. No pressure. You decide from there.
+Call {phone} and tell us what is going on. The shingles, flashing and attic all get checked, you see what is wrong, and you get a free written estimate. No pressure. You decide from there.
 
 [Call now](contact){btn}
 
@@ -43,7 +43,7 @@ Not sure? Call us. Get the roof looked at once and ask for both prices.
 
 ## How a good roofing job should go {cards}
 Fixing a roof should not be stressful. Hold every job to this.
-### A price in writing
+### A free estimate in writing
 You know the cost and the materials before any work starts.
 ### Photos of the problem
 See what is wrong up there without climbing a ladder.
@@ -60,6 +60,8 @@ Hartford, the Farmington Valley, the river towns and everywhere in between. Do n
 Most roof leaks cost about $150 to $1,500 to fix, based on published 2026 prices. Bigger repairs with new wood run about $1,500 to $5,000 or more. Call and tell us what you see, and get your roof priced in writing.
 ### Can I call at night or on a weekend?
 Yes. We are open 24 hours a day, 7 days a week. How soon someone can be on your roof depends on the weather and your town. If water is coming in, ask for [emergency roof repair](emergency-roof-repair).
+### Are roofing estimates free?
+Yes. An estimate for a roof repair or a new roof costs you nothing, and you are free to say no. Temporary covers and any repair work are priced before they start.
 ### Is my roof too old to repair?
 Not always. Most shingle roofs here last 20 to 30 years. If the shingles still bend and the trouble is in one place, a repair can still make sense. If they crack when lifted, a new roof is the better buy.
 ### Can you help if I have storm damage and an insurance claim?

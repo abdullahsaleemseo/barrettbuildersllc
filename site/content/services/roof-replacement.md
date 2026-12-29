@@ -1,9 +1,9 @@
 title: Roof Replacement in Connecticut | New Roof Installation
-desc: Roof replacement in Connecticut: asphalt shingle, metal, flat and slate roofs, with full tear-off and typical 2026 prices. Call {phone}, open 24/7.
+desc: Roof replacement in Connecticut: asphalt shingle, metal, flat and slate roofs, with full tear-off. Free estimates. Call {phone}, open 24/7.
 h1: Roof replacement in Connecticut
 name: Roof replacement
 short: Full tear-off down to the deck, bad wood replaced, then a complete new roof system with ice barrier, flashing and ventilation.
-lead: Old layers off, bad wood replaced and a complete new roof built from the deck up. Call with your town and the age of your roof to get it measured and priced in writing.
+lead: Old layers off, bad wood replaced and a complete new roof built from the deck up. Call with your town and the age of your roof for a free written estimate.
 img: capebrown
 
 ## Roof replacement services {cards}

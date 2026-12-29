@@ -35,7 +35,7 @@ When it is safe to go up, the opening is covered with a tarp, membrane or plywoo
 ### Keep the photos
 Pictures before and after the cover goes on, ready for your insurance company.
 ### Plan the real repair
-Once the roof is dry, you get a written price for the permanent work.
+Once the roof is dry, you get a free written estimate for the permanent work.
 
 ## Emergency roof tarping {split capebrown gray}
 A good tarp runs over the ridge, is fastened on boards and sheds water. It buys you days or a few weeks, long enough to dry out, call your insurer and book the repair.

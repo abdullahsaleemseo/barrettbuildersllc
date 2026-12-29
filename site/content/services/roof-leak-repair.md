@@ -1,10 +1,10 @@
 parent: roof-repair
 title: Roof Leak Repair in Connecticut | Leak Detection & Repair
-desc: Leaking roof in Connecticut? Call {phone}, 24/7, for roof leak repair. Pipe boots, chimneys, valleys and flat roofs, with typical repair prices.
+desc: Leaking roof in Connecticut? Call {phone}, 24/7, for roof leak repair. Pipe boots, chimneys, valleys and flat roofs, with free estimates.
 h1: Roof leak repair in Connecticut
 name: Roof leak repair
 short: Ceiling stains, drips and damp attics traced back to the real entry point.
-lead: Ceiling stain, drip or damp attic? Call day or night to have the leak traced to its source, priced in writing and repaired properly.
+lead: Ceiling stain, drip or damp attic? Call day or night to have the leak traced to its source. Get a free written estimate, then a proper repair.
 img: repair
 
 ## Common roof leaks we can help with {cards}

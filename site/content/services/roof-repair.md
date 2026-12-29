@@ -1,9 +1,9 @@
 title: Roof Repair in Connecticut | Leaks, Shingles, Storm Damage
-desc: Roof repair in Connecticut for leaks, missing shingles, chimney flashing, ice dams and storm damage. See typical prices, then call {phone}, open 24/7.
+desc: Roof repair in Connecticut for leaks, missing shingles, chimney flashing, ice dams and storm damage. Free estimates. Call {phone}, open 24/7.
 h1: Roof repair in Connecticut
 name: Roof repair
 short: Leaks, lifted shingles, tired flashing, storm and ice damage. Find the cause, fix the cause, and leave the good parts of the roof alone.
-lead: Leaks, missing shingles, worn flashing or storm damage? Call with your town and what you can see, have the roof checked, and get the repair priced in writing.
+lead: Leaks, missing shingles, worn flashing or storm damage? Call with your town and what you can see, have the roof checked, and get a free written estimate.
 img: repair
 
 ## Roof repair services in Connecticut {cards}
