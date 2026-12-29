@@ -3,7 +3,7 @@
 ## Overview
 - **Project:** Rebuild of an existing (old) website
 - **Domain:** https://barrettbuildersllc.com/
-- **Status:** First version of the new site built in `site/` (noindex preview). See `site/README.md`
+- **Status:** First version of the new site built in `site/` (live and open to search engines). See `site/README.md`
 
 ## Core Business Details (from old site)
 - **Business name:** Barrett Builders LLC
@@ -51,7 +51,6 @@ Home · About · Roofing · Other Services · Contact
 ## Temporary content rules (until the owner lifts them)
 - No brand name, past phone number, address, founding year, reviews or credentials anywhere on the site
 - Homepage and service pages target Connecticut; only the location pages target towns
-- Keep the whole site noindex
 - The site is positioned as a free service connecting homeowners with independent roofers, not as a roofing contractor
 - Phone calls are the main call to action. The number is (877) 792-0431, given by the owner
 - Phone line hours: 24 hours, 7 days a week

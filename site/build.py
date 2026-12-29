@@ -125,33 +125,41 @@ def shell(pg,key,title,desc,main,ld):
     logo=f'<a class="logo" href="{pg.url("home")}">{LOGO}<span>{e(NAME).replace(" ","<br>",1) if not C["brand_name"] else e(NAME)}</span></a>'
     call=callb(pg,C['phone'],alt='Get an estimate')
     bar=f'<div class="bar">{callb(pg)}</div>' if TEL else ''
-    robots='' if C['live'] else '<meta name="robots" content="noindex, nofollow">'
+    robots='<meta name="robots" content="noindex, nofollow">' if not C['live'] or key=='404' else '<meta name="robots" content="index, follow, max-image-preview:large">'
     canon=f'<link rel="canonical" href="{C["base_url"].rstrip("/")}/{PATH.get(key,"")}">' if C['base_url'] and key in PATH else ''
     b=C['base_url'].rstrip('/')
     og=f'<meta property="og:site_name" content="{e(NAME)}"><meta property="og:url" content="{b}/{PATH[key]}"><meta property="og:image" content="{b}/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(NAME)}, call {e(C["phone"])}"><meta name="twitter:card" content="summary_large_image">' if b and key in PATH else ''
     who=''.join(f'<p>{e(C[k])}</p>' for k in('address','email') if C[k])+(callb(pg) if TEL else '')
-    foot=f'<footer><div class="in"><div class="c"><div>{logo}<p>Roof repair, roof replacement and emergency roof repair for homes across Connecticut.</p>{who}<p>Phone line open 24 hours, 7 days a week<br>Serving homeowners anywhere in Connecticut</p></div>'+''.join(f'<div><h2>{S[p]["name"]}</h2><ul>'+''.join(f'<li><a href="{pg.url(k)}">{S[k]["name"]}</a></li>' for k in [p]+KIDS[p])+'</ul></div>' for p in PIL)+'<div><h2>Local roofers</h2><ul>'+''.join(f'<li><a href="{pg.url(t)}">{t}, CT</a></li>' for t in BIG)+'</ul></div>'+f'</div><p class="fine"><a href="{pg.url("locations")}">All Connecticut locations</a> &nbsp; <a href="{pg.url("contact")}">Contact</a>'+''.join(f' &nbsp; <a href="{pg.url(k)}">{LG[k]["name"]}</a>' for k in LEGAL)+f'{" &nbsp; Registration "+e(C["license"]) if C["license"] else ""}</p><p class="disc"><strong>Disclaimer:</strong> {e(WHO)} is a free service that helps homeowners connect with independent roofing providers. We don\'t warrant or guarantee any work performed. Before work begins, please confirm that the provider you hire holds any license, registration and insurance the job requires.</p></div></footer>'
+    foot=f'<footer><div class="in"><div class="c"><div>{logo}<p>Roof repair, roof replacement and emergency roof repair for homes across Connecticut.</p>{who}<p>Phone line open 24 hours, 7 days a week</p><p><strong>Service area</strong><br>Hartford County and homes across Connecticut, USA</p></div>'+''.join(f'<div><h2>{S[p]["name"]}</h2><ul>'+''.join(f'<li><a href="{pg.url(k)}">{S[k]["name"]}</a></li>' for k in [p]+KIDS[p])+'</ul></div>' for p in PIL)+'<div><h2>Local roofers</h2><ul>'+''.join(f'<li><a href="{pg.url(t)}">{t}, CT</a></li>' for t in BIG)+'</ul></div>'+f'</div><p class="fine"><a href="{pg.url("locations")}">All Connecticut locations</a> &nbsp; <a href="{pg.url("contact")}">Contact</a>'+''.join(f' &nbsp; <a href="{pg.url(k)}">{LG[k]["name"]}</a>' for k in LEGAL)+f'{" &nbsp; Registration "+e(C["license"]) if C["license"] else ""}</p><p class="disc"><strong>Disclaimer:</strong> {e(WHO)} is a free service that helps homeowners connect with independent roofing providers. We don\'t warrant or guarantee any work performed. Before work begins, please confirm that the provider you hire holds any license, registration and insurance the job requires.</p></div></footer>'
     lds=''.join(f'<script type="application/ld+json">{json.dumps(x,ensure_ascii=False).replace("</","<\\/")}</script>' for x in ld)
     search=f'<meta name="claude:search" content="{e(desc)}">' if PRE else ''
     return f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><title>{e(title)}</title>{search}<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{e(desc)}">{robots}{canon}<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="website">{og}<link rel="icon" href="{pg.up}img/icon.svg" type="image/svg+xml"><link rel="preload" href="{pg.up}fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{pg.up}style.css">{lds}</head><body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="in">{logo}<ul class="nav">{links}</ul>{call}<details class="mob"><summary>Menu</summary><nav aria-label="Mobile"><ul>{links}<li><a href="{pg.url("contact")}">Contact</a></li></ul></nav></details></div></header><main id="main">{main}</main>{foot}{bar}</body></html>\n'
 TW={'roof-repair':'Roof repair by town','roof-replacement':'Roof replacement by city'}
 def ld_faq(q): return {'@context':'https://schema.org','@type':'FAQPage','mainEntity':[{'@type':'Question','name':a,'acceptedAnswer':{'@type':'Answer','text':plain(b)}} for a,b in q]}
-def ld_org():   # one business entity, the same @id on every page
-    b=C['base_url'].rstrip('/'); o={'@type':'Organization','@id':b+'/#organization' if b else None,'name':NAME,'url':b+'/' if b else None,'telephone':'+1'+re.sub(r'\D','',C['phone'])[-10:] if C['phone'] else None}
-    return {k:v for k,v in o.items() if v}
-def ld_site():
-    b=C['base_url'].rstrip('/'); return [{'@context':'https://schema.org','@type':'WebSite','@id':b+'/#website','url':b+'/','name':NAME,'inLanguage':'en-US','publisher':{'@id':b+'/#organization'}}] if b else []
-def ld_svc(n,d,area):
-    o={'@context':'https://schema.org','@type':'Service','name':n,'serviceType':n,'description':d,'areaServed':area,'provider':ld_org(),
-       'hoursAvailable':{'@type':'OpeningHoursSpecification','dayOfWeek':['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],'opens':'00:00','closes':'23:59'}}
+BU=C['base_url'].rstrip('/')
+CT={'@type':'State','name':'Connecticut','containedInPlace':{'@type':'Country','name':'United States'}}
+HC={'@type':'AdministrativeArea','name':'Hartford County','containedInPlace':{'@type':'State','name':'Connecticut'}}   # the 29 town pages are the 29 towns of this county
+city=lambda t:{'@type':'City','name':t,'containedInPlace':HC}
+def ld_org(full=False):
+    # One business entity with the same @id on every page. Organization, not LocalBusiness or RoofingContractor:
+    # those need a public street address, and the roofing itself is done by independent contractors.
+    o={'@type':'Organization','@id':BU+'/#organization','name':NAME,'url':BU+'/','telephone':'+1'+re.sub(r'\D','',C['phone'])[-10:]}
+    if full: o.update({'description':'Phone service open 24 hours a day that connects Connecticut homeowners with independent local roofers for roof repair, roof replacement and emergency roof repair.','areaServed':[CT,HC],
+        'contactPoint':{'@type':'ContactPoint','contactType':'customer service','telephone':o['telephone'],'areaServed':'US-CT','availableLanguage':'English','hoursAvailable':{'@type':'OpeningHoursSpecification','dayOfWeek':['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],'opens':'00:00','closes':'23:59'}}})
     return o
+def ld_page(key,title,desc):
+    u=f'{BU}/{PATH[key]}'; ty={'contact':'ContactPage','locations':'CollectionPage'}.get(key,'WebPage')
+    o={'@context':'https://schema.org','@type':ty,'@id':u+'#webpage','url':u,'name':title,'description':desc,'inLanguage':'en-US','isPartOf':{'@type':'WebSite','@id':BU+'/#website','url':BU+'/','name':NAME},'publisher':ld_org()}
+    return o
+def ld_site(): return [{'@context':'https://schema.org','@type':'WebSite','@id':BU+'/#website','url':BU+'/','name':NAME,'inLanguage':'en-US','publisher':{'@id':BU+'/#organization'}},{'@context':'https://schema.org',**ld_org(True)}]
+def ld_svc(n,d,area,kind=None):
+    return {'@context':'https://schema.org','@type':'Service','name':n,'serviceType':kind or n,'description':d,'areaServed':area,'broker':ld_org()}
 def ld_crumb(tr,key):
     b=C['base_url'].rstrip('/'); return [{'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':n,'item':f'{b}/{PATH[k or key]}'} for i,(k,n) in enumerate(tr)]}] if b else []
-CT={'@type':'State','name':'Connecticut'}
 N=0
 def write(key,title,desc,main,ld,path=None):
     global N; N+=1; path=PATH[key] if path is None else path
-    f=OUT/path/'index.html'; f.parent.mkdir(parents=True,exist_ok=True); f.write_text(shell(Page(path),key,title,desc,main,ld))
+    f=OUT/path/'index.html'; f.parent.mkdir(parents=True,exist_ok=True); f.write_text(shell(Page(path),key,title,desc,main,([ld_page(key,title,desc)] if BU else [])+ld))
 EX=json.loads((R/'content/data/town_extra.json').read_text())
 HELP=[lambda l:'We can help with any '+l('roof-repair','roof repair')+', from a few shingles to a '+l('roof-leak-repair','roof leak')+' nobody has been able to find. Water coming in now? Call for '+l('emergency-roof-repair','emergency roof repair')+'.',
  lambda l:'Stain on the ceiling? Ask about '+l('roof-leak-repair','roof leak repair')+'. Storm damage or a tree on the roof? Get '+l('emergency-roof-repair','emergency help')+' at any hour. For everything else, start with a simple '+l('roof-repair','roof repair')+'.',
@@ -196,7 +204,7 @@ def main():
     h=load(R/'content/home.md'); pg=Page(''); body,q=sections(pg,h['body'],'home')
     opts=[('It is leaking','roof-leak-repair'),('Storm damage','emergency-roof-repair'),('Shingles are missing','roof-repair'),('The roof is old','roof-replacement'),('I need a price','calculator'),('Find my town','locations')]
     hr=f'<div class="hero home">{pg.img(h["img"],eager=True,sizes="100vw")}<div class="in"><div><h1>{h["h1"]}</h1><p class="lead">{e(h["lead"])}</p><div class="acts">{callb(pg)}<a class="btn ghost" href="{pg.url("calculator")}">Estimate my cost</a></div>{NOTE}</div><div class="pick"><h2>What is going on with your roof?</h2><div>'+''.join(f'<a href="{pg.url(k)}">{n}</a>' for n,k in opts)+'</div></div></div></div>'
-    write('home',h['title'],h['desc'],hr+body+cta(pg),[ld_svc('Roofing services',h['desc'],CT),ld_faq(q)]+ld_site())
+    write('home',h['title'],h['desc'],hr+body+cta(pg),[ld_svc('Roof repair and roof replacement in Connecticut',h['desc'],[CT,HC],['Roof repair','Roof replacement','Emergency roof repair']),ld_faq(q)]+ld_site())
     calculator()
     for k,m in S.items():
         pg=Page(PATH[k]); body,q=sections(pg,m['body'],k); par=m.get('parent')
@@ -210,7 +218,7 @@ def main():
         q.append((f'Do I need a permit for roof repair in {t}?',f'Small repairs often do not. Bigger jobs may, so check with the {t} building department before work starts.'))
         desc=f'Need roof repair in {t}, CT? Call {C["phone"]}, day or night, for leaks, missing shingles and storm damage. Get your repair priced in writing.'
         tr=[('home','Home'),('locations','Locations'),(None,t)]
-        write(t,f'Roof Repair {t}, CT | Roof Leaks & Storm Damage',desc,hero(pg,f'Roof repair in {t}, CT',f'Leaking roof, missing shingles or storm damage? Call for a local roofer in {t}, day or night.',IMGS[(list(T).index(t)+3)%len(IMGS)],tr)+town_sections(pg,t)+faq_html(pg,'Roof repair questions',q)+cta(pg,f'Need roof repair in {t}?','Roof leaks, missing shingles and storm damage. Call any time, day or night.'),[ld_svc(f'Roof repair in {t}, CT',desc,{'@type':'City','name':t,'containedInPlace':CT}),ld_faq(q)]+ld_crumb(tr,t))
+        write(t,f'Roof Repair {t}, CT | Roof Leaks & Storm Damage',desc,hero(pg,f'Roof repair in {t}, CT',f'Leaking roof, missing shingles or storm damage? Call for a local roofer in {t}, day or night.',IMGS[(list(T).index(t)+3)%len(IMGS)],tr)+town_sections(pg,t)+faq_html(pg,'Roof repair questions',q)+cta(pg,f'Need roof repair in {t}?','Roof leaks, missing shingles and storm damage. Call any time, day or night.'),[ld_svc(f'Roof repair in {t}, CT',desc,city(t),'Roof repair'),ld_faq(q)]+ld_crumb(tr,t))
     for t,x in RP.items():
         k='new:'+t; pg=Page(PATH[k]); d=T[t]; link=lambda a,b:f'<a href="{pg.url(a)}">{b}</a>'
         n=f'Roof replacement in {t}, CT'; desc=f'Roof replacement in {t}, CT: typical cost, what a new roof should include and what to ask first. Call {C["phone"]}, open 24/7.'
@@ -221,16 +229,16 @@ def main():
         m+=f'<section><div class="in"><div class="head"><h2>{e(x["title"])}</h2><p>{e(x["intro"])}</p></div>{grid([tuple(i) for i in x["items"]],pg)}</div></section>'+f'<section class="gray"><div class="in two"><h2>Get your {t} roof priced</h2><div class="t"><p>{e(x["age"])}</p>{callb(pg)}</div></div></section>'
         m+=f'<section class="dark"><div class="in"><div class="head"><h2>How it works</h2></div><ol class="steps"><li><h3>Call with the basics</h3><p>Your street, the age of the roof, the number of layers if you know it, and any leaks.</p></li><li><h3>Have the roof measured</h3><p>The roof, the attic and the vents all get checked. The price should list decking per sheet.</p></li><li><h3>Pick your roof and a date</h3><p>Choose the material and color, approve the written price, and get your '+link('roof-replacement','new roof')+f' booked.</p></li></ol><p style="margin:32px 0 0">{callb(pg)}</p></div></section>'
         m+=f'<section><div class="in two"><h2>Neighborhoods covered</h2><div class="t"><ul class="chips">'+''.join(f'<li><span>{e(a)}</span></li>' for a in d['areas'])+f'</ul><h3 style="margin:30px 0 14px">Roof replacement nearby</h3><ul class="chips">'+''.join(f'<li><a href="{pg.url("new:"+z)}">{z}</a></li>' for z in ([z for z in d["near"] if z in RP]+[z for z in RP if z!=t and z not in d["near"]])[:4])+'</ul></div></div></section>'
-        write(k,f'Roof Replacement {t}, CT | New Roof Cost & Estimates',desc,hero(pg,n,x['lead'],IMGS[(list(T).index(t)+4)%len(IMGS)],tr)+m+faq_html(pg,'Roof replacement questions',q)+cta(pg,f'Need a new roof in {t}?','Say how old the roof is and which part of town you are in. The line is open 24 hours a day.'),[ld_svc(n,desc,{'@type':'City','name':t,'containedInPlace':CT}),ld_faq(q)]+ld_crumb(tr,k))
+        write(k,f'Roof Replacement {t}, CT | New Roof Cost & Estimates',desc,hero(pg,n,x['lead'],IMGS[(list(T).index(t)+4)%len(IMGS)],tr)+m+faq_html(pg,'Roof replacement questions',q)+cta(pg,f'Need a new roof in {t}?','Say how old the roof is and which part of town you are in. The line is open 24 hours a day.'),[ld_svc(n,desc,city(t),'Roof replacement'),ld_faq(q)]+ld_crumb(tr,k))
     pg=Page('locations/')
     loc=hero(pg,'Roof repair by town in Connecticut','Leaks, missing shingles or storm damage? Find your town, or call now and tell us where you are.','street',[('home','Home'),(None,'Locations')])+f'<section><div class="in"><div class="head"><h2>Choose your town</h2><p>Not on the list? Call anyway. We take calls from all over Connecticut.</p></div>{towns(pg)}</div></section><section><div class="in"><div class="head"><h2>Roof replacement by city</h2></div>{newtowns(pg)}</div></section>'+cta(pg)
-    write('locations','Roof Repair by Town in Connecticut | Local Roofers','Find roof repair by town in Connecticut. Leaks, shingles and storm damage in 29 towns. Call any time, day or night.',loc,[])
+    write('locations','Roof Repair by Town in Connecticut | Local Roofers','Find roof repair by town in Connecticut. Leaks, shingles and storm damage in 29 towns. Call any time, day or night.',loc,ld_crumb([('home','Home'),(None,'Locations')],'locations'))
     pg=Page('contact/')
     tips='<ul style="margin-top:18px"><li>Your town, and roughly how old the roof is</li><li>Shingle, metal, slate or flat</li><li>Where the leak shows, and in what weather</li><li>One or two stories</li><li>Any date you are working toward, such as a house sale</li></ul>'
     con=hero(pg,'Call a Connecticut roofer' if TEL else 'Request a roofing estimate','Say what the roof is doing and where the house is. The line is open 24 hours a day for roof repair, roof replacement and emergencies.','plans',[('home','Home'),(None,'Contact')])
     if not TEL: con=re.sub(r'<div class="acts">.*?</div>','',con)
     if TEL: con+=f'<section><div class="in split"><div class="callbox"><h2>Call about your roof</h2><a class="num" href="{TEL}">{e(C["phone"])}</a><div class="scroll"><table><tbody><tr><th scope="row">Hours</th><td>24 hours, 7 days a week</td></tr><tr><th scope="row">Area</th><td>All of Connecticut</td></tr><tr><th scope="row">Services</th><td>Roof repair, roof replacement, emergency roof repair</td></tr><tr><th scope="row">Payment</th><td>Paid to your roofer. Ask which methods they accept before you sign.</td></tr></tbody></table></div><p style="margin:0">If anyone is hurt or a wire is down, call 911 or your electric utility first.</p></div><div><h2>Helpful to have ready</h2>{tips}</div></div></section>'
-    write('contact','Call for Roofing Help in Connecticut' if TEL else 'Request a Roofing Estimate in Connecticut','Call a local roofer in Connecticut for roof repair, roof replacement or emergency help, 24 hours a day, 7 days a week.',con,[])
+    write('contact','Call for Roofing Help in Connecticut' if TEL else 'Request a Roofing Estimate in Connecticut','Call a local roofer in Connecticut for roof repair, roof replacement or emergency help, 24 hours a day, 7 days a week.',con,ld_crumb([('home','Home'),(None,'Contact')],'contact'))
     for k,m in LG.items():
         pg=Page(PATH[k]); b=m['body'].replace('{Name}',WHO).replace('{name}',C['brand_name'] or 'this website')
         intro,*secs=re.split(r'^## ',b,flags=re.M)

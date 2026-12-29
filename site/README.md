@@ -48,3 +48,6 @@ Service and town pages answer commercial searches: services, prices, how it work
 
 ## Share image and image sizes
 `static/img/share.jpg` (1200 x 630) is the preview shown when a link is shared. It has the site name and phone number on it, so make a new one if either changes. Every photo needs an 800, 1200 and 1600 pixel wide `.webp` file.
+
+## Schema
+Every page has one business entity with the same `@id`. It is an `Organization`, not `LocalBusiness` or `RoofingContractor`, because there is no public street address and independent contractors do the roofing. Services use `broker` for the same reason. Change this in `ld_org()` and `ld_svc()` once a street address and an active contractor registration are confirmed.
