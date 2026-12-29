@@ -8,7 +8,7 @@ lead: Most asphalt roofs on a 2,000 square foot Connecticut home cost about $10,
 img: plans
 
 ## Average roof replacement cost in Connecticut {default}
-For a 2,000 square foot home, most asphalt roofs come in at about **$10,000 to $22,000**. Here is what each type of roof typically costs, installed.
+For a 2,000 square foot home, most asphalt roofs come in at about **$10,000 to $22,000**. That is the full job, with room for old layers, new decking and chimney work. The table shows the roof on its own, by material.
 
 | Roof | Per sq ft of roof | For 2,000 sq ft of roof |
 |---|---|---|
@@ -32,7 +32,7 @@ Your roof is larger than your floor plan because of the slope and overhangs. The
 
 A ranch often costs more than people expect because all the roof is on one level. A Cape has less roof but more corners, and that takes time.
 
-Extra layers, bad wood and chimney work are on top of these.
+These are for the roof itself. Extra layers, bad wood and chimney work come on top, which is how a full job reaches the $10,000 to $22,000 range.
 
 ## What affects roof replacement cost {cards}
 ### Size and slope

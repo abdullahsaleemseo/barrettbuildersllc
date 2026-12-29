@@ -34,8 +34,7 @@
    "Kensington",
    "East Berlin",
    "Berlin Center",
-   "Silver Lake",
-   "Lamentation Mountain"
+   "Silver Lake"
   ],
   "near": [
    "New Britain",
@@ -63,8 +62,7 @@
    "Bloomfield Center",
    "North Bloomfield",
    "Blue Hills",
-   "Talcott Mountain",
-   "Penwood"
+   "Talcott Mountain"
   ],
   "near": [
    "Windsor",
@@ -121,8 +119,7 @@
    "Burlington Center",
    "Whigville",
    "Lake Garda",
-   "Nepaug",
-   "Sessions Woods"
+   "Nepaug"
   ],
   "near": [
    "Bristol",
@@ -150,8 +147,7 @@
    "Collinsville",
    "Canton Center",
    "North Canton",
-   "Canton Village",
-   "Farmington River"
+   "Canton Village"
   ],
   "near": [
    "Simsbury",
@@ -178,7 +174,6 @@
   "areas": [
    "East Granby Center",
    "Copper Hill",
-   "Metacomet Ridge",
    "Newgate"
   ],
   "near": [
@@ -293,8 +288,7 @@
    "Farmington Village",
    "Unionville",
    "West Farms",
-   "Devonwood",
-   "Farmington River"
+   "Devonwood"
   ],
   "near": [
    "Avon",
@@ -352,8 +346,7 @@
    "Granby Center",
    "North Granby",
    "West Granby",
-   "Salmon Brook",
-   "McLean Game Refuge"
+   "Salmon Brook"
   ],
   "near": [
    "East Granby",
@@ -410,9 +403,7 @@
   "county": "Hartford County",
   "areas": [
    "East Hartland",
-   "West Hartland",
-   "Barkhamsted Reservoir",
-   "Tunxis State Forest"
+   "West Hartland"
   ],
   "near": [
    "Granby",
@@ -465,7 +456,6 @@
   "areas": [
    "Marlborough Center",
    "Lake Terramuggus",
-   "Blackledge River",
    "North Main Street"
   ],
   "near": [
@@ -522,8 +512,7 @@
    "Maple Hill",
    "Elm Hill",
    "Newington Center",
-   "Cedar Mountain",
-   "Berlin Turnpike"
+   "Cedar Mountain"
   ],
   "near": [
    "New Britain",
@@ -550,9 +539,7 @@
   "county": "Hartford County",
   "areas": [
    "Plainville Center",
-   "White Oak",
-   "Robertson Airport",
-   "Sunset Rock"
+   "White Oak"
   ],
   "near": [
    "Bristol",
@@ -578,7 +565,6 @@
   "county": "Hartford County",
   "areas": [
    "Rocky Hill Center",
-   "Dinosaur State Park",
    "Ferry Landing",
    "Elm Ridge",
    "West Rocky Hill"
@@ -664,8 +650,7 @@
    "Plantsville",
    "Milldale",
    "Marion",
-   "Southington Center",
-   "Mount Southington"
+   "Southington Center"
   ],
   "near": [
    "Bristol",
@@ -752,8 +737,7 @@
    "Old Wethersfield",
    "Wolcott Hill",
    "Griswoldville",
-   "Wells Quarter",
-   "Goff Brook"
+   "Wells Quarter"
   ],
   "near": [
    "Rocky Hill",
