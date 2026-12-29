@@ -181,7 +181,7 @@ def town_sections(pg,t):
     fix+=town_services(pg,t)
     call=f'<section class="dark"><div class="in"><div class="head"><h2>How roof repair works in {t}</h2></div><ol class="steps"><li><h3>Call and describe it</h3><p>Age of the roof, where it leaks and in what weather. Photos from the ground help later.</p></li><li><h3>Have the roof looked at</h3><p>The roof and the attic both get checked, and you get the price in writing.</p></li><li><h3>Get it repaired</h3><p>Approve the price, pick a time, and keep the photos of the finished repair.</p></li></ol><p style="margin:32px 0 0">{callb(pg)}</p></div></section>'
     x=EX.get(t); more=f'<section><div class="in"><div class="head"><h2>{e(x["title"])}</h2><p>{e(x["intro"])}</p></div>{grid([tuple(i) for i in x["items"]],pg)}</div></section>' if x else ''
-    k=o.index('</section>')+10; o=at+fix+more.replace('<section>','<section class="gray">',1)+o[:k]+o[k:]+call
+    o=at+fix+more+(o.replace('<section>','<section class="gray">',1) if more else o)+call
     o+=f'<section><div class="in two"><h2>Areas we serve in {t}</h2><div class="t"><ul class="chips">'+''.join(f'<li><span>{e(a)}</span></li>' for a in d['areas'])+f'</ul><h3 style="margin:30px 0 14px">Roof repair in nearby towns</h3><ul class="chips">'+''.join(f'<li><a href="{pg.url(n)}">{n}</a></li>' for n in d['near'])+f'</ul><p style="margin:22px 0 0"><a href="{pg.url("locations")}">All Connecticut towns</a></p></div></div></section>'
     return o
 def calculator():
