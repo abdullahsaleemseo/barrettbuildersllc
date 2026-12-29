@@ -1,6 +1,7 @@
 title: Disclaimer
 desc: This website is a free service that connects Connecticut homeowners with independent roofing providers. What it does, what it does not guarantee and what to check.
 name: Disclaimer
+updated: December 29, 2026
 
 ## What the service is
 {Name} is a free service that helps homeowners in Connecticut connect with independent roofing providers. Calling does not cost anything beyond what your phone company charges. The roofing job itself, including the visit, the price and the work, is arranged between you and the provider you choose.
@@ -33,5 +34,3 @@ Photos on this website are stock images used for illustration. They do not show 
 
 ## Contact
 Questions about this disclaimer can be asked by calling the number on the [contact page](contact). The [terms of service](terms-of-service) explain how the website may be used.
-
-This site is owned by Abdullah Saleem.
