@@ -1,6 +1,7 @@
 title: Privacy Policy
 desc: What information this Connecticut roofing website may collect, how it is used, who it is shared with and the choices you have.
 name: Privacy policy
+updated: December 29, 2026
 
 {Name} is a free service that helps homeowners connect with independent roofing providers in Connecticut. This policy explains in plain words what information may be collected when you use this website or call the number on it, how it is used and who sees it.
 
@@ -25,7 +26,11 @@ Companies that host the website or carry its calls may also process information 
 Calls to the number on this website may be forwarded to an independent roofing provider. If you leave your phone number, you are asking to be contacted about your roof. You can ask the provider to stop contacting you at any time.
 
 ## Cookies and analytics
-This website does not currently set cookies of its own, and it does not run analytics or advertising trackers. If that changes, this page will be updated to say what is used and how to turn it off.
+This website uses Google Analytics, loaded through Google Tag Manager, to see how people find and use its pages. It sets cookies in your browser and collects information such as the pages you visit, how far you scroll, the links you click, the type of device and browser you use, the site that sent you here and your general location. Google receives this information and handles it as described in [how Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
+
+It is used to understand which pages are helpful and to improve the website.
+
+**How to turn it off.** You can block or delete cookies in your browser settings, or install the [Google Analytics opt-out add-on](https://tools.google.com/dlpage/gaoptout). The website and the phone number work the same either way.
 
 Some pages link to other websites, such as Connecticut's open data portal. Those sites have their own privacy practices.
 

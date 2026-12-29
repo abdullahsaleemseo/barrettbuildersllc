@@ -57,7 +57,7 @@ class Page:
     def inl(s,t):
         t=e(t).replace('&quot;','"').replace('&#x27;',"'")
         t=re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',t)
-        return re.sub(r'\[(.+?)\]\(([^)]+)\)(\{btn\})?',lambda m:callb(s,alt=m[1]) if m[3] and m[2]=='contact' else f'<a{" class=btn" if m[3] else ""} href="{s.url(m[2])}">{m[1]}</a>',t)
+        return re.sub(r'\[(.+?)\]\(([^)]+)\)(\{btn\})?',lambda m:callb(s,alt=m[1]) if m[3] and m[2]=='contact' else f'<a{" class=btn" if m[3] else ""} href="{m[2] if m[2].startswith("https://") else s.url(m[2])}">{m[1]}</a>',t)
     def md(s,t):
         o=''
         for b in re.split(r'\n\s*\n',t.strip()):
@@ -254,7 +254,7 @@ def main():
     for k,m in LG.items():
         pg=Page(PATH[k]); b=m['body'].replace('{Name}',WHO).replace('{name}',C['brand_name'] or 'this website')
         intro,*secs=re.split(r'^## ',b,flags=re.M)
-        art=f'<p class="upd">Last updated {C["legal_updated"]}</p>'+(pg.md(intro) if intro.strip() else '')+''.join(f'<h2>{e(x.split(chr(10),1)[0])}</h2>{pg.md(x.split(chr(10),1)[1])}' for x in secs)
+        art=f'<p class="upd">Last updated {m.get("updated",C["legal_updated"])}</p>'+(pg.md(intro) if intro.strip() else '')+''.join(f'<h2>{e(x.split(chr(10),1)[0])}</h2>{pg.md(x.split(chr(10),1)[1])}' for x in secs)
         write(k,m['title'],m['desc'],f'<section class="legal"><div class="in">{crumbs(pg,[("home","Home"),(None,m["name"])])}<h1>{m["title"]}</h1>{art}</div></section>',[])
     if not PRE:
         pg=Page(''); f=shell(pg,'404','Page not found','Page not found',f'<section><div class="in"><h1>Page not found</h1><p style="margin-top:18px">That page does not exist. Try the <a href="/">homepage</a> or the <a href="/locations/">list of towns</a>.</p></div></section>',[]).replace('href="./"','href="/"')
