@@ -1,5 +1,5 @@
 parent: roof-repair
-title: Roof Leak Repair in Connecticut | Call 24/7
+title: Roof Leak Repair in Connecticut | Leak Detection & Repair
 desc: Leaking roof in Connecticut? Call {phone}, 24/7, for roof leak repair. Pipe boots, chimneys, valleys and flat roofs, with typical repair prices.
 h1: Roof leak repair in Connecticut
 name: Roof leak repair
@@ -7,7 +7,7 @@ short: Ceiling stains, drips and damp attics traced back to the real entry point
 lead: Ceiling stain, drip or damp attic? Call day or night to have the leak traced to its source, priced in writing and repaired properly.
 img: repair
 
-## We can help with any roof leak {cards}
+## Common roof leaks we can help with {cards}
 Most leaks come from one small part that has worn out. Find it, replace it properly, and the rest of the roof can stay as it is.
 ### Pipe boots
 The rubber around a plumbing vent cracks with age. It is quick to replace and one of the most common leaks.
@@ -29,7 +29,7 @@ Then call. A temporary cover can go on first if it is safe, and the lasting repa
 
 [Call about a leak now](contact){btn}
 
-## Roof leak repair prices in Connecticut {default}
+## Roof leak repair cost in Connecticut {default}
 | Leak | Typical price |
 |---|---|
 | Most roof leaks | About $150 to $1,500 |
@@ -42,7 +42,7 @@ A cracked boot on a low roof sits at the bottom of the range. A steep roof, a wi
 
 [Call about a roof leak](contact){btn}
 
-## How the leak gets found and fixed {steps gray}
+## Roof leak detection and repair, step by step {steps gray}
 ### Start in the attic
 Water leaves tracks on the wood. They lead back to where it came in.
 ### Check the roof above
@@ -59,7 +59,7 @@ Tell us what was done last time, and note whether it leaks in wind, in heavy rai
 
 [Get a second look](contact){btn}
 
-## Small leaks do not stay small {cards gray}
+## Why a roof leak should not wait {cards gray}
 ### The wood
 Damp decking goes soft and stops holding nails.
 ### The insulation
@@ -69,10 +69,10 @@ Stains spread, paint peels and drywall sags.
 ### Your bill
 A small repair today can turn into decking, insulation and drywall by next year.
 
-## Flat, slate, metal or shingle {default}
+## Leaks on flat, slate, metal and shingle roofs {default}
 Leaks behave differently on each roof. On a **flat roof**, water can travel a long way under the membrane before it drips. On **slate**, the copper in the valleys often wears out before the stone. On **metal**, look to the screws and seams first.
 
-Say what kind of roof you have when you call, so the right roofer comes out. If the whole roof is worn, you can price a [roof replacement](roof-replacement) on the same visit.
+Tell us what kind of roof you have when you call, so the right materials come with the visit. If the whole roof is worn, you can price a [roof replacement](roof-replacement) on the same visit.
 
 ## Roof leak questions {faq}
 ### Why does my roof only leak sometimes?

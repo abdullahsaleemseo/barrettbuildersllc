@@ -7,7 +7,7 @@ short: Prices by material and home size, and smart ways to keep the bill down.
 lead: Most asphalt roofs on a 2,000 square foot Connecticut home cost about $10,000 to $22,000. Compare prices by material, then call to get your own roof priced.
 img: plans
 
-## What a new roof costs in Connecticut {default}
+## Average roof replacement cost in Connecticut {default}
 For a 2,000 square foot home, most asphalt roofs come in at about **$10,000 to $22,000**. Here is what each type of roof typically costs, installed.
 
 | Roof | Per sq ft of roof | For 2,000 sq ft of roof |
@@ -23,7 +23,7 @@ Your roof is larger than your floor plan because of the slope and overhangs. The
 
 [Call for a price on your roof](contact){btn}
 
-## What it might cost for a home like yours {default gray}
+## New roof cost by type of home {default gray}
 | Home | Roof area | Asphalt roof |
 |---|---|---|
 | Ranch, one story | About 2,000 sq ft | $8,000 to $16,000 |
@@ -34,7 +34,7 @@ A ranch often costs more than people expect because all the roof is on one level
 
 Extra layers, bad wood and chimney work are on top of these.
 
-## What moves your price {cards}
+## What affects roof replacement cost {cards}
 ### Size and slope
 More roof and a steeper pitch both mean more time.
 ### Old layers
@@ -48,7 +48,7 @@ Asphalt costs least up front. Metal and slate last longer.
 ### Getting to the house
 Tight lots and long carries add labor.
 
-## Smart ways to keep the cost down {cards gray}
+## How to save on a new roof {cards gray}
 ### Fix the wood price first
 Agree on a price per sheet before the old roof comes off.
 ### Replace the skylights now
@@ -58,7 +58,7 @@ If only one side is worn, you may not need to pay for both.
 ### Be flexible on dates
 Outside the busy season, there is often more room to talk.
 
-## Repair it or replace it? {default}
+## Roof repair cost or replacement cost? {default}
 - **Under 12 years old:** a repair is almost always the better deal.
 - **12 to 18 years:** repair a single problem, and start planning.
 - **Over 18 years:** if the repair costs more than a quarter of a new roof, a new one usually makes more sense.
@@ -67,7 +67,7 @@ Still on the fence? Price a [roof repair](roof-repair) and a [new roof](roof-rep
 
 [Get both prices](contact){btn}
 
-## Paying for your new roof {split plans gray}
+## Contracts, payments and financing {split plans gray}
 In Connecticut, home improvement work needs a written contract. It should list the price, the start and finish dates, and a payment plan that follows the work. You also have three business days to change your mind.
 
 Never pay the full amount before work starts. If you plan to finance, ask which options are offered and compare the total you pay back.

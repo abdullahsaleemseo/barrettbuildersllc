@@ -1,5 +1,5 @@
-title: Roof Repair in Connecticut | Leaks, Shingles & Flashing
-desc: Need roof repair in Connecticut? Call {phone}, 24/7. Leaks, shingles, flashing, ice dams and flat roofs, with typical prices before you book.
+title: Roof Repair in Connecticut | Leaks, Shingles, Storm Damage
+desc: Roof repair in Connecticut for leaks, missing shingles, chimney flashing, ice dams and storm damage. See typical prices, then call {phone}, open 24/7.
 h1: Roof repair in Connecticut
 name: Roof repair
 short: Leaks, lifted shingles, tired flashing, storm and ice damage. Find the cause, fix the cause, and leave the good parts of the roof alone.
@@ -20,8 +20,14 @@ Open seams, splits and blisters on rubber and other low-slope roofs patched with
 Soft wood cut out and replaced, so the new shingles have something solid to hold.
 ### Pipe boot and vent repair
 A cracked rubber boot is a small job that stops a very annoying leak.
+### Storm and hail damage repair
+Torn shingles, dented vents and punctures photographed for your insurer, then repaired.
+### Skylight and chimney leaks
+Old sealant out, new flashing in, so water runs past and not in.
+### Roof inspection
+Not sure what is wrong? Have the roof and attic checked and get the answer with photos.
 
-## Roof repair prices in Connecticut {default gray}
+## Roof repair cost in Connecticut {default gray}
 Most roof repairs cost far less than people fear, especially when they are caught early.
 
 | Repair | Typical price |
@@ -36,24 +42,24 @@ Want a closer number? Try the [roof cost calculator](calculator), or call and de
 
 [Call for a roof repair estimate](contact){btn}
 
-## Fixed at the source, not covered up {split capebrown}
+## Roof repair that fixes the source {split capebrown}
 A tube of sealant can hide a leak for a month. A proper repair finds where the water gets in, takes out the failed part and rebuilds it so rain runs off the way it should.
 
 You should see photos of the problem before the work and photos of the repair after it. You should also have the price in writing before anyone picks up a hammer.
 
 [Get your roof looked at](contact){btn}
 
-## How it works {steps gray}
+## How roof repair works {steps gray}
 ### Call and tell us
 Your town, what you can see and when it started. A photo from the ground helps.
 ### Get the roof checked
-A local roofer looks at the roof and the attic, and shows you what failed.
+The roof and the attic both get looked at, and you see what failed.
 ### Approve the price
 You get the repair and the cost in writing. Nothing starts until you say yes.
 ### Get it repaired
 The damage is fixed, the yard is cleared of nails, and you keep the photos.
 
-## Do not wait if you see this {cards}
+## Signs you need roof repair {cards}
 ### A stain on the ceiling
 If it grows after rain, the leak is active.
 ### Shingles in the yard
@@ -67,7 +73,7 @@ Shingles that shed a lot of granules are wearing thin.
 ### A musty smell upstairs
 Wet insulation smells before the ceiling shows a mark.
 
-## Every type of roof {cards gray}
+## Roof repair for every type of roof {cards gray}
 ### Asphalt shingles
 Single shingles, boots and flashing replaced without touching the rest of the roof.
 ### Flat roofs
@@ -81,7 +87,7 @@ Split or missing pieces replaced to match what is there.
 ### Skylights
 Leaking flashing repaired, or the unit replaced if the glass has failed.
 
-## Not sure if it is worth repairing? {split plans}
+## Repair the roof or replace it? {split plans}
 If the shingles still bend and the leak is in one spot, a repair is usually the smart choice. If they crack when lifted, or a new leak turns up every season, a [new roof](roof-replacement) may save you money.
 
 Ask for both prices on the same visit. Then you can decide with real numbers in front of you.

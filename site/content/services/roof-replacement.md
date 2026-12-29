@@ -1,5 +1,5 @@
-title: Roof Replacement in Connecticut | New Roof Prices
-desc: Roof replacement in Connecticut. Call {phone}, 24/7, for a new roof. Asphalt, flat, metal and slate roofs, with typical prices.
+title: Roof Replacement in Connecticut | New Roof Installation
+desc: Roof replacement in Connecticut: asphalt shingle, metal, flat and slate roofs, with full tear-off and typical 2026 prices. Call {phone}, open 24/7.
 h1: Roof replacement in Connecticut
 name: Roof replacement
 short: Full tear-off down to the deck, bad wood replaced, then a complete new roof system with ice barrier, flashing and ventilation.
@@ -21,7 +21,7 @@ If one slope has failed and the other is fine, you may not need the whole roof.
 ### Additions
 A new roof tied into the old one, with the joint sealed properly.
 
-## A complete new roof, from the wood up {diagram layers gray}
+## What a full roof replacement includes {diagram layers gray}
 New shingles are only as good as what is under them. Your replacement should include:
 
 - Old layers stripped down to the wood
@@ -34,7 +34,7 @@ New shingles are only as good as what is under them. Your replacement should inc
 
 [Request a replacement estimate](contact){btn}
 
-## New roof prices in Connecticut {default}
+## New roof cost in Connecticut {default}
 | Roof | Typical price |
 |---|---|
 | Asphalt shingles, 2,000 sq ft home | About $10,000 to $22,000 |
@@ -48,7 +48,7 @@ Get a range for your own home with the [roof cost calculator](calculator), or se
 
 [Call for a new roof estimate](contact){btn}
 
-## Is it time for a new roof? {cards gray}
+## Signs you need a new roof {cards gray}
 ### It is past 20 years old
 Asphalt roofs here usually last 20 to 30 years.
 ### Shingles are curling or bald
@@ -62,7 +62,7 @@ Soft decking or framing needs a closer look.
 ### You are tired of patching
 Put the next repair bill toward a roof that will not need one.
 
-## How your new roof goes on {steps dark}
+## The roof replacement process {steps dark}
 ### Get it measured
 The roof and attic are checked, and you get a written price.
 ### Pick your roof
@@ -83,7 +83,7 @@ A good estimate also names the shingle, says the flashing is new, and spells out
 
 [Get a written estimate](contact){btn}
 
-## Book before the leak picks the date {split house2 gray}
+## Best time to replace a roof in Connecticut {split house2 gray}
 Early fall is popular because everyone wants a new roof before the snow. Call ahead and you get more choice of dates and time to think.
 
 Already dripping? A roof can go on in winter too, on dry days. If only one spot has failed, a [roof repair](roof-repair) may carry you to spring.

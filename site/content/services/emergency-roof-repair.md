@@ -1,5 +1,5 @@
 parent: roof-repair
-title: Emergency Roof Repair in Connecticut | 24/7 Phone Line
+title: Emergency Roof Repair in Connecticut | 24/7 Roof Tarping
 desc: Emergency roof repair in Connecticut. Call {phone}, 24/7, for storm damage, fallen trees and sudden leaks. Tarping first, then a permanent repair.
 h1: Emergency roof repair in Connecticut
 name: Emergency roof repair
@@ -7,7 +7,7 @@ short: Temporary protection after a storm or sudden leak, then a proper permanen
 lead: Tree on the roof, shingles gone or water coming in? Call at any hour. A safe temporary cover comes first, then the permanent repair.
 img: repair
 
-## Call any time for {cards}
+## Emergency roof repair services {cards}
 ### Water coming in
 Steady dripping or a bulging ceiling means the roof needs covering soon.
 ### A tree or limb on the roof
@@ -27,7 +27,7 @@ Once everyone is safe, call and tell us what happened.
 
 [Call now](contact){btn}
 
-## What happens next {steps}
+## How emergency roof repair works {steps}
 ### Tell us what happened
 Your town, where the water is coming in, and whether a tree or wires are involved.
 ### Get it covered
@@ -51,10 +51,14 @@ Missing shingles, lifted edges and torn ridge caps replaced before the next stor
 Once the tree is off, broken decking and rafters are repaired and the roof is closed up again.
 ### Ice dams
 Trapped water released, wet wood replaced and ice barrier added at the eaves.
+### Hail damage
+Dented vents and bruised shingles checked, photographed and replaced.
 ### Heavy snow
 Doors sticking or walls cracking? Leave the house first, then call for help.
+### Skylights and vents
+Broken units covered, then replaced and flashed again.
 
-## What emergency roof repair costs {default gray}
+## Emergency roof repair cost in Connecticut {default gray}
 | Job | Typical price |
 |---|---|
 | Temporary tarp or cover | About $200 to $1,200 |
@@ -67,7 +71,7 @@ You can also check a range with the [roof cost calculator](calculator).
 
 [Call for emergency roof repair](contact){btn}
 
-## Making an insurance claim? {default}
+## Storm damage and your insurance claim {default}
 Call your insurer early and write down the claim number. Take photos before anything is cleaned up, and keep every receipt, including the one for the tarp.
 
 Your insurer decides what is covered. Clear photos and a written repair scope make that conversation easier. And there is no need to sign for a whole new roof on the night of the storm.

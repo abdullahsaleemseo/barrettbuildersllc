@@ -1,0 +1,345 @@
+{
+ "_": "services: name plus rotating wording. towns: the six shown on each repair page.",
+ "intro": [
+  "Whatever is wrong with your roof, we can help you get it fixed.",
+  "From one missing shingle to a leak nobody can find, start here.",
+  "These are the repairs TOWN homeowners call about most.",
+  "Big job or small, tell us what you see and get it repaired."
+ ],
+ "services": {
+  "leak": {
+   "name": "Roof leak repair",
+   "text": [
+    "Stains, drips and damp attics traced to the source, then fixed with new parts.",
+    "The leak is found first, from the attic and the roof. Then the worn part is replaced.",
+    "Water on the ceiling? The entry point gets tracked down and rebuilt, not smeared with tar.",
+    "From a slow drip to a wet bedroom ceiling, the cause is found and repaired."
+   ]
+  },
+  "shingle": {
+   "name": "Shingle repair",
+   "text": [
+    "Missing, cracked or lifted shingles replaced with a close match.",
+    "Wind damage fixed before the next storm lifts the row beside it.",
+    "A few shingles or a whole section, replaced and sealed down.",
+    "Bald, curled and broken shingles swapped out while the rest still have life."
+   ]
+  },
+  "flashing": {
+   "name": "Chimney and flashing repair",
+   "text": [
+    "New metal where the roof meets brick, siding and skylights.",
+    "Rusted or loose flashing taken out and replaced, with open mortar joints dealt with too.",
+    "Leaks around the chimney fixed with new step flashing and counterflashing.",
+    "Old caulk removed and proper metal fitted at every wall and chimney."
+   ]
+  },
+  "storm": {
+   "name": "Storm damage repair",
+   "text": [
+    "Wind, hail and falling limbs. Damage photographed for your insurer and repaired.",
+    "Torn ridge caps, dented vents and punctures repaired after bad weather.",
+    "Limb through the roof? It gets covered first, then repaired properly.",
+    "Hail and wind damage is easy to miss from the ground. Have the roof checked after a big storm."
+   ]
+  },
+  "ice": {
+   "name": "Ice dam repair",
+   "text": [
+    "Wet wood and lifted shingles at the eaves replaced, with ice barrier added.",
+    "Winter leaks along the outside walls fixed, along with what caused the ice.",
+    "Damaged edges rebuilt and protected before the next freeze.",
+    "Ice backed up under the shingles? The edge gets opened, dried and rebuilt."
+   ]
+  },
+  "flat": {
+   "name": "Flat roof repair",
+   "text": [
+    "Split seams, blisters and ponding water fixed on rubber and other low roofs.",
+    "Porches, additions and multi-family roofs patched with membrane, never shingles.",
+    "Open seams sealed, drains cleared and bad sections replaced.",
+    "Leaking porch roof? It usually needs new membrane at the edge or the wall."
+   ]
+  },
+  "slate": {
+   "name": "Slate roof repair",
+   "text": [
+    "Broken slates replaced one by one, with worn copper renewed.",
+    "Slipped and cracked slates swapped for matching pieces. No tar.",
+    "Good slate kept, bad slate replaced, and old valleys relined."
+   ]
+  },
+  "metal": {
+   "name": "Metal roof repair",
+   "text": [
+    "Loose screws, worn washers and split seams repaired.",
+    "Leaking seams and fasteners fixed without replacing the panels."
+   ]
+  },
+  "wood": {
+   "name": "Wood rot repair",
+   "text": [
+    "Soft decking cut out and replaced, so new shingles have something to hold.",
+    "Rotted boards and plywood replaced before the roof is closed up.",
+    "Spongy spots opened up, dried out and rebuilt with sound wood."
+   ]
+  },
+  "emergency": {
+   "name": "Emergency roof repair",
+   "text": [
+    "Open day and night. A temporary cover first, then the lasting repair.",
+    "Water coming in right now? Call at any hour.",
+    "Storm hit after dark? Call, and get the opening covered as soon as it is safe."
+   ]
+  },
+  "skylight": {
+   "name": "Skylight leak repair",
+   "text": [
+    "New flashing around the frame, or a new unit if the glass has failed.",
+    "Drips around a skylight usually come from the flashing, and that can be renewed."
+   ]
+  }
+ },
+ "default": [
+  "leak",
+  "shingle",
+  "flashing",
+  "storm",
+  "ice",
+  "emergency"
+ ],
+ "towns": {
+  "Avon": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "skylight",
+   "emergency"
+  ],
+  "Berlin": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "ice",
+   "emergency"
+  ],
+  "Bloomfield": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "ice",
+   "emergency"
+  ],
+  "Bristol": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "flat",
+   "emergency"
+  ],
+  "Burlington": [
+   "leak",
+   "flat",
+   "flashing",
+   "storm",
+   "ice",
+   "emergency"
+  ],
+  "Canton": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "wood",
+   "emergency"
+  ],
+  "East Granby": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "ice",
+   "emergency"
+  ],
+  "East Hartford": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "wood",
+   "emergency"
+  ],
+  "East Windsor": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "metal",
+   "emergency"
+  ],
+  "Enfield": [
+   "leak",
+   "flat",
+   "flashing",
+   "storm",
+   "ice",
+   "emergency"
+  ],
+  "Farmington": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "slate",
+   "emergency"
+  ],
+  "Glastonbury": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "ice",
+   "emergency"
+  ],
+  "Granby": [
+   "leak",
+   "metal",
+   "flashing",
+   "storm",
+   "ice",
+   "emergency"
+  ],
+  "Hartford": [
+   "leak",
+   "shingle",
+   "flashing",
+   "slate",
+   "flat",
+   "emergency"
+  ],
+  "Hartland": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "ice",
+   "emergency"
+  ],
+  "Manchester": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "ice",
+   "emergency"
+  ],
+  "Marlborough": [
+   "leak",
+   "flat",
+   "flashing",
+   "storm",
+   "ice",
+   "emergency"
+  ],
+  "New Britain": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "flat",
+   "emergency"
+  ],
+  "Newington": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "ice",
+   "emergency"
+  ],
+  "Plainville": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "ice",
+   "emergency"
+  ],
+  "Rocky Hill": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "skylight",
+   "emergency"
+  ],
+  "Simsbury": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "skylight",
+   "emergency"
+  ],
+  "South Windsor": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "wood",
+   "emergency"
+  ],
+  "Southington": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "ice",
+   "emergency"
+  ],
+  "Suffield": [
+   "leak",
+   "slate",
+   "flashing",
+   "storm",
+   "metal",
+   "emergency"
+  ],
+  "West Hartford": [
+   "leak",
+   "slate",
+   "flashing",
+   "storm",
+   "ice",
+   "emergency"
+  ],
+  "Wethersfield": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "slate",
+   "emergency"
+  ],
+  "Windsor": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "wood",
+   "emergency"
+  ],
+  "Windsor Locks": [
+   "leak",
+   "shingle",
+   "flashing",
+   "storm",
+   "ice",
+   "emergency"
+  ]
+ }
+}

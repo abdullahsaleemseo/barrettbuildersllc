@@ -115,7 +115,7 @@ replace: More than half of South Windsor homes date from 1950 to 1979, with anot
 
 # Southington
 risk: Builder-grade first roofs reaching the end
-repair: Boots, valleys and wall flashing can be repaired on their own if the roof still has life in it. Take a photo of the stain inside. It helps a roofer find the leak faster.
+repair: Boots, valleys and wall flashing can be repaired on their own if the roof still has life in it. Take a photo of the stain inside. It helps find the leak faster.
 replace: Homes built in the early 2000s are now reaching the end of their first roof. If yours has bald spots or keeps leaking at the valleys, this is your chance to get a better roof than the one the builder put on.
 
 # Suffield
